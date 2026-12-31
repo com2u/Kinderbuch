@@ -1,0 +1,1292 @@
+{
+  "schema_version": 1,
+  "id": "koerper",
+  "titel": "Eine Reise durch den Körper",
+  "genre": "abenteuer",
+  "steckbrief": {
+    "anlass": "Lernen: Körper, Organe, Gesundheit",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A) – sitzt in der Kapsel"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.er_sie}, {kind.ihn_sie} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Aussehen des Kindes im Bullauge der Kapsel und in den Außenszenen"
+    ],
+    "refrain": "Klein wie ein Reiskorn, auf großer Fahrt – der Körper ist ein Wunderwerk.",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz). Die Kapsel fährt immer nach rechts.",
+    "musik": "Sanfte Entdecker-Melodie, später ein ruhiger Herzschlag"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Winzige Kapsel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k1",
+        "hintergrund": "bg_zimmer",
+        "animation": "Das Kind schrumpft mit einem Funkeln, läuft nach rechts zur Kapsel und sitzt am Ende im Bullauge; die Kapsel steht auf dem Boden, das große Kind winkt.",
+        "ton": "Funkelndes Glöckchen, leises Summen der Kapsel",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "organe",
+            "objekt": "koerper_organe",
+            "layer": 1,
+            "at": {
+              "x": 268,
+              "y": 204,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "gross",
+            "objekt": "grosses_kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 204,
+              "y": 204,
+              "s": 0.78
+            }
+          },
+          {
+            "id": "kapsel_leer",
+            "objekt": "kapsel",
+            "p": {
+              "leer": true,
+              "licht": false
+            },
+            "layer": 2,
+            "at": {
+              "x": 128,
+              "y": 198,
+              "s": 1.2
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "kapsel_voll",
+            "objekt": "kapsel",
+            "p": {
+              "licht": false,
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 128,
+              "y": 198,
+              "s": 1.2
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 50,
+              "y": 206,
+              "s": 0.4,
+              "o": 1
+            },
+            "end": {
+              "x": 137,
+              "y": 176,
+              "s": 0.12,
+              "o": 0
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "funkeln1",
+            "objekt": "funkeln",
+            "layer": 2.4,
+            "at": {
+              "x": 76,
+              "y": 166,
+              "s": 1.2
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "funkeln2",
+            "objekt": "funkeln",
+            "layer": 2.4,
+            "at": {
+              "x": 112,
+              "y": 178,
+              "s": 0.9
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "{kind.name} ist heute Forscher-Kind! Mit einem Funkeln wird {kind.er_sie} klein wie ein Reiskorn und steigt in die Kapsel. Die Reise durch den Körper beginnt!",
+              "6-8": "Heute darf {kind.name} auf eine ganz besondere Reise: Mit einem Funkeln wird {kind.er_sie} klein wie ein Reiskorn! Ein freundliches, großes Kind lässt {kind.ihn_sie} in seinen Körper hinein. In der kleinen Kapsel mit Scheinwerfer und Antrieb geht es los. Klein wie ein Reiskorn, auf großer Fahrt!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Unser Körper besteht aus vielen Teilen, die zusammenarbeiten. Die kleinsten sind so winzig, dass man sie nur mit einem Mikroskop sieht."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Zähne und Mund",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k2",
+        "hintergrund": "bg_mund",
+        "animation": "Die Kapsel fährt von links über die Zunge nach rechts, dem Rachen entgegen; die Schnittzeichnung des Zahns steht rechts.",
+        "ton": "Kauen, leises Plätschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_mund",
+            "layer": 0
+          },
+          {
+            "id": "zahn",
+            "objekt": "zahn",
+            "p": {
+              "rahmen": true
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 256,
+              "y": 176,
+              "s": 0.98
+            }
+          },
+          {
+            "id": "kapsel",
+            "objekt": "kapsel",
+            "layer": 2.2,
+            "start": {
+              "x": 40,
+              "y": 140,
+              "s": 0.72
+            },
+            "end": {
+              "x": 178,
+              "y": 130,
+              "s": 0.72
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Kapsel gleitet in den Mund. Hier kauen die Zähne das Essen klein. Die Zunge schmeckt, ob es süß oder sauer ist.",
+              "6-8": "{kind.name} fährt über die weiche Zunge in den Mund. Die Zähne beißen und kauen das Essen klein. Kinder haben erst 20 Milchzähne, später wachsen die bleibenden Zähne. Die Zunge schmeckt süß, sauer, salzig und bitter."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Erwachsene haben bis zu 32 Zähne. Zahnschmelz ist das Härteste im Körper – trotzdem müssen wir die Zähne putzen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Magen und Darm",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k3",
+        "hintergrund": "bg_verdauung",
+        "animation": "Die Kapsel rutscht von links durch die Speiseröhre in den Magen und weiter in den Darm nach rechts; bunte Nährstoffe wandern in die Zotten (oben nach oben, unten nach unten) zum Blut.",
+        "ton": "Blubbern, Gluckern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_verdauung",
+            "layer": 0
+          },
+          {
+            "id": "n1",
+            "objekt": "naehrstoff",
+            "p": {
+              "f": "#ffd23f"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 200,
+              "y": 122,
+              "o": 1
+            },
+            "end": {
+              "x": 200,
+              "y": 100,
+              "o": 0
+            }
+          },
+          {
+            "id": "n2",
+            "objekt": "naehrstoff",
+            "p": {
+              "f": "#7ed957"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 228,
+              "y": 116,
+              "o": 1
+            },
+            "end": {
+              "x": 228,
+              "y": 94,
+              "o": 0
+            }
+          },
+          {
+            "id": "n3",
+            "objekt": "naehrstoff",
+            "p": {
+              "f": "#ff9f1c"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 256,
+              "y": 122,
+              "o": 1
+            },
+            "end": {
+              "x": 256,
+              "y": 100,
+              "o": 0
+            }
+          },
+          {
+            "id": "n4",
+            "objekt": "naehrstoff",
+            "p": {
+              "f": "#ffd23f"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 284,
+              "y": 118,
+              "o": 1
+            },
+            "end": {
+              "x": 284,
+              "y": 96,
+              "o": 0
+            }
+          },
+          {
+            "id": "n5",
+            "objekt": "naehrstoff",
+            "p": {
+              "f": "#7ed957"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 210,
+              "y": 138,
+              "o": 1
+            },
+            "end": {
+              "x": 210,
+              "y": 158,
+              "o": 0
+            }
+          },
+          {
+            "id": "n6",
+            "objekt": "naehrstoff",
+            "p": {
+              "f": "#ff9f1c"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 238,
+              "y": 140,
+              "o": 1
+            },
+            "end": {
+              "x": 238,
+              "y": 160,
+              "o": 0
+            }
+          },
+          {
+            "id": "n7",
+            "objekt": "naehrstoff",
+            "p": {
+              "f": "#ffd23f"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 266,
+              "y": 138,
+              "o": 1
+            },
+            "end": {
+              "x": 266,
+              "y": 158,
+              "o": 0
+            }
+          },
+          {
+            "id": "kapsel",
+            "objekt": "kapsel",
+            "layer": 2.2,
+            "start": {
+              "x": 36,
+              "y": 128,
+              "s": 0.6
+            },
+            "end": {
+              "x": 222,
+              "y": 137,
+              "s": 0.6
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Durch die Speiseröhre rutscht die Kapsel in den Magen. Der Magen knetet das Essen weich. Im Darm geht das Gute ins Blut.",
+              "6-8": "Durch die Speiseröhre rutscht die Kapsel in den Magen. Der Magen ist ein kräftiger Muskelsack: Er knetet das Essen und weicht es mit Magensäure auf. Dann geht es in den Darm. Dort wandern die Nährstoffe, das Gute aus dem Essen, ins Blut."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Im Darm gehen die Nährstoffe ins Blut. So bekommt der ganze Körper Kraft und Energie."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Das Herz pumpt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k4",
+        "hintergrund": "bg_herz",
+        "animation": "Die Kapsel fährt mit roten Blutzellen von links durch die Herzkammer und die Herzklappe nach rechts; das Herz pulsiert.",
+        "ton": "Bum-bum, Bum-bum (Herzschlag)",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_herz",
+            "layer": 0
+          },
+          {
+            "id": "z1",
+            "objekt": "blutzelle",
+            "layer": 1.5,
+            "start": {
+              "x": 20,
+              "y": 84,
+              "s": 0.7
+            },
+            "end": {
+              "x": 150,
+              "y": 84,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "z2",
+            "objekt": "blutzelle",
+            "layer": 1.5,
+            "start": {
+              "x": -10,
+              "y": 136,
+              "s": 0.7
+            },
+            "end": {
+              "x": 120,
+              "y": 136,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "z3",
+            "objekt": "blutzelle",
+            "p": {
+              "typ": "weiss"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 70,
+              "y": 150,
+              "s": 0.8
+            },
+            "end": {
+              "x": 200,
+              "y": 116,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "z4",
+            "objekt": "blutzelle",
+            "layer": 1.5,
+            "start": {
+              "x": 100,
+              "y": 100,
+              "s": 0.6
+            },
+            "end": {
+              "x": 226,
+              "y": 108,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "z5",
+            "objekt": "blutzelle",
+            "layer": 1.5,
+            "start": {
+              "x": 150,
+              "y": 150,
+              "s": 0.7
+            },
+            "end": {
+              "x": 236,
+              "y": 122,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "z6",
+            "objekt": "blutzelle",
+            "layer": 1.5,
+            "start": {
+              "x": 215,
+              "y": 112,
+              "s": 0.55
+            },
+            "end": {
+              "x": 280,
+              "y": 112,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "herz",
+            "objekt": "herz_organ",
+            "p": {
+              "rahmen": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 260,
+              "y": 198,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "kapsel",
+            "objekt": "kapsel",
+            "layer": 2.2,
+            "start": {
+              "x": 40,
+              "y": 124,
+              "s": 0.5
+            },
+            "end": {
+              "x": 240,
+              "y": 122,
+              "s": 0.5
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Bum-bum, bum-bum! Das ist das Herz. Es pumpt das Blut durch den ganzen Körper. Die roten Blutkörperchen tragen Sauerstoff.",
+              "6-8": "Bum-bum, bum-bum! {kind.name} spürt, wie das Herz schlägt. Es ist ein starker Muskel und nur so groß wie eine Faust. Die roten Blutkörperchen sind wie kleine Lastwagen und tragen Sauerstoff durch den Körper. Die weiße Zelle hilft, uns gesund zu halten."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Das Herz schlägt Tag und Nacht, ungefähr 100 000 Mal an einem Tag, und pumpt das Blut durch den ganzen Körper."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Die Lunge atmet",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k5",
+        "hintergrund": "bg_lunge",
+        "animation": "Die Kapsel fährt von links durch den Luftweg bis in das große Lungenbläschen (nach rechts). Sauerstoff (blau) geht zur Bläschenwand, Kohlendioxid (grau) kommt von der Wand zurück; die Lunge unten links atmet.",
+        "ton": "Ein-aus-Atmen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_lunge",
+            "layer": 0
+          },
+          {
+            "id": "lunge",
+            "objekt": "lunge",
+            "p": {
+              "rahmen": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 42,
+              "y": 205,
+              "s": 0.52
+            }
+          },
+          {
+            "id": "o1",
+            "objekt": "luftteilchen",
+            "layer": 1.8,
+            "start": {
+              "x": 196,
+              "y": 100,
+              "s": 0.8,
+              "o": 1
+            },
+            "end": {
+              "x": 232,
+              "y": 156,
+              "s": 0.8,
+              "o": 0.9
+            }
+          },
+          {
+            "id": "o2",
+            "objekt": "luftteilchen",
+            "layer": 1.8,
+            "start": {
+              "x": 178,
+              "y": 124,
+              "s": 0.8,
+              "o": 1
+            },
+            "end": {
+              "x": 222,
+              "y": 176,
+              "s": 0.8,
+              "o": 0.9
+            }
+          },
+          {
+            "id": "o3",
+            "objekt": "luftteilchen",
+            "layer": 1.8,
+            "start": {
+              "x": 214,
+              "y": 112,
+              "s": 0.8,
+              "o": 1
+            },
+            "end": {
+              "x": 262,
+              "y": 150,
+              "s": 0.8,
+              "o": 0.9
+            }
+          },
+          {
+            "id": "c1",
+            "objekt": "luftteilchen",
+            "p": {
+              "art": "kohlendioxid"
+            },
+            "layer": 1.8,
+            "start": {
+              "x": 254,
+              "y": 140,
+              "s": 0.8,
+              "o": 0.9
+            },
+            "end": {
+              "x": 196,
+              "y": 96,
+              "s": 0.8,
+              "o": 1
+            }
+          },
+          {
+            "id": "c2",
+            "objekt": "luftteilchen",
+            "p": {
+              "art": "kohlendioxid"
+            },
+            "layer": 1.8,
+            "start": {
+              "x": 236,
+              "y": 168,
+              "s": 0.8,
+              "o": 0.9
+            },
+            "end": {
+              "x": 176,
+              "y": 120,
+              "s": 0.8,
+              "o": 1
+            }
+          },
+          {
+            "id": "kapsel",
+            "objekt": "kapsel",
+            "layer": 2.2,
+            "start": {
+              "x": 40,
+              "y": 134,
+              "s": 0.58
+            },
+            "end": {
+              "x": 170,
+              "y": 134,
+              "s": 0.58
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Kapsel fährt in die Lunge. Wir atmen Luft ein. Der Sauerstoff geht ins Blut. Beim Ausatmen geht das Kohlendioxid hinaus.",
+              "6-8": "Ein, aus, ein, aus: {kind.name} fährt durch einen Ast der Lunge, der sich verzweigt wie ein umgedrehter Baum. Am Ende sitzen kleine Bläschen wie Weintrauben. Beim Einatmen geht Sauerstoff (blau) ins Blut, beim Ausatmen verlässt Kohlendioxid (grau) den Körper."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Wir haben zwei Lungenflügel. Sie nehmen Sauerstoff aus der Luft auf und geben Kohlendioxid wieder ab."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Das Gehirn",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k6",
+        "hintergrund": "bg_gehirn",
+        "animation": "Die Kapsel fährt zwischen den Nervenzellen nach rechts; Blitze laufen auf dem Nervenkabel unten nach rechts.",
+        "ton": "Funkelndes Knistern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_gehirn",
+            "layer": 0
+          },
+          {
+            "id": "gehirn",
+            "objekt": "gehirn",
+            "p": {
+              "rahmen": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 252,
+              "y": 116,
+              "s": 0.58
+            }
+          },
+          {
+            "id": "b1",
+            "objekt": "nerven_blitz",
+            "layer": 1.8,
+            "start": {
+              "x": -10,
+              "y": 172,
+              "s": 0.7
+            },
+            "end": {
+              "x": 140,
+              "y": 174,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "b2",
+            "objekt": "nerven_blitz",
+            "layer": 1.8,
+            "start": {
+              "x": 90,
+              "y": 176,
+              "s": 0.7
+            },
+            "end": {
+              "x": 240,
+              "y": 170,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "b3",
+            "objekt": "nerven_blitz",
+            "layer": 1.8,
+            "start": {
+              "x": 160,
+              "y": 176,
+              "s": 0.7
+            },
+            "end": {
+              "x": 300,
+              "y": 170,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "kapsel",
+            "objekt": "kapsel",
+            "layer": 2.2,
+            "start": {
+              "x": 40,
+              "y": 112,
+              "s": 0.6
+            },
+            "end": {
+              "x": 190,
+              "y": 122,
+              "s": 0.6
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Jetzt funkelt es überall! Im Gehirn flitzen Blitze durch die Nerven. Das Gehirn ist die Schaltzentrale. Es steuert alles.",
+              "6-8": "Im Gehirn funkelt und blitzt es überall. Es ist die Schaltzentrale des Körpers: Hier denkt, fühlt und lernt {kind.name}. Nervenzellen schicken sich Signale zu, so wie Nachrichten durch ein Kabel. So weiß der Körper, was er tun soll."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Das Gehirn hat viele Milliarden Nervenzellen. Nerven leiten Signale sehr schnell durch den ganzen Körper."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Knochen und Muskeln",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k7",
+        "hintergrund": "bg_muskel",
+        "animation": "Die Kapsel fährt zwischen den Muskelfasern nach rechts; der Arm im Rundbild beugt sich (Überblendung von gestreckt zu gebeugt).",
+        "ton": "Leises Knacken, Muskel-Spannen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_muskel",
+            "layer": 0
+          },
+          {
+            "id": "skelett",
+            "objekt": "skelett",
+            "layer": 1.4,
+            "at": {
+              "x": 262,
+              "y": 208,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "arm_gestreckt",
+            "objekt": "muskel_arm",
+            "p": {
+              "rahmen": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 244,
+              "y": 106,
+              "s": 0.6
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "arm_gebeugt",
+            "objekt": "muskel_arm",
+            "p": {
+              "rahmen": true,
+              "gebeugt": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 244,
+              "y": 106,
+              "s": 0.6
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "kapsel",
+            "objekt": "kapsel",
+            "layer": 2.2,
+            "start": {
+              "x": 40,
+              "y": 132,
+              "s": 0.55
+            },
+            "end": {
+              "x": 176,
+              "y": 132,
+              "s": 0.55
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Muskeln und Knochen halten uns in Form. Die Knochen sind das Gerüst. Ein Muskel zieht am Knochen, und schon beugt sich der Arm.",
+              "6-8": "Das Skelett ist das Gerüst des Körpers: Die Knochen stützen und schützen. An den Gelenken, zum Beispiel am Ellbogen, kann man sie bewegen. Dazu zieht ein Muskel am Knochen. Er kann nur ziehen, nicht schieben."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Erwachsene haben 206 Knochen, Kinder noch mehr, denn einige wachsen erst später zusammen. Der Körper hat mehr als 600 Muskeln."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Haut und Sinne",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k8",
+        "hintergrund": "bg_sinne",
+        "animation": "Die Kapsel fährt in der Haut nach rechts; die fünf Sinneszeichen erscheinen und wachsen leicht.",
+        "ton": "Sanfte Glöckchen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sinne",
+            "layer": 0
+          },
+          {
+            "id": "auge",
+            "objekt": "auge_gross",
+            "layer": 1.5,
+            "at": {
+              "x": 40,
+              "y": 117,
+              "s": 0.78
+            },
+            "start": {
+              "o": 0.4,
+              "s": 0.68
+            },
+            "end": {
+              "o": 1,
+              "s": 0.78
+            }
+          },
+          {
+            "id": "ohr",
+            "objekt": "ohr_gross",
+            "layer": 1.5,
+            "at": {
+              "x": 95,
+              "y": 117,
+              "s": 0.78
+            },
+            "start": {
+              "o": 0.4,
+              "s": 0.68
+            },
+            "end": {
+              "o": 1,
+              "s": 0.78
+            }
+          },
+          {
+            "id": "nase",
+            "objekt": "nase_gross",
+            "layer": 1.5,
+            "at": {
+              "x": 150,
+              "y": 117,
+              "s": 0.78
+            },
+            "start": {
+              "o": 0.4,
+              "s": 0.68
+            },
+            "end": {
+              "o": 1,
+              "s": 0.78
+            }
+          },
+          {
+            "id": "zunge",
+            "objekt": "zunge_gross",
+            "layer": 1.5,
+            "at": {
+              "x": 205,
+              "y": 117,
+              "s": 0.78
+            },
+            "start": {
+              "o": 0.4,
+              "s": 0.68
+            },
+            "end": {
+              "o": 1,
+              "s": 0.78
+            }
+          },
+          {
+            "id": "hand",
+            "objekt": "hand_gross",
+            "layer": 1.5,
+            "at": {
+              "x": 260,
+              "y": 117,
+              "s": 0.78
+            },
+            "start": {
+              "o": 0.4,
+              "s": 0.68
+            },
+            "end": {
+              "o": 1,
+              "s": 0.78
+            }
+          },
+          {
+            "id": "kapsel",
+            "objekt": "kapsel",
+            "p": {
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 40,
+              "y": 183,
+              "s": 0.55
+            },
+            "end": {
+              "x": 176,
+              "y": 183,
+              "s": 0.55
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Mit den Sinnen entdecken wir die Welt: sehen, hören, riechen, schmecken, fühlen. Die Haut spürt Wärme und Kälte.",
+              "6-8": "Die Kapsel fährt nun durch die Haut. {kind.name} entdeckt die fünf Sinne: Mit den Augen sehen wir, mit den Ohren hören wir, mit der Nase riechen wir und mit der Zunge schmecken wir. Mit der Haut fühlen wir, ob etwas warm, kalt, weich oder piksig ist."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Haut ist das größte Organ des Körpers. Sie schützt uns und fühlt, was uns berührt."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Aussteigen und gesund bleiben",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "k9",
+        "hintergrund": "bg_park",
+        "animation": "Das Kind steigt aus der Kapsel (Überblendung), wird wieder groß und geht nach rechts; der Ball rollt nach rechts zum großen Kind.",
+        "ton": "Funkeln, fröhliche Vögel",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "decke",
+            "objekt": "picknickdecke",
+            "layer": 1,
+            "at": {
+              "x": 172,
+              "y": 150,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "apfel",
+            "objekt": "apfel",
+            "layer": 1.2,
+            "at": {
+              "x": 160,
+              "y": 148,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "buerste",
+            "objekt": "zahnbuerste",
+            "layer": 1.2,
+            "at": {
+              "x": 188,
+              "y": 148,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "gross",
+            "objekt": "grosses_kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 246,
+              "y": 204,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "ball",
+            "objekt": "ball",
+            "layer": 1.8,
+            "start": {
+              "x": 140,
+              "y": 203,
+              "s": 0.55
+            },
+            "end": {
+              "x": 196,
+              "y": 203,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "kapsel_voll",
+            "objekt": "kapsel",
+            "p": {
+              "licht": false
+            },
+            "layer": 2,
+            "at": {
+              "x": 48,
+              "y": 200,
+              "s": 1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            },
+            "slot": "Avatar · kind (in der Kapsel)"
+          },
+          {
+            "id": "kapsel_leer",
+            "objekt": "kapsel",
+            "p": {
+              "leer": true,
+              "licht": false
+            },
+            "layer": 2,
+            "at": {
+              "x": 48,
+              "y": 200,
+              "s": 1
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 56,
+              "y": 200,
+              "s": 0.16,
+              "o": 0
+            },
+            "end": {
+              "x": 116,
+              "y": 204,
+              "s": 0.4,
+              "o": 1
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "funkeln",
+            "objekt": "funkeln",
+            "layer": 2.4,
+            "at": {
+              "x": 70,
+              "y": 150,
+              "s": 1.1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Reise ist zu Ende! {kind.name} wird wieder groß und winkt. Dem Körper tut gut: Bewegung, Schlaf, Obst und Zähneputzen.",
+              "6-8": "Die Reise ist zu Ende. Mit einem Funkeln steigt {kind.name} aus und ist wieder so groß wie vorher. Der Körper ist ein echtes Wunderwerk, und man kann ihm Gutes tun: viel bewegen, genug schlafen, Obst und Gemüse essen und die Zähne putzen. Klein wie ein Reiskorn, auf großer Fahrt!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Schulkinder brauchen etwa 9 bis 11 Stunden Schlaf. Bewegung, Obst, Gemüse und Zähneputzen halten den Körper gesund."
+          }
+        ]
+      }
+    }
+  ]
+}

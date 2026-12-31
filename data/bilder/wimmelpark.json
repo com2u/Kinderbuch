@@ -1,0 +1,1731 @@
+{
+  "id": "wimmelpark",
+  "titel": "Was ist im Park los?",
+  "typ": "wimmelbild",
+  "thema": null,
+  "interaktionen": [
+    {
+      "typ": "suchen",
+      "objekt": "kind",
+      "anzahl": 1
+    },
+    {
+      "typ": "suchen",
+      "objekt": "schmetterling",
+      "anzahl": 8
+    },
+    {
+      "typ": "suchen",
+      "objekt": "frosch",
+      "anzahl": 3
+    },
+    {
+      "typ": "suchen",
+      "objekt": "schnecke",
+      "anzahl": 5
+    },
+    {
+      "typ": "suchen",
+      "objekt": "kueken",
+      "anzahl": 6
+    }
+  ],
+  "daten": {
+    "schema_version": 1,
+    "id": "wimmelpark",
+    "hintergrund": "Park (bg_park) voller Leben",
+    "objekte": [
+      {
+        "id": "hintergrund",
+        "objekt": "bg_park",
+        "layer": 0
+      },
+      {
+        "id": "haus-1",
+        "objekt": "haus",
+        "layer": 0.5,
+        "at": {
+          "x": 58,
+          "y": 125.97,
+          "s": 0.2
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#f4a261",
+          "h": 60
+        }
+      },
+      {
+        "id": "huette-1",
+        "objekt": "huette",
+        "layer": 0.5,
+        "at": {
+          "x": 78,
+          "y": 124.8,
+          "s": 0.2
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "haus-2",
+        "objekt": "haus",
+        "layer": 0.5,
+        "at": {
+          "x": 112,
+          "y": 123.48,
+          "s": 0.24
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#e9c46a",
+          "h": 80
+        }
+      },
+      {
+        "id": "baeckerei-1",
+        "objekt": "baeckerei",
+        "layer": 0.5,
+        "at": {
+          "x": 178,
+          "y": 123.32,
+          "s": 0.2
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "haus-3",
+        "objekt": "haus",
+        "layer": 0.5,
+        "at": {
+          "x": 212,
+          "y": 124.46,
+          "s": 0.22
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#a8dadc",
+          "h": 66
+        }
+      },
+      {
+        "id": "huette-2",
+        "objekt": "huette",
+        "layer": 0.5,
+        "at": {
+          "x": 244,
+          "y": 126.31,
+          "s": 0.2
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "windrad-1",
+        "objekt": "windrad",
+        "layer": 0.5,
+        "at": {
+          "x": 36,
+          "y": 129.59,
+          "s": 0.2
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "baum-1",
+        "objekt": "baum",
+        "layer": 0.8,
+        "at": {
+          "x": 112,
+          "y": 134,
+          "s": 0.42
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "baum-2",
+        "objekt": "baum",
+        "layer": 0.8,
+        "at": {
+          "x": 172,
+          "y": 132,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "baum-3",
+        "objekt": "baum",
+        "layer": 0.8,
+        "at": {
+          "x": 206,
+          "y": 134,
+          "s": 0.44
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "baum-4",
+        "objekt": "baum",
+        "layer": 0.8,
+        "at": {
+          "x": 260,
+          "y": 138,
+          "s": 0.46
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "rutsche-1",
+        "objekt": "rutsche",
+        "layer": 1.51,
+        "at": {
+          "x": 40,
+          "y": 152,
+          "s": 0.42
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "schaukelgeruest-1",
+        "objekt": "schaukelgeruest",
+        "layer": 1.5,
+        "at": {
+          "x": 84,
+          "y": 151,
+          "s": 0.42
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "freund-1",
+        "objekt": "freund",
+        "layer": 1.52,
+        "at": {
+          "x": 22,
+          "y": 156,
+          "s": 0.09
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "hair": "lang",
+          "hairC": "#d9d9d9",
+          "skin": "#8d5524",
+          "coat": "#2e86de",
+          "v": 1
+        }
+      },
+      {
+        "id": "freund-2",
+        "objekt": "freund",
+        "layer": 1.52,
+        "at": {
+          "x": 58,
+          "y": 155,
+          "s": 0.09
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "hair": "locken",
+          "hairC": "#6b3e26",
+          "skin": "#e0a96d",
+          "coat": "#2a9d8f",
+          "v": 2
+        }
+      },
+      {
+        "id": "freund-3",
+        "objekt": "freund",
+        "layer": 1.51,
+        "at": {
+          "x": 70,
+          "y": 154,
+          "s": 0.09
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "down",
+          "expr": "wow",
+          "hair": "kurz",
+          "hairC": "#8a5a2b",
+          "skin": "#f8d0b0",
+          "coat": "#ff7b54",
+          "v": 1
+        }
+      },
+      {
+        "id": "freund-4",
+        "objekt": "freund",
+        "layer": 1.52,
+        "at": {
+          "x": 98,
+          "y": 155,
+          "s": 0.09
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "hair": "lang",
+          "hairC": "#2b2b2b",
+          "skin": "#a9703f",
+          "coat": "#9b5de5",
+          "v": 2
+        },
+        "flip": true
+      },
+      {
+        "id": "elternteil-1",
+        "objekt": "elternteil",
+        "layer": 1.51,
+        "at": {
+          "x": 106,
+          "y": 152,
+          "s": 0.08
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "down",
+          "expr": "happy",
+          "hair": "locken",
+          "hairC": "#b5541c",
+          "skin": "#ffdbac",
+          "coat": "#5cb85c",
+          "rolle": "mama"
+        }
+      },
+      {
+        "id": "ballon-1",
+        "objekt": "ballon",
+        "layer": 1.49,
+        "at": {
+          "x": 12,
+          "y": 148,
+          "s": 0.24
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "ballon-2",
+        "objekt": "ballon",
+        "layer": 1.49,
+        "at": {
+          "x": 20,
+          "y": 146,
+          "s": 0.24
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#2e86de"
+        }
+      },
+      {
+        "id": "baeckerei-2",
+        "objekt": "baeckerei",
+        "layer": 1.49,
+        "at": {
+          "x": 148,
+          "y": 146,
+          "s": 0.34
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "baecker-1",
+        "objekt": "baecker",
+        "layer": 1.52,
+        "at": {
+          "x": 148,
+          "y": 149,
+          "s": 0.08
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy"
+        }
+      },
+      {
+        "id": "freund-5",
+        "objekt": "freund",
+        "layer": 1.51,
+        "at": {
+          "x": 126,
+          "y": 152,
+          "s": 0.08
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "hair": "kurz",
+          "hairC": "#3b2a20",
+          "skin": "#c68642",
+          "coat": "#e63946",
+          "v": 1
+        }
+      },
+      {
+        "id": "freund-6",
+        "objekt": "freund",
+        "layer": 1.51,
+        "at": {
+          "x": 134,
+          "y": 153,
+          "s": 0.08
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "down",
+          "expr": "happy",
+          "hair": "lang",
+          "hairC": "#f2d16b",
+          "skin": "#8d5524",
+          "coat": "#4cc9f0",
+          "v": 2
+        }
+      },
+      {
+        "id": "elternteil-2",
+        "objekt": "elternteil",
+        "layer": 1.51,
+        "at": {
+          "x": 172,
+          "y": 152,
+          "s": 0.08
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "down",
+          "expr": "happy",
+          "hair": "locken",
+          "hairC": "#d9d9d9",
+          "skin": "#e0a96d",
+          "coat": "#f78fb3",
+          "rolle": "papa"
+        }
+      },
+      {
+        "id": "freund-7",
+        "objekt": "freund",
+        "layer": 1.51,
+        "at": {
+          "x": 184,
+          "y": 153,
+          "s": 0.08
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "up",
+          "expr": "wow",
+          "hair": "kurz",
+          "hairC": "#6b3e26",
+          "skin": "#f8d0b0",
+          "coat": "#ffc300",
+          "v": 1
+        },
+        "flip": true
+      },
+      {
+        "id": "eis-1",
+        "objekt": "eis",
+        "layer": 1.53,
+        "at": {
+          "x": 158,
+          "y": 160,
+          "s": 0.15
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "eis-2",
+        "objekt": "eis",
+        "layer": 1.54,
+        "at": {
+          "x": 166,
+          "y": 161,
+          "s": 0.15
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "ballon-3",
+        "objekt": "ballon",
+        "layer": 1.49,
+        "at": {
+          "x": 190,
+          "y": 148,
+          "s": 0.24
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffc300"
+        }
+      },
+      {
+        "id": "ballon-4",
+        "objekt": "ballon",
+        "layer": 1.5,
+        "at": {
+          "x": 196,
+          "y": 150,
+          "s": 0.24
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#9b5de5"
+        }
+      },
+      {
+        "id": "zaun-1",
+        "objekt": "zaun",
+        "layer": 1.5,
+        "at": {
+          "x": 256,
+          "y": 150,
+          "s": 0.55
+        },
+        "lw": 2.6,
+        "p": {
+          "n": 7
+        }
+      },
+      {
+        "id": "heuballen-1",
+        "objekt": "heuballen",
+        "layer": 1.53,
+        "at": {
+          "x": 292,
+          "y": 160,
+          "s": 0.28
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "bauer-1",
+        "objekt": "bauer",
+        "layer": 1.51,
+        "at": {
+          "x": 226,
+          "y": 154,
+          "s": 0.09
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy"
+        }
+      },
+      {
+        "id": "schaf-1",
+        "objekt": "schaf",
+        "layer": 1.53,
+        "at": {
+          "x": 238,
+          "y": 158,
+          "s": 0.26
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "schaf-2",
+        "objekt": "schaf",
+        "layer": 1.52,
+        "at": {
+          "x": 254,
+          "y": 156,
+          "s": 0.26
+        },
+        "lw": 2.6,
+        "flip": true
+      },
+      {
+        "id": "schaf-3",
+        "objekt": "schaf",
+        "layer": 1.52,
+        "at": {
+          "x": 270,
+          "y": 157,
+          "s": 0.26
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "kuh-1",
+        "objekt": "kuh",
+        "layer": 1.51,
+        "at": {
+          "x": 284,
+          "y": 154,
+          "s": 0.25
+        },
+        "lw": 2.6,
+        "flip": true
+      },
+      {
+        "id": "schwein-1",
+        "objekt": "schwein",
+        "layer": 1.56,
+        "at": {
+          "x": 242,
+          "y": 168,
+          "s": 0.28
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "kind-1",
+        "objekt": "kind",
+        "layer": 1.53,
+        "at": {
+          "x": 214,
+          "y": 160,
+          "s": 0.09
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy"
+        }
+      },
+      {
+        "id": "ente-1",
+        "objekt": "ente",
+        "layer": 1.57,
+        "at": {
+          "x": 168,
+          "y": 171,
+          "s": 0.27
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "ente-2",
+        "objekt": "ente",
+        "layer": 1.61,
+        "at": {
+          "x": 150,
+          "y": 183,
+          "s": 0.29
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "ente-3",
+        "objekt": "ente",
+        "layer": 1.56,
+        "at": {
+          "x": 232,
+          "y": 168,
+          "s": 0.26
+        },
+        "lw": 2.6,
+        "flip": true
+      },
+      {
+        "id": "ente-4",
+        "objekt": "ente",
+        "layer": 1.61,
+        "at": {
+          "x": 250,
+          "y": 184,
+          "s": 0.29
+        },
+        "lw": 2.6,
+        "flip": true
+      },
+      {
+        "id": "frosch-1",
+        "objekt": "frosch",
+        "layer": 1.6,
+        "at": {
+          "x": 124,
+          "y": 180,
+          "s": 0.24
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "frosch-2",
+        "objekt": "frosch",
+        "layer": 1.6,
+        "at": {
+          "x": 266,
+          "y": 180,
+          "s": 0.24
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "frosch-3",
+        "objekt": "frosch",
+        "layer": 1.65,
+        "at": {
+          "x": 222,
+          "y": 196,
+          "s": 0.24
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "boot-1",
+        "objekt": "boot",
+        "layer": 1.6,
+        "at": {
+          "x": 200,
+          "y": 178,
+          "s": 0.3
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "freund-8",
+        "objekt": "freund",
+        "layer": 1.62,
+        "at": {
+          "x": 200,
+          "y": 175,
+          "s": 0.075
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "hair": "lang",
+          "hairC": "#8a5a2b",
+          "skin": "#a9703f",
+          "coat": "#2e86de",
+          "v": 2
+        }
+      },
+      {
+        "id": "gummistiefel-1",
+        "objekt": "gummistiefel",
+        "layer": 1.64,
+        "at": {
+          "x": 116,
+          "y": 191,
+          "s": 0.23
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "ball-1",
+        "objekt": "ball",
+        "layer": 1.65,
+        "at": {
+          "x": 212,
+          "y": 196,
+          "s": 0.23
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#2e86de"
+        }
+      },
+      {
+        "id": "picknickdecke-1",
+        "objekt": "picknickdecke",
+        "layer": 1.61,
+        "at": {
+          "x": 52,
+          "y": 184,
+          "s": 0.42
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "picknickkorb-1",
+        "objekt": "picknickkorb",
+        "layer": 1.6,
+        "at": {
+          "x": 40,
+          "y": 181,
+          "s": 0.25
+        },
+        "lw": 2.6,
+        "p": {
+          "offen": true
+        }
+      },
+      {
+        "id": "apfel-1",
+        "objekt": "apfel",
+        "layer": 1.61,
+        "at": {
+          "x": 56,
+          "y": 183,
+          "s": 0.27
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "getraenk-1",
+        "objekt": "getraenk",
+        "layer": 1.61,
+        "at": {
+          "x": 66,
+          "y": 182,
+          "s": 0.23
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "ameise-1",
+        "objekt": "ameise",
+        "layer": 1.62,
+        "at": {
+          "x": 61,
+          "y": 187,
+          "s": 0.28
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "elternteil-3",
+        "objekt": "elternteil",
+        "layer": 1.64,
+        "at": {
+          "x": 34,
+          "y": 192,
+          "s": 0.11
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "down",
+          "expr": "happy",
+          "hair": "locken",
+          "hairC": "#2b2b2b",
+          "skin": "#ffdbac",
+          "coat": "#2a9d8f",
+          "rolle": "mama"
+        }
+      },
+      {
+        "id": "elternteil-4",
+        "objekt": "elternteil",
+        "layer": 1.64,
+        "at": {
+          "x": 74,
+          "y": 191,
+          "s": 0.11
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "hair": "kurz",
+          "hairC": "#b5541c",
+          "skin": "#c68642",
+          "coat": "#ff7b54",
+          "rolle": "papa"
+        },
+        "flip": true
+      },
+      {
+        "id": "freund-9",
+        "objekt": "freund",
+        "layer": 1.59,
+        "at": {
+          "x": 46,
+          "y": 176,
+          "s": 0.1
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "hair": "lang",
+          "hairC": "#3b2a20",
+          "skin": "#8d5524",
+          "coat": "#9b5de5",
+          "v": 2
+        }
+      },
+      {
+        "id": "haustier-1",
+        "objekt": "haustier",
+        "layer": 1.62,
+        "at": {
+          "x": 20,
+          "y": 186,
+          "s": 0.34
+        },
+        "lw": 2.6,
+        "p": {
+          "schlaf": true
+        }
+      },
+      {
+        "id": "huhn-1",
+        "objekt": "huhn",
+        "layer": 1.57,
+        "at": {
+          "x": 104,
+          "y": 172,
+          "s": 0.29
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "huhn-2",
+        "objekt": "huhn",
+        "layer": 1.55,
+        "at": {
+          "x": 124,
+          "y": 166,
+          "s": 0.28
+        },
+        "lw": 2.6,
+        "flip": true
+      },
+      {
+        "id": "huhn-3",
+        "objekt": "huhn",
+        "layer": 1.59,
+        "at": {
+          "x": 92,
+          "y": 178,
+          "s": 0.3
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "kueken-1",
+        "objekt": "kueken",
+        "layer": 1.59,
+        "at": {
+          "x": 112,
+          "y": 176,
+          "s": 0.27
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "kueken-2",
+        "objekt": "kueken",
+        "layer": 1.57,
+        "at": {
+          "x": 98,
+          "y": 170,
+          "s": 0.26
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "kueken-3",
+        "objekt": "kueken",
+        "layer": 1.57,
+        "at": {
+          "x": 118,
+          "y": 172,
+          "s": 0.26
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "kueken-4",
+        "objekt": "kueken",
+        "layer": 1.57,
+        "at": {
+          "x": 134,
+          "y": 170,
+          "s": 0.26
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "elternteil-5",
+        "objekt": "elternteil",
+        "layer": 1.68,
+        "at": {
+          "x": 18,
+          "y": 204,
+          "s": 0.12
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "hair": "locken",
+          "hairC": "#f2d16b",
+          "skin": "#e0a96d",
+          "coat": "#5cb85c",
+          "rolle": "papa"
+        }
+      },
+      {
+        "id": "freund-10",
+        "objekt": "freund",
+        "layer": 1.68,
+        "at": {
+          "x": 34,
+          "y": 205,
+          "s": 0.12
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "hair": "kurz",
+          "hairC": "#d9d9d9",
+          "skin": "#f8d0b0",
+          "coat": "#e63946",
+          "v": 1
+        }
+      },
+      {
+        "id": "haustier-2",
+        "objekt": "haustier",
+        "layer": 1.68,
+        "at": {
+          "x": 52,
+          "y": 204,
+          "s": 0.43
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "ball-2",
+        "objekt": "ball",
+        "layer": 1.68,
+        "at": {
+          "x": 100,
+          "y": 205,
+          "s": 0.25
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "freund-11",
+        "objekt": "freund",
+        "layer": 1.68,
+        "at": {
+          "x": 116,
+          "y": 204,
+          "s": 0.12
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "up",
+          "expr": "wow",
+          "hair": "lang",
+          "hairC": "#6b3e26",
+          "skin": "#a9703f",
+          "coat": "#4cc9f0",
+          "v": 2
+        },
+        "flip": true
+      },
+      {
+        "id": "pfotenspur-1",
+        "objekt": "pfotenspur",
+        "layer": 1.69,
+        "at": {
+          "x": 66,
+          "y": 207,
+          "s": 0.25
+        },
+        "lw": 2.6,
+        "p": {
+          "n": 4,
+          "d": 14
+        }
+      },
+      {
+        "id": "lupe-1",
+        "objekt": "lupe",
+        "layer": 1.68,
+        "at": {
+          "x": 140,
+          "y": 205,
+          "s": 0.25
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "napf-1",
+        "objekt": "napf",
+        "layer": 1.68,
+        "at": {
+          "x": 276,
+          "y": 205,
+          "s": 0.27
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "picknickdecke-2",
+        "objekt": "picknickdecke",
+        "layer": 1.68,
+        "at": {
+          "x": 242,
+          "y": 203,
+          "s": 0.48
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "picknickkorb-2",
+        "objekt": "picknickkorb",
+        "layer": 1.67,
+        "at": {
+          "x": 232,
+          "y": 200,
+          "s": 0.28
+        },
+        "lw": 2.6,
+        "p": {
+          "offen": false
+        }
+      },
+      {
+        "id": "apfel-2",
+        "objekt": "apfel",
+        "layer": 1.67,
+        "at": {
+          "x": 246,
+          "y": 202,
+          "s": 0.3
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "getraenk-2",
+        "objekt": "getraenk",
+        "layer": 1.67,
+        "at": {
+          "x": 254,
+          "y": 200,
+          "s": 0.26
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "ameise-2",
+        "objekt": "ameise",
+        "layer": 1.69,
+        "at": {
+          "x": 250,
+          "y": 206,
+          "s": 0.31
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "huhn-4",
+        "objekt": "huhn",
+        "layer": 1.68,
+        "at": {
+          "x": 222,
+          "y": 205,
+          "s": 0.35
+        },
+        "lw": 2.6,
+        "flip": true
+      },
+      {
+        "id": "kueken-5",
+        "objekt": "kueken",
+        "layer": 1.67,
+        "at": {
+          "x": 270,
+          "y": 200,
+          "s": 0.31
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "kueken-6",
+        "objekt": "kueken",
+        "layer": 1.69,
+        "at": {
+          "x": 226,
+          "y": 207,
+          "s": 0.33
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "freund-12",
+        "objekt": "freund",
+        "layer": 1.65,
+        "at": {
+          "x": 262,
+          "y": 196,
+          "s": 0.11
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "hair": "locken",
+          "hairC": "#8a5a2b",
+          "skin": "#ffdbac",
+          "coat": "#f78fb3",
+          "v": 1
+        },
+        "flip": true
+      },
+      {
+        "id": "haustier-3",
+        "objekt": "haustier",
+        "layer": 1.66,
+        "at": {
+          "x": 285,
+          "y": 198,
+          "s": 0.36
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "sandburg-1",
+        "objekt": "sandburg",
+        "layer": 1.67,
+        "at": {
+          "x": 156,
+          "y": 200,
+          "s": 0.26
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "freund-13",
+        "objekt": "freund",
+        "layer": 1.67,
+        "at": {
+          "x": 170,
+          "y": 202,
+          "s": 0.12
+        },
+        "lw": 2.6,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "hair": "kurz",
+          "hairC": "#2b2b2b",
+          "skin": "#c68642",
+          "coat": "#ffc300",
+          "v": 2
+        }
+      },
+      {
+        "id": "schnecke-1",
+        "objekt": "schnecke",
+        "layer": 1.62,
+        "at": {
+          "x": 132,
+          "y": 186,
+          "s": 0.24
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "schnecke-2",
+        "objekt": "schnecke",
+        "layer": 1.64,
+        "at": {
+          "x": 178,
+          "y": 193,
+          "s": 0.25
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "schnecke-3",
+        "objekt": "schnecke",
+        "layer": 1.56,
+        "at": {
+          "x": 8,
+          "y": 168,
+          "s": 0.21
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "schnecke-4",
+        "objekt": "schnecke",
+        "layer": 1.59,
+        "at": {
+          "x": 286,
+          "y": 176,
+          "s": 0.22
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "schnecke-5",
+        "objekt": "schnecke",
+        "layer": 1.69,
+        "at": {
+          "x": 196,
+          "y": 207,
+          "s": 0.27
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "blume-1",
+        "objekt": "blume",
+        "layer": 1.54,
+        "at": {
+          "x": 8,
+          "y": 162,
+          "s": 0.19
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#f78fb3",
+          "h": 20
+        }
+      },
+      {
+        "id": "blume-2",
+        "objekt": "blume",
+        "layer": 1.56,
+        "at": {
+          "x": 28,
+          "y": 168,
+          "s": 0.2
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffffff",
+          "h": 24
+        }
+      },
+      {
+        "id": "blume-3",
+        "objekt": "blume",
+        "layer": 1.55,
+        "at": {
+          "x": 92,
+          "y": 166,
+          "s": 0.19
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#9b5de5",
+          "h": 28
+        }
+      },
+      {
+        "id": "blume-4",
+        "objekt": "blume",
+        "layer": 1.63,
+        "at": {
+          "x": 104,
+          "y": 190,
+          "s": 0.23
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffd23f",
+          "h": 32
+        }
+      },
+      {
+        "id": "blume-5",
+        "objekt": "blume",
+        "layer": 1.66,
+        "at": {
+          "x": 124,
+          "y": 197,
+          "s": 0.24
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ff7b54",
+          "h": 20
+        }
+      },
+      {
+        "id": "blume-6",
+        "objekt": "blume",
+        "layer": 1.59,
+        "at": {
+          "x": 140,
+          "y": 176,
+          "s": 0.21
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#f78fb3",
+          "h": 24
+        }
+      },
+      {
+        "id": "blume-7",
+        "objekt": "blume",
+        "layer": 1.65,
+        "at": {
+          "x": 150,
+          "y": 196,
+          "s": 0.23
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffffff",
+          "h": 28
+        }
+      },
+      {
+        "id": "blume-8",
+        "objekt": "blume",
+        "layer": 1.63,
+        "at": {
+          "x": 188,
+          "y": 190,
+          "s": 0.23
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#9b5de5",
+          "h": 32
+        }
+      },
+      {
+        "id": "blume-9",
+        "objekt": "blume",
+        "layer": 1.53,
+        "at": {
+          "x": 198,
+          "y": 160,
+          "s": 0.18
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffd23f",
+          "h": 20
+        }
+      },
+      {
+        "id": "blume-10",
+        "objekt": "blume",
+        "layer": 1.5,
+        "at": {
+          "x": 206,
+          "y": 150,
+          "s": 0.17
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ff7b54",
+          "h": 24
+        }
+      },
+      {
+        "id": "blume-11",
+        "objekt": "blume",
+        "layer": 1.55,
+        "at": {
+          "x": 262,
+          "y": 164,
+          "s": 0.19
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#f78fb3",
+          "h": 28
+        }
+      },
+      {
+        "id": "blume-12",
+        "objekt": "blume",
+        "layer": 1.62,
+        "at": {
+          "x": 276,
+          "y": 186,
+          "s": 0.22
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffffff",
+          "h": 32
+        }
+      },
+      {
+        "id": "blume-13",
+        "objekt": "blume",
+        "layer": 1.63,
+        "at": {
+          "x": 290,
+          "y": 190,
+          "s": 0.23
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#9b5de5",
+          "h": 20
+        }
+      },
+      {
+        "id": "blume-14",
+        "objekt": "blume",
+        "layer": 1.66,
+        "at": {
+          "x": 10,
+          "y": 198,
+          "s": 0.24
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffd23f",
+          "h": 24
+        }
+      },
+      {
+        "id": "blume-15",
+        "objekt": "blume",
+        "layer": 1.57,
+        "at": {
+          "x": 78,
+          "y": 170,
+          "s": 0.2
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ff7b54",
+          "h": 28
+        }
+      },
+      {
+        "id": "blume-16",
+        "objekt": "blume",
+        "layer": 1.59,
+        "at": {
+          "x": 180,
+          "y": 178,
+          "s": 0.21
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#f78fb3",
+          "h": 32
+        }
+      },
+      {
+        "id": "blume-17",
+        "objekt": "blume",
+        "layer": 1.53,
+        "at": {
+          "x": 140,
+          "y": 160,
+          "s": 0.18
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffffff",
+          "h": 20
+        }
+      },
+      {
+        "id": "blume-18",
+        "objekt": "blume",
+        "layer": 1.53,
+        "at": {
+          "x": 66,
+          "y": 158,
+          "s": 0.18
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#9b5de5",
+          "h": 24
+        }
+      },
+      {
+        "id": "blume-19",
+        "objekt": "blume",
+        "layer": 1.62,
+        "at": {
+          "x": 166,
+          "y": 186,
+          "s": 0.22
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffd23f",
+          "h": 28
+        }
+      },
+      {
+        "id": "blume-20",
+        "objekt": "blume",
+        "layer": 1.62,
+        "at": {
+          "x": 222,
+          "y": 186,
+          "s": 0.22
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ff7b54",
+          "h": 32
+        }
+      },
+      {
+        "id": "drachen-1",
+        "objekt": "drachen",
+        "layer": 3,
+        "at": {
+          "x": 60,
+          "y": 46,
+          "s": 0.36
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "drachen-2",
+        "objekt": "drachen",
+        "layer": 3,
+        "at": {
+          "x": 150,
+          "y": 30,
+          "s": 0.34
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "drachen-3",
+        "objekt": "drachen",
+        "layer": 3,
+        "at": {
+          "x": 232,
+          "y": 58,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "schmetterling-1",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 40,
+          "y": 84,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#f78fb3"
+        },
+        "flip": true
+      },
+      {
+        "id": "schmetterling-2",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 96,
+          "y": 62,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffd23f"
+        },
+        "flip": true
+      },
+      {
+        "id": "schmetterling-3",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 130,
+          "y": 100,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#9b5de5"
+        },
+        "flip": true
+      },
+      {
+        "id": "schmetterling-4",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 178,
+          "y": 80,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#4cc9f0"
+        },
+        "flip": true
+      },
+      {
+        "id": "schmetterling-5",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 212,
+          "y": 112,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#f78fb3"
+        },
+        "flip": true
+      },
+      {
+        "id": "schmetterling-6",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 262,
+          "y": 92,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffd23f"
+        },
+        "flip": true
+      },
+      {
+        "id": "schmetterling-7",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 20,
+          "y": 130,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#9b5de5"
+        },
+        "flip": true
+      },
+      {
+        "id": "schmetterling-8",
+        "objekt": "schmetterling",
+        "layer": 3,
+        "at": {
+          "x": 168,
+          "y": 124,
+          "s": 0.32
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#4cc9f0"
+        },
+        "flip": true
+      }
+    ],
+    "texte": []
+  }
+}

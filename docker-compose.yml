@@ -1,0 +1,130 @@
+# Kinderbuch (RainbowPopcornFactory) – Entwicklung (specs/01_architektur.md §2); Server: docker-compose.prod.yml (Projekt kinderbuch)
+#   docker compose up                 → frontend, backend, worker, db, redis
+#   docker compose --profile ki up    → zusätzlich Ollama mit Qwen (GPU)
+name: kinderbuch-dev
+
+x-backend-common: &backend-common
+  # Mit der Benutzer-ID des Rechners laufen, damit Dateien in data/ und storage/ dir gehören
+  user: "${UID:-1000}:${GID:-1000}"
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    # Immer aus den POSTGRES_*-Werten gebildet, damit Passwort von Datenbank und Backend nie auseinanderlaufen
+    DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-rpf}:${POSTGRES_PASSWORD:-rpf}@db:5432/${POSTGRES_DB:-rpf}
+    REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+    DATA_DIR: /srv/data
+    STORAGE_DIR: /srv/storage
+    HOME: /tmp
+  volumes:
+    - ./backend:/srv/backend
+    - ./data:/srv/data
+    - ./storage:/srv/storage
+  depends_on:
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "${FRONTEND_PORT:-5173}:5173"
+    environment:
+      API_PROXY_TARGET: http://backend:8000
+      VITE_POLLING: ${VITE_POLLING:-0}
+    volumes:
+      - ./frontend:/srv/frontend
+      - /srv/frontend/node_modules
+      # für die Render-Tests (Seed-Geschichten, Referenzbilder)
+      - ./data:/srv/data:ro
+      - ./specs:/srv/specs:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  backend:
+    <<: *backend-common
+    build:
+      context: ./backend
+      target: backend
+    image: kinderbuch-backend:dev
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+
+  worker:
+    <<: *backend-common
+    build:
+      context: ./backend
+      target: worker
+    image: kinderbuch-worker:dev
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rpf}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rpf}
+      POSTGRES_DB: ${POSTGRES_DB:-rpf}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Browser-Tests (Playwright) – nur mit: bash scripts/e2e.sh
+  e2e:
+    image: mcr.microsoft.com/playwright:v1.66.1-noble
+    profiles: ["test"]
+    working_dir: /srv/frontend
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      BASE_URL: http://frontend:5173
+      HOME: /tmp
+      CI: "1"
+    volumes:
+      - ./frontend:/srv/frontend
+    command: ["npx", "playwright", "test"]
+    depends_on:
+      frontend:
+        condition: service_started
+
+  # Lokales Sprachmodell (Qwen 4.0) – nur mit: docker compose --profile ki up
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ki"]
+    ports:
+      - "${OLLAMA_PORT:-11434}:11434"
+    volumes:
+      - ollama:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  pgdata:
+  ollama:

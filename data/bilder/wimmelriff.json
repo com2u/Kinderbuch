@@ -1,0 +1,1762 @@
+{
+  "id": "wimmelriff",
+  "titel": "Im Korallenriff",
+  "typ": "wimmelbild",
+  "thema": null,
+  "interaktionen": [],
+  "daten": {
+    "schema_version": 1,
+    "id": "wimmelriff",
+    "hintergrund": "Tropisches Korallenriff von der Wasseroberfläche bis zum Sandboden (bg_ri_riff)",
+    "objekte": [
+      {
+        "id": "hintergrund",
+        "objekt": "bg_ri_riff",
+        "layer": 0
+      },
+      {
+        "id": "ri_bootsrumpf-1",
+        "objekt": "ri_bootsrumpf",
+        "layer": 1.02,
+        "at": {
+          "x": 44,
+          "y": 9,
+          "s": 0.4741
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_bootsrumpf-2",
+        "objekt": "ri_bootsrumpf",
+        "layer": 1.02,
+        "at": {
+          "x": 252,
+          "y": 9,
+          "s": 0.3337
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_silberschwarm-1",
+        "objekt": "ri_silberschwarm",
+        "layer": 1.09,
+        "at": {
+          "x": 126,
+          "y": 26,
+          "s": 0.5684
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_silberschwarm-2",
+        "objekt": "ri_silberschwarm",
+        "layer": 1.11,
+        "at": {
+          "x": 22,
+          "y": 38,
+          "s": 0.3411
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_silberschwarm-3",
+        "objekt": "ri_silberschwarm",
+        "layer": 1.2,
+        "at": {
+          "x": 274,
+          "y": 66,
+          "s": 0.3865
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_barrakuda-1",
+        "objekt": "ri_barrakuda",
+        "layer": 1.07,
+        "at": {
+          "x": 196,
+          "y": 22,
+          "s": 0.3927
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_barrakuda-2",
+        "objekt": "ri_barrakuda",
+        "layer": 1.1,
+        "at": {
+          "x": 214,
+          "y": 31,
+          "s": 0.3535
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_barrakuda-3",
+        "objekt": "ri_barrakuda",
+        "layer": 1.07,
+        "at": {
+          "x": 232,
+          "y": 21,
+          "s": 0.3731
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_barrakuda-4",
+        "objekt": "ri_barrakuda",
+        "layer": 1.13,
+        "at": {
+          "x": 206,
+          "y": 40,
+          "s": 0.3338
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_barrakuda-5",
+        "objekt": "ri_barrakuda",
+        "layer": 1.12,
+        "at": {
+          "x": 240,
+          "y": 37,
+          "s": 0.2945
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_barrakuda-6",
+        "objekt": "ri_barrakuda",
+        "layer": 1.11,
+        "at": {
+          "x": 180,
+          "y": 33,
+          "s": 0.3142
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_barrakuda-7",
+        "objekt": "ri_barrakuda",
+        "layer": 1.09,
+        "at": {
+          "x": 250,
+          "y": 28,
+          "s": 0.2749
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "blasen-1",
+        "objekt": "blasen",
+        "layer": 1.04,
+        "at": {
+          "x": 46,
+          "y": 28,
+          "s": 0.2209
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "blasen-2",
+        "objekt": "blasen",
+        "layer": 1.21,
+        "at": {
+          "x": 160,
+          "y": 62,
+          "s": 0.1718
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "blasen-3",
+        "objekt": "blasen",
+        "layer": 1.28,
+        "at": {
+          "x": 282,
+          "y": 84,
+          "s": 0.1964
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "blasen-4",
+        "objekt": "blasen",
+        "layer": 1.32,
+        "at": {
+          "x": 8,
+          "y": 96,
+          "s": 0.1718
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "blasen-5",
+        "objekt": "blasen",
+        "layer": 1.23,
+        "at": {
+          "x": 100,
+          "y": 70,
+          "s": 0.1473
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "ri_manta-1",
+        "objekt": "ri_manta",
+        "layer": 1.21,
+        "at": {
+          "x": 150,
+          "y": 64,
+          "s": 0.5314
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_putzerfisch-1",
+        "objekt": "ri_putzerfisch",
+        "layer": 1.22,
+        "at": {
+          "x": 178,
+          "y": 66,
+          "s": 0.216
+        },
+        "lw": 4.4,
+        "flip": true
+      },
+      {
+        "id": "ri_putzerfisch-2",
+        "objekt": "ri_putzerfisch",
+        "layer": 1.24,
+        "at": {
+          "x": 186,
+          "y": 72,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "flip": true
+      },
+      {
+        "id": "ri_walhai-1",
+        "objekt": "ri_walhai",
+        "layer": 1.07,
+        "at": {
+          "x": 88,
+          "y": 56,
+          "s": 0.313
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "delphin-1",
+        "objekt": "delphin",
+        "layer": 1.31,
+        "at": {
+          "x": 40,
+          "y": 94,
+          "s": 0.3699
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "delphin-2",
+        "objekt": "delphin",
+        "layer": 1.34,
+        "at": {
+          "x": 74,
+          "y": 104,
+          "s": 0.1923
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "ri_riffhai-1",
+        "objekt": "ri_riffhai",
+        "layer": 1.33,
+        "at": {
+          "x": 232,
+          "y": 98,
+          "s": 0.3364
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "schildkroete-1",
+        "objekt": "schildkroete",
+        "layer": 1.47,
+        "at": {
+          "x": 206,
+          "y": 142,
+          "s": 0.36
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "qualle-1",
+        "objekt": "qualle",
+        "layer": 1.22,
+        "at": {
+          "x": 20,
+          "y": 66,
+          "s": 0.2376
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "qualle-2",
+        "objekt": "qualle",
+        "layer": 1.19,
+        "at": {
+          "x": 192,
+          "y": 56,
+          "s": 0.216
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#c9a0f0"
+        }
+      },
+      {
+        "id": "qualle-3",
+        "objekt": "qualle",
+        "layer": 1.13,
+        "at": {
+          "x": 276,
+          "y": 40,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#9fe0f0"
+        }
+      },
+      {
+        "id": "qualle-4",
+        "objekt": "qualle",
+        "layer": 1.3,
+        "at": {
+          "x": 130,
+          "y": 90,
+          "s": 0.1728
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ffd19a"
+        }
+      },
+      {
+        "id": "ri_papageifisch-1",
+        "objekt": "ri_papageifisch",
+        "layer": 1.36,
+        "at": {
+          "x": 114,
+          "y": 108,
+          "s": 0.5546
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_putzerfisch-3",
+        "objekt": "ri_putzerfisch",
+        "layer": 1.33,
+        "at": {
+          "x": 108,
+          "y": 98,
+          "s": 0.3024
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_putzerfisch-4",
+        "objekt": "ri_putzerfisch",
+        "layer": 1.39,
+        "at": {
+          "x": 120,
+          "y": 118,
+          "s": 0.2808
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_putzerfisch-5",
+        "objekt": "ri_putzerfisch",
+        "layer": 1.33,
+        "at": {
+          "x": 130,
+          "y": 100,
+          "s": 0.2592
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_kofferfisch-1",
+        "objekt": "ri_kofferfisch",
+        "layer": 1.33,
+        "at": {
+          "x": 168,
+          "y": 100,
+          "s": 0.3724
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_druecker-1",
+        "objekt": "ri_druecker",
+        "layer": 1.42,
+        "at": {
+          "x": 168,
+          "y": 126,
+          "s": 0.3988
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_kugelfisch-1",
+        "objekt": "ri_kugelfisch",
+        "layer": 1.37,
+        "at": {
+          "x": 188,
+          "y": 110,
+          "s": 0.326
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_doktorfisch-1",
+        "objekt": "ri_doktorfisch",
+        "layer": 1.39,
+        "at": {
+          "x": 46,
+          "y": 118,
+          "s": 0.36
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_doktorfisch-2",
+        "objekt": "ri_doktorfisch",
+        "layer": 1.41,
+        "at": {
+          "x": 62,
+          "y": 124,
+          "s": 0.3257
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_doktorfisch-3",
+        "objekt": "ri_doktorfisch",
+        "layer": 1.44,
+        "at": {
+          "x": 36,
+          "y": 132,
+          "s": 0.3257
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_doktorfisch-4",
+        "objekt": "ri_doktorfisch",
+        "layer": 1.38,
+        "at": {
+          "x": 74,
+          "y": 114,
+          "s": 0.2743
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_doktorfisch-5",
+        "objekt": "ri_doktorfisch",
+        "layer": 1.45,
+        "at": {
+          "x": 56,
+          "y": 134,
+          "s": 0.2914
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_schmetterlingsfisch-1",
+        "objekt": "ri_schmetterlingsfisch",
+        "layer": 1.43,
+        "at": {
+          "x": 92,
+          "y": 130,
+          "s": 0.3478
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_schmetterlingsfisch-2",
+        "objekt": "ri_schmetterlingsfisch",
+        "layer": 1.45,
+        "at": {
+          "x": 104,
+          "y": 134,
+          "s": 0.3112
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_kaiserfisch-1",
+        "objekt": "ri_kaiserfisch",
+        "layer": 1.53,
+        "at": {
+          "x": 80,
+          "y": 158,
+          "s": 0.4457
+        },
+        "lw": 3,
+        "flip": true
+      },
+      {
+        "id": "ri_kaiserfisch-2",
+        "objekt": "ri_kaiserfisch",
+        "layer": 1.4,
+        "at": {
+          "x": 218,
+          "y": 120,
+          "s": 0.3943
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_schmetterlingsfisch-3",
+        "objekt": "ri_schmetterlingsfisch",
+        "layer": 1.41,
+        "at": {
+          "x": 262,
+          "y": 124,
+          "s": 0.3112
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_schmetterlingsfisch-4",
+        "objekt": "ri_schmetterlingsfisch",
+        "layer": 1.39,
+        "at": {
+          "x": 272,
+          "y": 118,
+          "s": 0.2746
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "ri_papageifisch-2",
+        "objekt": "ri_papageifisch",
+        "layer": 1.4,
+        "at": {
+          "x": 22,
+          "y": 120,
+          "s": 0.4086
+        },
+        "lw": 3
+      },
+      {
+        "id": "qualle-5",
+        "objekt": "qualle",
+        "layer": 1.09,
+        "at": {
+          "x": 96,
+          "y": 26,
+          "s": 0.1728
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#f7a8c8"
+        }
+      },
+      {
+        "id": "blasen-6",
+        "objekt": "blasen",
+        "layer": 1.12,
+        "at": {
+          "x": 80,
+          "y": 36,
+          "s": 0.1473
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "blasen-7",
+        "objekt": "blasen",
+        "layer": 1.37,
+        "at": {
+          "x": 14,
+          "y": 112,
+          "s": 0.1473
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "fisch-1",
+        "objekt": "fisch",
+        "layer": 1.39,
+        "at": {
+          "x": 140,
+          "y": 116,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#3aa6e8",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-2",
+        "objekt": "fisch",
+        "layer": 1.41,
+        "at": {
+          "x": 148,
+          "y": 122,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#3aa6e8",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-3",
+        "objekt": "fisch",
+        "layer": 1.41,
+        "at": {
+          "x": 134,
+          "y": 124,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#3aa6e8",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-4",
+        "objekt": "fisch",
+        "layer": 1.38,
+        "at": {
+          "x": 154,
+          "y": 114,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#3aa6e8",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-5",
+        "objekt": "fisch",
+        "layer": 1.36,
+        "at": {
+          "x": 146,
+          "y": 108,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#3aa6e8",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-6",
+        "objekt": "fisch",
+        "layer": 1.41,
+        "at": {
+          "x": 158,
+          "y": 124,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#3aa6e8",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-7",
+        "objekt": "fisch",
+        "layer": 1.44,
+        "at": {
+          "x": 138,
+          "y": 132,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#3aa6e8",
+          "streifen": false
+        }
+      },
+      {
+        "id": "ri_riffhai-2",
+        "objekt": "ri_riffhai",
+        "layer": 1,
+        "at": {
+          "x": 40,
+          "y": 60,
+          "s": 0.1948
+        },
+        "lw": 4.4
+      },
+      {
+        "id": "qualle-6",
+        "objekt": "qualle",
+        "layer": 1.27,
+        "at": {
+          "x": 240,
+          "y": 82,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#f7a8c8"
+        }
+      },
+      {
+        "id": "fisch-8",
+        "objekt": "fisch",
+        "layer": 1.47,
+        "at": {
+          "x": 24,
+          "y": 140,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ff9a4d",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-9",
+        "objekt": "fisch",
+        "layer": 1.48,
+        "at": {
+          "x": 32,
+          "y": 144,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ffb84d",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-10",
+        "objekt": "fisch",
+        "layer": 1.49,
+        "at": {
+          "x": 18,
+          "y": 146,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ff7fa0",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-11",
+        "objekt": "fisch",
+        "layer": 1.46,
+        "at": {
+          "x": 40,
+          "y": 138,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ff8f5d",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-12",
+        "objekt": "fisch",
+        "layer": 1.45,
+        "at": {
+          "x": 30,
+          "y": 134,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ffb84d",
+          "streifen": false
+        }
+      },
+      {
+        "id": "fisch-13",
+        "objekt": "fisch",
+        "layer": 1.45,
+        "at": {
+          "x": 226,
+          "y": 134,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ff8f5d",
+          "streifen": false
+        },
+        "flip": true
+      },
+      {
+        "id": "fisch-14",
+        "objekt": "fisch",
+        "layer": 1.47,
+        "at": {
+          "x": 236,
+          "y": 140,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ff7fa0",
+          "streifen": false
+        },
+        "flip": true
+      },
+      {
+        "id": "fisch-15",
+        "objekt": "fisch",
+        "layer": 1.44,
+        "at": {
+          "x": 246,
+          "y": 132,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ffb84d",
+          "streifen": false
+        },
+        "flip": true
+      },
+      {
+        "id": "fisch-16",
+        "objekt": "fisch",
+        "layer": 1.46,
+        "at": {
+          "x": 254,
+          "y": 138,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ff9a4d",
+          "streifen": false
+        },
+        "flip": true
+      },
+      {
+        "id": "fisch-17",
+        "objekt": "fisch",
+        "layer": 1.43,
+        "at": {
+          "x": 264,
+          "y": 130,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ff7fa0",
+          "streifen": false
+        },
+        "flip": true
+      },
+      {
+        "id": "fisch-18",
+        "objekt": "fisch",
+        "layer": 1.48,
+        "at": {
+          "x": 244,
+          "y": 144,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#ffb84d",
+          "streifen": false
+        },
+        "flip": true
+      },
+      {
+        "id": "ri_roehrenkoralle-1",
+        "objekt": "ri_roehrenkoralle",
+        "layer": 1.52,
+        "at": {
+          "x": 10,
+          "y": 156,
+          "s": 0.4629
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_hirnkoralle-1",
+        "objekt": "ri_hirnkoralle",
+        "layer": 1.51,
+        "at": {
+          "x": 28,
+          "y": 154,
+          "s": 0.4836
+        },
+        "lw": 3
+      },
+      {
+        "id": "koralle-1",
+        "objekt": "koralle",
+        "layer": 1.52,
+        "at": {
+          "x": 46,
+          "y": 157,
+          "s": 0.42
+        },
+        "lw": 3,
+        "p": {
+          "f": "#e86a9a"
+        }
+      },
+      {
+        "id": "ri_geweihkoralle-1",
+        "objekt": "ri_geweihkoralle",
+        "layer": 1.51,
+        "at": {
+          "x": 64,
+          "y": 154,
+          "s": 0.432
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_faecherkoralle-1",
+        "objekt": "ri_faecherkoralle",
+        "layer": 1.52,
+        "at": {
+          "x": 90,
+          "y": 156,
+          "s": 0.42
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_hirnkoralle-2",
+        "objekt": "ri_hirnkoralle",
+        "layer": 1.52,
+        "at": {
+          "x": 110,
+          "y": 157,
+          "s": 0.2901
+        },
+        "lw": 3.6,
+        "p": {}
+      },
+      {
+        "id": "ri_hirnkoralle-3",
+        "objekt": "ri_hirnkoralle",
+        "layer": 1.52,
+        "at": {
+          "x": 214,
+          "y": 156,
+          "s": 0.3869
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_faecherkoralle-2",
+        "objekt": "ri_faecherkoralle",
+        "layer": 1.52,
+        "at": {
+          "x": 240,
+          "y": 155,
+          "s": 0.39
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_geweihkoralle-2",
+        "objekt": "ri_geweihkoralle",
+        "layer": 1.52,
+        "at": {
+          "x": 268,
+          "y": 157,
+          "s": 0.405
+        },
+        "lw": 3,
+        "p": {
+          "f": "#e86a8f"
+        }
+      },
+      {
+        "id": "ri_roehrenkoralle-2",
+        "objekt": "ri_roehrenkoralle",
+        "layer": 1.53,
+        "at": {
+          "x": 288,
+          "y": 160,
+          "s": 0.4243
+        },
+        "lw": 3,
+        "p": {
+          "f": "#d9709a"
+        }
+      },
+      {
+        "id": "koralle-2",
+        "objekt": "koralle",
+        "layer": 1.53,
+        "at": {
+          "x": 230,
+          "y": 158,
+          "s": 0.36
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#ffa94d"
+        }
+      },
+      {
+        "id": "koralle-3",
+        "objekt": "koralle",
+        "layer": 1.53,
+        "at": {
+          "x": 126,
+          "y": 158,
+          "s": 0.36
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#7a8fe8"
+        }
+      },
+      {
+        "id": "ri_roehrenkoralle-3",
+        "objekt": "ri_roehrenkoralle",
+        "layer": 1.57,
+        "at": {
+          "x": 8,
+          "y": 170,
+          "s": 0.5786
+        },
+        "lw": 3,
+        "p": {
+          "f": "#e56f9a"
+        }
+      },
+      {
+        "id": "ri_faecherkoralle-3",
+        "objekt": "ri_faecherkoralle",
+        "layer": 1.55,
+        "at": {
+          "x": 44,
+          "y": 166,
+          "s": 0.51
+        },
+        "lw": 3,
+        "p": {
+          "f": "#7a52c8"
+        }
+      },
+      {
+        "id": "ri_geweihkoralle-3",
+        "objekt": "ri_geweihkoralle",
+        "layer": 1.56,
+        "at": {
+          "x": 96,
+          "y": 168,
+          "s": 0.459
+        },
+        "lw": 3,
+        "p": {
+          "f": "#f08a5c"
+        }
+      },
+      {
+        "id": "ri_anemone-1",
+        "objekt": "ri_anemone",
+        "layer": 1.61,
+        "at": {
+          "x": 24,
+          "y": 182,
+          "s": 0.7776
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_clownfisch-1",
+        "objekt": "ri_clownfisch",
+        "layer": 1.54,
+        "at": {
+          "x": 22,
+          "y": 164,
+          "s": 0.2793
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_clownfisch-2",
+        "objekt": "ri_clownfisch",
+        "layer": 1.56,
+        "at": {
+          "x": 32,
+          "y": 170,
+          "s": 0.2234
+        },
+        "lw": 3.6,
+        "flip": true
+      },
+      {
+        "id": "felsen-1",
+        "objekt": "felsen",
+        "layer": 1.61,
+        "at": {
+          "x": 62,
+          "y": 184,
+          "s": 0.5476
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_garnele-1",
+        "objekt": "ri_garnele",
+        "layer": 1.6,
+        "at": {
+          "x": 56,
+          "y": 176,
+          "s": 0.2051
+        },
+        "lw": 4.4,
+        "flip": true
+      },
+      {
+        "id": "ri_putzerfisch-6",
+        "objekt": "ri_putzerfisch",
+        "layer": 1.58,
+        "at": {
+          "x": 70,
+          "y": 172,
+          "s": 0.2376
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_muraene-1",
+        "objekt": "ri_muraene",
+        "layer": 1.63,
+        "at": {
+          "x": 66,
+          "y": 190,
+          "s": 0.5018
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_kugelfisch-2",
+        "objekt": "ri_kugelfisch",
+        "layer": 1.59,
+        "at": {
+          "x": 106,
+          "y": 178,
+          "s": 0.4891
+        },
+        "lw": 3,
+        "p": {
+          "auf": 1
+        },
+        "flip": true
+      },
+      {
+        "id": "ri_wrack-1",
+        "objekt": "ri_wrack",
+        "layer": 1.63,
+        "at": {
+          "x": 150,
+          "y": 190,
+          "s": 0.5268
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_truhe-1",
+        "objekt": "ri_truhe",
+        "layer": 1.67,
+        "at": {
+          "x": 96,
+          "y": 202,
+          "s": 0.4696
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_anker-1",
+        "objekt": "ri_anker",
+        "layer": 1.69,
+        "at": {
+          "x": 124,
+          "y": 207,
+          "s": 0.36
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_taucherhelm-1",
+        "objekt": "ri_taucherhelm",
+        "layer": 1.69,
+        "at": {
+          "x": 170,
+          "y": 207,
+          "s": 0.3221
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "krake-1",
+        "objekt": "krake",
+        "layer": 1.64,
+        "at": {
+          "x": 203,
+          "y": 178,
+          "s": 0.3366
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_tonkrug-1",
+        "objekt": "ri_tonkrug",
+        "layer": 1.665,
+        "at": {
+          "x": 203,
+          "y": 199,
+          "s": 0.4629
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_roehrenkoralle-4",
+        "objekt": "ri_roehrenkoralle",
+        "layer": 1.56,
+        "at": {
+          "x": 196,
+          "y": 168,
+          "s": 0.5014
+        },
+        "lw": 3,
+        "p": {
+          "f": "#e3b04d"
+        }
+      },
+      {
+        "id": "ri_felsbogen-1",
+        "objekt": "ri_felsbogen",
+        "layer": 1.6,
+        "at": {
+          "x": 250,
+          "y": 180,
+          "s": 0.6148
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_seepferdchen-1",
+        "objekt": "ri_seepferdchen",
+        "layer": 1.55,
+        "at": {
+          "x": 246,
+          "y": 166,
+          "s": 0.3024
+        },
+        "lw": 3.6,
+        "p": {
+          "papa": 1
+        }
+      },
+      {
+        "id": "ri_seepferdchen-2",
+        "objekt": "ri_seepferdchen",
+        "layer": 1.57,
+        "at": {
+          "x": 258,
+          "y": 170,
+          "s": 0.2376
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#e9c14a"
+        },
+        "flip": true
+      },
+      {
+        "id": "ri_geweihkoralle-4",
+        "objekt": "ri_geweihkoralle",
+        "layer": 1.59,
+        "at": {
+          "x": 290,
+          "y": 176,
+          "s": 0.405
+        },
+        "lw": 3,
+        "p": {
+          "f": "#f08a5c"
+        }
+      },
+      {
+        "id": "seegras-1",
+        "objekt": "seegras",
+        "layer": 1.66,
+        "at": {
+          "x": 226,
+          "y": 199,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-2",
+        "objekt": "seegras",
+        "layer": 1.67,
+        "at": {
+          "x": 234,
+          "y": 200,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-3",
+        "objekt": "seegras",
+        "layer": 1.67,
+        "at": {
+          "x": 242,
+          "y": 201,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-4",
+        "objekt": "seegras",
+        "layer": 1.67,
+        "at": {
+          "x": 262,
+          "y": 200,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-5",
+        "objekt": "seegras",
+        "layer": 1.67,
+        "at": {
+          "x": 270,
+          "y": 201,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-6",
+        "objekt": "seegras",
+        "layer": 1.67,
+        "at": {
+          "x": 278,
+          "y": 202,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-7",
+        "objekt": "seegras",
+        "layer": 1.68,
+        "at": {
+          "x": 286,
+          "y": 203,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-8",
+        "objekt": "seegras",
+        "layer": 1.67,
+        "at": {
+          "x": 292,
+          "y": 202,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "seegras-9",
+        "objekt": "seegras",
+        "layer": 1.66,
+        "at": {
+          "x": 218,
+          "y": 198,
+          "s": 0.6
+        },
+        "lw": 3,
+        "p": {
+          "h": 26,
+          "n": 5
+        }
+      },
+      {
+        "id": "ri_seetang-1",
+        "objekt": "ri_seetang",
+        "layer": 1.68,
+        "at": {
+          "x": 216,
+          "y": 205,
+          "s": 0.405
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_seetang-2",
+        "objekt": "ri_seetang",
+        "layer": 1.69,
+        "at": {
+          "x": 290,
+          "y": 206,
+          "s": 0.45
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_seepferdchen-3",
+        "objekt": "ri_seepferdchen",
+        "layer": 1.61,
+        "at": {
+          "x": 232,
+          "y": 184,
+          "s": 0.2592
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#d97b5a"
+        }
+      },
+      {
+        "id": "ri_seenadel-1",
+        "objekt": "ri_seenadel",
+        "layer": 1.65,
+        "at": {
+          "x": 274,
+          "y": 188,
+          "s": 0.2726
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_perlmuschel-1",
+        "objekt": "ri_perlmuschel",
+        "layer": 1.69,
+        "at": {
+          "x": 262,
+          "y": 207,
+          "s": 0.5184
+        },
+        "lw": 3
+      },
+      {
+        "id": "seestern-1",
+        "objekt": "seestern",
+        "layer": 1.67,
+        "at": {
+          "x": 14,
+          "y": 202,
+          "s": 0.4582
+        },
+        "lw": 3,
+        "p": {
+          "f": "#f4a261"
+        }
+      },
+      {
+        "id": "seestern-2",
+        "objekt": "seestern",
+        "layer": 1.69,
+        "at": {
+          "x": 126,
+          "y": 206,
+          "s": 0.3273
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "seestern-3",
+        "objekt": "seestern",
+        "layer": 1.69,
+        "at": {
+          "x": 232,
+          "y": 207,
+          "s": 0.36
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#ffc300"
+        }
+      },
+      {
+        "id": "ri_seeigel-1",
+        "objekt": "ri_seeigel",
+        "layer": 1.65,
+        "at": {
+          "x": 32,
+          "y": 196,
+          "s": 0.2653
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_seeigel-2",
+        "objekt": "ri_seeigel",
+        "layer": 1.68,
+        "at": {
+          "x": 150,
+          "y": 205,
+          "s": 0.2274
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#8a3a9a"
+        }
+      },
+      {
+        "id": "ri_krebs-1",
+        "objekt": "ri_krebs",
+        "layer": 1.67,
+        "at": {
+          "x": 52,
+          "y": 200,
+          "s": 0.2956
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_kammmuschel-1",
+        "objekt": "ri_kammmuschel",
+        "layer": 1.67,
+        "at": {
+          "x": 76,
+          "y": 200,
+          "s": 0.2376
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_kammmuschel-2",
+        "objekt": "ri_kammmuschel",
+        "layer": 1.69,
+        "at": {
+          "x": 160,
+          "y": 207,
+          "s": 0.1944
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#e8c06a"
+        }
+      },
+      {
+        "id": "ri_einsiedler-1",
+        "objekt": "ri_einsiedler",
+        "layer": 1.69,
+        "at": {
+          "x": 64,
+          "y": 208,
+          "s": 0.3436
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_tritonshorn-1",
+        "objekt": "ri_tritonshorn",
+        "layer": 1.7,
+        "at": {
+          "x": 100,
+          "y": 209,
+          "s": 0.3513
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_nacktschnecke-1",
+        "objekt": "ri_nacktschnecke",
+        "layer": 1.69,
+        "at": {
+          "x": 136,
+          "y": 208,
+          "s": 0.3323
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_nacktschnecke-2",
+        "objekt": "ri_nacktschnecke",
+        "layer": 1.64,
+        "at": {
+          "x": 112,
+          "y": 192,
+          "s": 0.2492
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#2f9be0",
+          "k": "#ffd23c"
+        }
+      },
+      {
+        "id": "ri_seegurke-1",
+        "objekt": "ri_seegurke",
+        "layer": 1.69,
+        "at": {
+          "x": 190,
+          "y": 207,
+          "s": 0.3771
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_schlangenstern-1",
+        "objekt": "ri_schlangenstern",
+        "layer": 1.63,
+        "at": {
+          "x": 12,
+          "y": 190,
+          "s": 0.3757
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_schlangenstern-2",
+        "objekt": "ri_schlangenstern",
+        "layer": 1.64,
+        "at": {
+          "x": 184,
+          "y": 193,
+          "s": 0.2817
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#e0a040"
+        }
+      },
+      {
+        "id": "ri_flaschenpost-1",
+        "objekt": "ri_flaschenpost",
+        "layer": 1.69,
+        "at": {
+          "x": 222,
+          "y": 208,
+          "s": 0.4114
+        },
+        "lw": 3
+      },
+      {
+        "id": "ri_languste-1",
+        "objekt": "ri_languste",
+        "layer": 1.69,
+        "at": {
+          "x": 26,
+          "y": 208,
+          "s": 0.352
+        },
+        "lw": 3.6
+      },
+      {
+        "id": "ri_kammmuschel-3",
+        "objekt": "ri_kammmuschel",
+        "layer": 1.69,
+        "at": {
+          "x": 246,
+          "y": 208,
+          "s": 0.216
+        },
+        "lw": 4.4,
+        "p": {
+          "f": "#f6b8d0"
+        }
+      },
+      {
+        "id": "seestern-4",
+        "objekt": "seestern",
+        "layer": 1.7,
+        "at": {
+          "x": 44,
+          "y": 209,
+          "s": 0.2618
+        },
+        "lw": 3.6,
+        "p": {
+          "f": "#9b5de5"
+        }
+      }
+    ],
+    "texte": []
+  }
+}

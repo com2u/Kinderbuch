@@ -1,0 +1,1190 @@
+{
+  "schema_version": 1,
+  "id": "sonnensystem",
+  "titel": "Reise durch das Sonnensystem",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Lernen: Sonne, Planeten, Monde, Kometen",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname}, {kind.name_gen}, {kind.alter} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Eins, zwei, drei – ab ins All!",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz). Größen der Planeten nur qualitativ.",
+    "musik": "ruhige, weite Weltraumklänge"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Start mit der Rakete",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so1",
+        "hintergrund": "bg_raketenstart",
+        "animation": "Die Rakete hebt ab: sie steigt senkrecht nach oben, Nase oben, Feuerstrahl unten.",
+        "ton": "Countdown, Rumpeln, Zischen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_raketenstart",
+            "layer": 0
+          },
+          {
+            "id": "rauch",
+            "objekt": "rauch",
+            "layer": 1.2,
+            "start": {
+              "x": 236,
+              "y": 182,
+              "s": 1.1,
+              "o": 0.2
+            },
+            "end": {
+              "x": 236,
+              "y": 182,
+              "s": 1.7,
+              "o": 0.9
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 236,
+              "y": 178,
+              "s": 1
+            },
+            "end": {
+              "x": 236,
+              "y": 124,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 70,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "at": {
+              "x": 70,
+              "y": 204,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "{kind.name} setzt den Helm auf. Die Rakete ist startklar! Fünf, vier, drei, zwei, eins – los geht es!",
+              "6-8": "Heute darf {kind.name} mit einer Rakete ins Weltall fliegen! {kind.Er_sie} setzt den Raumhelm auf und winkt zum Abschied. Dann zählt der Countdown rückwärts: fünf, vier, drei, zwei, eins – die Rakete hebt ab. Ein heißer Feuerstrahl schiebt sie nach oben, immer höher in den Himmel."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Eine Rakete stößt heiße Gase nach unten aus. Dadurch wird sie nach oben geschoben."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Die Sonne ist ein Stern",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so2",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Die Rakete fliegt nach rechts, die Nase zeigt nach rechts, der Feuerstrahl hinten. Das Kind schwebt leicht.",
+        "ton": "leises Rauschen, warmer Klang",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne_gross",
+            "layer": 1,
+            "at": {
+              "x": 24,
+              "y": 226,
+              "s": 1.45
+            }
+          },
+          {
+            "id": "erde",
+            "objekt": "erde",
+            "lw": 2.5,
+            "layer": 1.2,
+            "at": {
+              "x": 186,
+              "y": 112,
+              "s": 0.22
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 176,
+              "y": 172,
+              "r": 78,
+              "s": 0.62
+            },
+            "end": {
+              "x": 238,
+              "y": 158,
+              "r": 78,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 126,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 126,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 126,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 126,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Im Weltall wird es hell: Das ist die Sonne! Sie ist ein riesiger, glühender Stern. Die Erde ist daneben nur ein winziger Punkt.",
+              "6-8": "{kind.name} fliegt zuerst zur Sonne – aber nur bis auf sicheren Abstand! Die Sonne ist ein Stern: eine riesige Kugel aus glühend heißem Gas. Mehr als eine Million Erden würden hineinpassen. Siehst du den winzigen blauen Punkt? Das ist unsere Erde. Die Sonne schickt Licht und Wärme zu allen Planeten."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Sonne ist ein Stern. Sie leuchtet selbst und gibt uns Licht und Wärme. Schau nie direkt hinein!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Merkur und Venus",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so3",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Die Rakete fliegt nach rechts an Merkur und Venus vorbei (Nase rechts).",
+        "ton": "sanftes Summen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne_gross",
+            "layer": 1,
+            "at": {
+              "x": -28,
+              "y": 205,
+              "s": 1.6
+            }
+          },
+          {
+            "id": "merkur",
+            "objekt": "merkur",
+            "layer": 1.3,
+            "at": {
+              "x": 112,
+              "y": 133,
+              "s": 0.42
+            }
+          },
+          {
+            "id": "venus",
+            "objekt": "venus",
+            "layer": 1.3,
+            "at": {
+              "x": 196,
+              "y": 150,
+              "s": 0.98
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 140,
+              "y": 186,
+              "r": 88,
+              "s": 0.6
+            },
+            "end": {
+              "x": 226,
+              "y": 180,
+              "r": 88,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 84,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 84,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 84,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 84,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Zuerst kommt Merkur, der kleinste Planet. Er ist grau und hat viele Krater. Dann kommt die Venus, in dicke gelbe Wolken gepackt.",
+              "6-8": "Acht Planeten kreisen um die Sonne. Der erste ist Merkur: klein, grau und voller Krater. Er ist der Sonne am nächsten. Der zweite ist die Venus. Sie ist in dicke, gelbliche Wolken gehüllt. Darunter ist es so heiß, dass sie der heißeste Planet von allen ist."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Venus ist der heißeste Planet: Ihre dicken Wolken halten die Wärme fest."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Erde und Mond",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so4",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Raumstation und Satellit ziehen nach rechts, der Mond wandert langsam weiter.",
+        "ton": "sanfte Töne, leises Piepen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "erde",
+            "objekt": "erde",
+            "layer": 1,
+            "at": {
+              "x": 140,
+              "y": 190,
+              "s": 2.9
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "ss_mond",
+            "layer": 1.2,
+            "start": {
+              "x": 226,
+              "y": 112,
+              "s": 0.5
+            },
+            "end": {
+              "x": 240,
+              "y": 102,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "station",
+            "objekt": "raumstation",
+            "layer": 1.6,
+            "start": {
+              "x": 92,
+              "y": 182,
+              "s": 0.5
+            },
+            "end": {
+              "x": 196,
+              "y": 156,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "satellit",
+            "objekt": "satellit",
+            "layer": 1.6,
+            "start": {
+              "x": 196,
+              "y": 208,
+              "s": 0.36
+            },
+            "end": {
+              "x": 256,
+              "y": 196,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 40,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 40,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 40,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 40,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Das ist unsere Erde! Sie ist blau, weil es dort so viel Wasser gibt. Der Mond und die Raumstation kreisen um sie.",
+              "6-8": "Der dritte Planet ist die Erde, unser Zuhause. Von oben sieht sie blau aus, denn viel von ihr ist mit Wasser bedeckt. Nur hier gibt es – soweit wir wissen – Leben. Der Mond begleitet sie auf ihrer Reise. In der Raumstation leben Astronautinnen und Astronauten, und viele Satelliten helfen uns beim Wetter und beim Telefonieren."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Mond braucht etwa einen Monat für eine Runde um die Erde."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Der Mars und der Rover",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so5",
+        "hintergrund": "bg_mars",
+        "animation": "Der Rover fährt nach rechts, die Räder drehen sich, der Mast mit der Kamera zeigt nach vorn (rechts).",
+        "ton": "Wind, leises Surren",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_mars",
+            "layer": 0
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "boden": 1
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 262,
+              "y": 184,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "rover",
+            "objekt": "mars_rover",
+            "layer": 1.6,
+            "start": {
+              "x": 92,
+              "y": 198,
+              "s": 1.15
+            },
+            "end": {
+              "x": 190,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "at": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Auf dem Mars ist alles rot und staubig. Dort fährt ein Rover und macht Fotos. Er forscht für uns.",
+              "6-8": "Auf dem vierten Planeten, dem Mars, landet die Rakete. Der Boden ist rot und staubig. Der Mars ist kleiner als die Erde und hat zwei winzige Monde. Hier fährt ein Rover, ein Roboter auf Rädern. Er hat Kameras und einen Arm, schaut sich Steine an und schickt Bilder zur Erde. Menschen waren noch nie auf dem Mars, Rover aber schon."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Mars ist rot, weil sein Staub viel rostiges Eisen enthält."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Jupiter, der Riese",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so6",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Die Rakete fliegt nach rechts auf Jupiter zu (Nase rechts).",
+        "ton": "tiefes Grollen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "jupiter",
+            "objekt": "jupiter",
+            "layer": 1.3,
+            "at": {
+              "x": 214,
+              "y": 185,
+              "s": 2.1
+            }
+          },
+          {
+            "id": "erde",
+            "objekt": "erde",
+            "lw": 2,
+            "layer": 1.4,
+            "at": {
+              "x": 118,
+              "y": 199,
+              "s": 0.29
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 80,
+              "y": 172,
+              "r": 80,
+              "s": 0.55
+            },
+            "end": {
+              "x": 100,
+              "y": 168,
+              "r": 80,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Jupiter ist riesig! Er ist der größte Planet. Er hat bunte Streifen und einen großen roten Fleck.",
+              "6-8": "Hinter dem Mars wartet Jupiter, der größte Planet von allen. Mehr als tausend Erden würden hineinpassen – die kleine blaue Erde unten siehst du zum Vergleich. Jupiter ist ein Gasplanet und hat keinen festen Boden. Seine Wolken bilden bunte Streifen. Der Große Rote Fleck ist ein Wirbelsturm, der größer ist als die Erde."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Jupiter ist der größte Planet. Er besteht aus Gas, man kann auf ihm nicht landen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Saturn und seine Ringe",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so7",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Die Rakete fliegt nach rechts zu Saturn (Nase rechts).",
+        "ton": "glitzernde, helle Klänge",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "saturn",
+            "objekt": "saturn",
+            "layer": 1.3,
+            "at": {
+              "x": 218,
+              "y": 162,
+              "s": 1.35
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 80,
+              "y": 152,
+              "r": 80,
+              "s": 0.5
+            },
+            "end": {
+              "x": 90,
+              "y": 150,
+              "r": 80,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Saturn trägt wunderschöne Ringe. Sie bestehen aus Eis- und Gesteinsbrocken. Sie sind riesig breit, aber ganz dünn.",
+              "6-8": "Saturn ist der Planet mit den berühmten Ringen. Aus der Nähe sieht man: Sie sind keine feste Scheibe. Sie bestehen aus unzähligen Eis- und Gesteinsbrocken, manche klein wie Sandkörner, manche groß wie ein Haus. Alle kreisen gemeinsam um den Planeten. Auch Saturn ist ein Gasplanet."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Saturns Ringe sind aus Eis- und Gesteinsbrocken. Sie sind sehr breit, aber dünn."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Uranus und Neptun",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so8",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Die Rakete fliegt nach rechts weiter nach draußen (Nase rechts).",
+        "ton": "leiser Wind, Kälteklänge",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "uranus",
+            "objekt": "uranus",
+            "layer": 1.3,
+            "at": {
+              "x": 166,
+              "y": 166,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "neptun",
+            "objekt": "neptun",
+            "layer": 1.3,
+            "at": {
+              "x": 252,
+              "y": 156,
+              "s": 0.92
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 80,
+              "y": 152,
+              "r": 80,
+              "s": 0.55
+            },
+            "end": {
+              "x": 94,
+              "y": 150,
+              "r": 80,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Uranus ist hellblau und kippt auf die Seite. Neptun ist tiefblau und sehr windig. Beide sind eiskalt.",
+              "6-8": "Ganz weit draußen kreisen Uranus und Neptun. Uranus ist hellblau und liegt gleichsam auf der Seite, deshalb stehen seine Ringe fast senkrecht. Neptun ist tiefblau und der äußerste Planet. Dort wehen die stärksten Winde im Sonnensystem. Beide sind eiskalt, denn die Sonne ist sehr weit weg."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Uranus kippt auf die Seite. Neptun hat die stärksten Winde im Sonnensystem."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Kometen und Asteroiden",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so9",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Der Komet fliegt nach links auf die Sonne zu, sein Schweif zeigt nach rechts, von der Sonne weg. Die Rakete fliegt nach links Richtung Heimat (Nase links).",
+        "ton": "Zischen, Klackern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne_gross",
+            "layer": 1,
+            "at": {
+              "x": -44,
+              "y": 200,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "gurtel",
+            "objekt": "asteroiden",
+            "layer": 1.2,
+            "at": {
+              "x": 160,
+              "y": 196,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "komet",
+            "objekt": "komet",
+            "flip": true,
+            "layer": 1.4,
+            "start": {
+              "x": 218,
+              "y": 112,
+              "s": 0.9
+            },
+            "end": {
+              "x": 140,
+              "y": 118,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "ast1",
+            "objekt": "asteroid",
+            "layer": 1.3,
+            "at": {
+              "x": 236,
+              "y": 160,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "ast2",
+            "objekt": "asteroid",
+            "p": {
+              "v": 3
+            },
+            "layer": 1.8,
+            "at": {
+              "x": 112,
+              "y": 176,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 262,
+              "y": 178,
+              "r": -90,
+              "s": 0.6
+            },
+            "end": {
+              "x": 176,
+              "y": 178,
+              "r": -90,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Auf dem Rückweg sieht {kind.name} einen Kometen. Sein Schweif zeigt immer von der Sonne weg. Dann fliegt die Rakete durch viele Gesteinsbrocken.",
+              "6-8": "Auf dem Rückflug begegnet {kind.name} einem Kometen, einem Brocken aus Eis und Staub. Kommt er der Sonne nahe, entsteht ein leuchtender Schweif, und der zeigt immer von der Sonne weg. Danach fliegt die Rakete vorsichtig durch den Asteroidengürtel. Dort kreisen viele Gesteinsbrocken, aber weit auseinander, man kommt gut hindurch."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Schweif eines Kometen zeigt immer von der Sonne weg. Asteroiden sind Gesteinsbrocken zwischen Mars und Jupiter."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 10,
+      "name": "Heimflug und Milchstraße",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "so10",
+        "hintergrund": "bg_sonnensystem",
+        "animation": "Die Rakete fliegt nach rechts auf die wachsende Erde zu (Nase rechts).",
+        "ton": "ruhige Heimkehrmusik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sonnensystem",
+            "layer": 0
+          },
+          {
+            "id": "galaxie",
+            "objekt": "galaxie",
+            "p": {
+              "marker": 1
+            },
+            "layer": 1,
+            "at": {
+              "x": 150,
+              "y": 164,
+              "s": 1
+            }
+          },
+          {
+            "id": "erde",
+            "objekt": "erde",
+            "layer": 1.4,
+            "start": {
+              "x": 252,
+              "y": 176,
+              "s": 1.8
+            },
+            "end": {
+              "x": 254,
+              "y": 184,
+              "s": 2.3
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": 1
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 96,
+              "y": 192,
+              "r": 80,
+              "s": 0.6
+            },
+            "end": {
+              "x": 150,
+              "y": 182,
+              "r": 80,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.3,
+            "start": {
+              "x": 44,
+              "y": 206,
+              "s": 0.4
+            },
+            "end": {
+              "x": 44,
+              "y": 200,
+              "s": 0.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Rakete fliegt nach Hause. Unsere Sonne ist ein Stern von sehr, sehr vielen. Alle zusammen sind die Milchstraße. Willkommen zu Hause, {kind.name}!",
+              "6-8": "Der Heimflug beginnt. Die Sonne ist nur ein Stern von unzähligen. Alle zusammen bilden unsere Galaxie, die Milchstraße. Von außen sieht sie wie ein riesiges Spiralrad aus, der orange Ring zeigt ungefähr, wo unsere Sonne liegt. Dann wird die Erde wieder größer. Zu Hause ist es doch am schönsten!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Sonne ist ein Stern in der Milchstraße – einer von vielen Milliarden."
+          }
+        ]
+      }
+    }
+  ]
+}

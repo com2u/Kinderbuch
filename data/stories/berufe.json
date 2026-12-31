@@ -1,0 +1,879 @@
+{
+  "schema_version": 1,
+  "id": "berufe",
+  "titel": "Wer macht was?",
+  "genre": "alltag",
+  "steckbrief": {
+    "anlass": "Lernen: Berufe kennenlernen",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Und was möchtest du werden?",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite ein Beruf mit Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz)",
+    "musik": "Heitere Marschmusik, je Beruf typische Geräusche"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Was möchtest du werden?",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b1",
+        "hintergrund": "bg_platz",
+        "animation": "Die Berufe treten nacheinander ins Bild.",
+        "ton": "Stimmengewirr, Fanfare",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "a",
+            "objekt": "beruf",
+            "p": {
+              "art": "arzt"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 110,
+              "y": 200,
+              "s": 0.42
+            },
+            "end": {
+              "x": 116,
+              "y": 200,
+              "s": 0.42
+            }
+          },
+          {
+            "id": "b",
+            "objekt": "beruf",
+            "p": {
+              "art": "feuerwehr"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 160,
+              "y": 204,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "c",
+            "objekt": "beruf",
+            "p": {
+              "art": "lehrer"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 210,
+              "y": 202,
+              "s": 0.44
+            }
+          },
+          {
+            "id": "d",
+            "objekt": "beruf",
+            "p": {
+              "art": "busfahrer"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 254,
+              "y": 200,
+              "s": 0.42
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "{kind.name} schaut sich um. So viele Menschen, und alle haben eine Arbeit. Heute lernen wir einige Berufe kennen!",
+              "6-8": "{kind.name} schaut sich um: Ärztin, Feuerwehrmann, Lehrerin, Busfahrer – jeder macht etwas anderes. Heute besucht {kind.name} acht Berufe und fragt, was sie tun und wozu wir sie brauchen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Jeder Beruf hilft allen anderen. Wenn jeder seine Arbeit macht, funktioniert unsere Stadt."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Die Architektin baut Pläne",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b2",
+        "hintergrund": "bg_baustelle",
+        "animation": "Der Kran dreht sich, der Architekt zeigt auf den Plan.",
+        "ton": "Baulärm, Kranmotor",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_baustelle",
+            "layer": 0
+          },
+          {
+            "id": "arch",
+            "objekt": "beruf",
+            "p": {
+              "art": "architekt"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 96,
+              "y": 204,
+              "s": 0.5
+            },
+            "end": {
+              "x": 110,
+              "y": 204,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Architekt plant Häuser. Zuerst zeichnet er alles auf Papier. Danach bauen viele Helfer das Haus.",
+              "6-8": "Der Architekt ist der Baumeister auf dem Papier. Er zeichnet Pläne, wie ein Haus aussehen soll, wo die Türen und Fenster sind und wie hoch es wird. Dann bauen Maurer, Dachdecker und Kranführer nach seinem Plan das Haus."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Bevor ein Haus gebaut wird, zeichnet ein Architekt einen genauen Plan."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Feuerwehr: Hilfe im Notfall",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b3",
+        "hintergrund": "bg_platz",
+        "animation": "Das Feuerwehrauto fährt herein, der Feuerwehrmann läuft hinterher.",
+        "ton": "Sirene, Tatütata",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "wagen",
+            "objekt": "feuerwehrauto",
+            "layer": 1.5,
+            "start": {
+              "x": -60,
+              "y": 196,
+              "s": 1.3
+            },
+            "end": {
+              "x": 196,
+              "y": 196,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "fw",
+            "objekt": "beruf",
+            "p": {
+              "art": "feuerwehr"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 300,
+              "y": 204,
+              "s": 0.5
+            },
+            "end": {
+              "x": 130,
+              "y": 204,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Tatütata! Die Feuerwehr kommt. Sie löscht Feuer und hilft Menschen, die in Not sind. Die Nummer für den Notruf ist 112.",
+              "6-8": "Tatütata! Das Feuerwehrauto kommt mit Blaulicht. Feuerwehrleute löschen Brände, aber sie retten auch Tiere und Menschen in Not, zum Beispiel nach einem Unfall. Im Notfall rufst du die 112 an."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Notrufnummer 112 gilt in ganz Europa. Dort hilft dir die Feuerwehr jederzeit."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Die Müllabfuhr",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b4",
+        "hintergrund": "bg_park",
+        "animation": "Der Müllwagen fährt vor, der Müllmann leert die Tonne.",
+        "ton": "Brummender Motor, Tonnenrumpeln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "wagen",
+            "objekt": "muellwagen",
+            "layer": 1.5,
+            "start": {
+              "x": 20,
+              "y": 196,
+              "s": 1.2
+            },
+            "end": {
+              "x": 190,
+              "y": 196,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "tonne",
+            "objekt": "muelltonne",
+            "layer": 1.6,
+            "at": {
+              "x": 262,
+              "y": 204,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "tonne2",
+            "objekt": "muelltonne",
+            "p": {
+              "f": "#f4c430"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 240,
+              "y": 204,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "mm",
+            "objekt": "beruf",
+            "p": {
+              "art": "muell"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 210,
+              "y": 204,
+              "s": 0.5
+            },
+            "end": {
+              "x": 228,
+              "y": 204,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Müllmann leert die Tonnen. Ohne ihn würde der Müll auf der Straße liegen. Danke, Müllabfuhr!",
+              "6-8": "Früh am Morgen leeren die Männer und Frauen der Müllabfuhr die Tonnen und fahren den Müll weg. Damit nichts verloren geht, trennt man den Müll: Papier, Plastik, Bio und Rest. Vieles davon wird zu Neuem."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Mülltrennung hilft der Umwelt: Aus altem Papier und Plastik wird neues Material."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Die Hausfrau und der Haushalt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b5",
+        "hintergrund": "bg_kueche",
+        "animation": "Die Hausfrau geht zum Herd und rührt im Topf.",
+        "ton": "Töpfeklappern, Radio",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_kueche",
+            "layer": 0
+          },
+          {
+            "id": "regal",
+            "objekt": "kuechenregal",
+            "layer": 1.2,
+            "at": {
+              "x": 150,
+              "y": 104,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "waschmaschine",
+            "objekt": "waschmaschine",
+            "layer": 1.3,
+            "at": {
+              "x": 112,
+              "y": 190,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "kuehlschrank",
+            "objekt": "kuehlschrank",
+            "layer": 1.4,
+            "at": {
+              "x": 272,
+              "y": 196,
+              "s": 1.35
+            }
+          },
+          {
+            "id": "herd",
+            "objekt": "herd",
+            "layer": 1.5,
+            "at": {
+              "x": 224,
+              "y": 198,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "korb",
+            "objekt": "waeschekorb",
+            "layer": 1.7,
+            "at": {
+              "x": 150,
+              "y": 206,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "hf",
+            "objekt": "beruf",
+            "p": {
+              "art": "hausfrau"
+            },
+            "layer": 1.8,
+            "start": {
+              "x": 196,
+              "y": 206,
+              "s": 0.5
+            },
+            "end": {
+              "x": 186,
+              "y": 206,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Zu Hause arbeiten auch Menschen: Sie kochen, waschen und räumen auf. Das ist viel Arbeit, und die ist wichtig!",
+              "6-8": "Auch zu Hause wird gearbeitet. Wer den Haushalt macht, kocht, wäscht, putzt, kauft ein und kümmert sich um die Kinder. Das ist ein richtiger Beruf, auch wenn es kein Geld dafür gibt, und es können Mama, Papa oder andere Familienmitglieder machen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Haushalt und Familie sind echte Arbeit. Alle in der Familie können mithelfen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Im Laden",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b6",
+        "hintergrund": "bg_laden",
+        "animation": "Der Verkäufer winkt und zeigt auf ein Regal.",
+        "ton": "Kassenpiepen, Ladenglocke",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_laden",
+            "layer": 0
+          },
+          {
+            "id": "vk",
+            "objekt": "beruf",
+            "p": {
+              "art": "verkaeufer"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 176,
+              "y": 204,
+              "s": 0.5
+            },
+            "end": {
+              "x": 150,
+              "y": 204,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kasse",
+            "objekt": "kasse",
+            "layer": 1.8,
+            "at": {
+              "x": 150,
+              "y": 206,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Im Laden arbeitet die Verkäuferin. Sie sortiert die Waren ein und hilft uns beim Einkaufen. Wir bezahlen an der Kasse.",
+              "6-8": "Im Laden arbeitet der Verkäufer. Er räumt die Regale ein, berät die Kunden und kassiert. {kind.name} möchte etwas kaufen und fragt nach dem Preis. Mit Geld bezahlt man die Dinge, die jemand hergestellt hat."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Wenn wir etwas kaufen, bezahlen wir mit Geld. So bekommen auch die Menschen Lohn, die es hergestellt haben."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "In der Schule",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b7",
+        "hintergrund": "bg_klasse",
+        "animation": "Die Lehrerin zeigt auf die Tafel.",
+        "ton": "Kreide quietscht, Schulglocke",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_klasse",
+            "layer": 0
+          },
+          {
+            "id": "tafel",
+            "objekt": "tafel",
+            "layer": 1,
+            "at": {
+              "x": 96,
+              "y": 132,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "bank",
+            "objekt": "schulbank",
+            "layer": 1.5,
+            "at": {
+              "x": 230,
+              "y": 196,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "lehr",
+            "objekt": "beruf",
+            "p": {
+              "art": "lehrer"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 190,
+              "y": 206,
+              "s": 0.5
+            },
+            "end": {
+              "x": 166,
+              "y": 206,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Lehrerin bringt uns Lesen, Schreiben und Rechnen bei. Man lernt jeden Tag etwas Neues!",
+              "6-8": "In der Schule erklärt die Lehrerin an der Tafel, wie man liest, schreibt und rechnet. Aber auch, wie die Welt funktioniert. {kind.name} meldet sich und stellt Fragen. Fragen sind in der Schule immer erlaubt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Lehrer helfen uns beim Lernen. Wer fragt, lernt am meisten."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Beim Arzt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b8",
+        "hintergrund": "bg_praxis",
+        "animation": "Der Arzt hört das Herz ab.",
+        "ton": "Leises Piepen, ruhige Musik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_praxis",
+            "layer": 0
+          },
+          {
+            "id": "liege",
+            "objekt": "liege",
+            "layer": 1.5,
+            "at": {
+              "x": 132,
+              "y": 204,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "skelett",
+            "objekt": "skelett",
+            "layer": 1.4,
+            "at": {
+              "x": 278,
+              "y": 204,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "arzt",
+            "objekt": "beruf",
+            "p": {
+              "art": "arzt"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 230,
+              "y": 206,
+              "s": 0.5
+            },
+            "end": {
+              "x": 204,
+              "y": 206,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Ärztin hilft, wenn wir krank sind. Sie hört uns mit dem Stethoskop ab. Das kitzelt nur ein bisschen!",
+              "6-8": "Wenn {kind.name} krank ist, geht es zum Arzt. Er hört mit dem Stethoskop, ob das Herz schön klopft, schaut in den Hals und gibt, wenn nötig, Medizin. Meistens sagt er: „Du wirst bald wieder gesund.“"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Ärztinnen und Ärzte helfen uns, gesund zu werden und gesund zu bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Der Busfahrer bringt uns hin",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b9",
+        "hintergrund": "bg_platz",
+        "animation": "Der Bus fährt ein, der Busfahrer begrüßt die Fahrgäste.",
+        "ton": "Busmotor, Türzischen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "bus",
+            "objekt": "bus",
+            "layer": 1.5,
+            "start": {
+              "x": -60,
+              "y": 196,
+              "s": 1.5
+            },
+            "end": {
+              "x": 180,
+              "y": 196,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "bf",
+            "objekt": "beruf",
+            "p": {
+              "art": "busfahrer"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 300,
+              "y": 204,
+              "s": 0.5
+            },
+            "end": {
+              "x": 250,
+              "y": 204,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Busfahrer bringt viele Menschen sicher ans Ziel. Er fährt jeden Tag dieselbe Strecke.",
+              "6-8": "Zum Schluss steigt {kind.name} in den Bus. Der Busfahrer fährt jeden Tag dieselbe Strecke und bringt viele Menschen zur Arbeit, zur Schule oder zum Einkaufen. Er achtet gut auf alle, die einsteigen. Und {kind.name}? Überlegt schon, was später mal sein Beruf wird."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Ohne Busse und Bahnen kämen viele Menschen nicht zur Arbeit. Und jeder Beruf wird gebraucht."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1133 @@
+{
+  "schema_version": 1,
+  "id": "zeit",
+  "titel": "Es ist schon spät!",
+  "genre": "alltag",
+  "steckbrief": {
+    "anlass": "Lernen: Zeit, Uhr, Kalender",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname}, {kind.alter} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Tick, tack, die Zeit vergeht.",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite ein Zeitthema mit Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz). Zahlen auf Uhren sind gezeichnete Ziffernbalken, kein Text.",
+    "musik": "Ticken, sanfte Spieluhr"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Es ist schon spät!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z1",
+        "hintergrund": "bg_zimmer",
+        "animation": "Der Wecker wackelt, der Mond leuchtet.",
+        "ton": "Ticken, Wecker klingelt leise",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "wecker",
+            "objekt": "wecker",
+            "layer": 1.5,
+            "at": {
+              "x": 190,
+              "y": 176,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "uhr",
+            "objekt": "uhr",
+            "p": {
+              "h": 8,
+              "m": 0
+            },
+            "layer": 1,
+            "at": {
+              "x": 100,
+              "y": 130,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 1,
+            "at": {
+              "x": 250,
+              "y": 60,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Oje, es ist schon spät! Die Uhr zeigt, dass es Zeit fürs Bett ist. Zeit ist wichtig, wir können sie nicht sehen, aber an der Uhr ablesen.",
+              "6-8": "Oje, es ist schon spät! Draußen ist es dunkel, und {kind.name} sollte längst im Bett sein. Aber woher weiß man, wie spät es ist? Man schaut auf die Uhr. Heute lernt {kind.name}, wie man die Zeit liest und einteilt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Zeit kann man nicht anfassen, aber man kann sie messen: mit Uhren."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Stunden und Minuten",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z2",
+        "hintergrund": "bg_zimmer",
+        "animation": "Der Minutenzeiger wandert einmal um die Uhr.",
+        "ton": "Tick-Tack",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "uhr1",
+            "objekt": "uhr",
+            "p": {
+              "h": 3,
+              "m": 0
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 92,
+              "y": 152,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "uhr2",
+            "objekt": "uhr",
+            "p": {
+              "h": 3,
+              "m": 30
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 214,
+              "y": 152,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Ein großer Zeiger und ein kleiner Zeiger. Wenn der große Zeiger einmal rundherum läuft, ist eine Stunde vorbei.",
+              "6-8": "Die Uhr hat zwei Zeiger. Der kurze zeigt die Stunden, der lange die Minuten. Wenn der lange Zeiger einmal ganz herum ist, ist eine Stunde vorbei. Das sind 60 Minuten. Links ist es drei Uhr, rechts ist eine halbe Stunde vergangen: halb vier."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Eine Stunde hat 60 Minuten. Der kurze Zeiger zeigt die Stunden, der lange die Minuten."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "So liest man die Uhr",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z3",
+        "hintergrund": "bg_zimmer",
+        "animation": "Die Zeiger drehen sich zur richtigen Zeit.",
+        "ton": "Tick-Tack, Glockenschlag",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "u1",
+            "objekt": "uhr",
+            "p": {
+              "h": 9,
+              "m": 0
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 70,
+              "y": 152,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "u2",
+            "objekt": "uhr",
+            "p": {
+              "h": 6,
+              "m": 15
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 148,
+              "y": 152,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "u3",
+            "objekt": "uhr",
+            "p": {
+              "h": 12,
+              "m": 30
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 226,
+              "y": 152,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der große Zeiger oben: das ist eine volle Stunde. Unten: halb. Rechts: Viertel nach.",
+              "6-8": "Zeigt der lange Zeiger nach oben, ist es eine volle Stunde, hier neun Uhr. Zeigt er nach rechts, ist es Viertel nach, hier Viertel nach sechs. Zeigt er nach unten, ist es halb, hier halb eins. Mit etwas Übung kann {kind.name} das bald alleine."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der lange Zeiger oben heißt: volle Stunde. Rechts heißt Viertel nach, unten halb."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Die Uhr mit Zahlen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z4",
+        "hintergrund": "bg_zimmer",
+        "animation": "Die Ziffern leuchten auf.",
+        "ton": "Piepsen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "digi",
+            "objekt": "digitaluhr",
+            "p": {
+              "h": 19,
+              "m": 45
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 222,
+              "y": 152,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "uhr",
+            "objekt": "uhr",
+            "p": {
+              "h": 7,
+              "m": 45
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 96,
+              "y": 152,
+              "s": 1.6
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Manche Uhren haben Zahlen statt Zeigern. Die digitale Uhr zeigt: 19 Uhr 45. Das ist Viertel vor acht am Abend.",
+              "6-8": "Manche Uhren haben keine Zeiger, sondern Zahlen: digitale Uhren. Links zeigt die Zeigeruhr Viertel vor acht, rechts steht in Zahlen 19:45. Das ist dieselbe Zeit! Abends zählt die digitale Uhr einfach weiter: nach zwölf kommt dreizehn, vierzehn und so weiter bis vierundzwanzig."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Ein Tag hat 24 Stunden. Die Zeigeruhr zählt zweimal bis zwölf, die digitale Uhr bis 24."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Wie lange dauert zwei Minuten?",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z5",
+        "hintergrund": "bg_zimmer",
+        "animation": "Der Sand rieselt.",
+        "ton": "Leises Rieseln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "sand",
+            "objekt": "sanduhr",
+            "p": {
+              "t": 0.3
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 200,
+              "y": 172,
+              "s": 1.8
+            },
+            "end": {
+              "x": 200,
+              "y": 172,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "sand2",
+            "objekt": "sanduhr",
+            "p": {
+              "t": 0.8
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 258,
+              "y": 172,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Zähneputzen dauert zwei Minuten. Die Sanduhr hilft dabei. Wenn der Sand unten ist, sind die Zähne sauber.",
+              "6-8": "Wie lange muss man Zähne putzen? Zwei Minuten! Aber wie viel ist das? Eine Sanduhr hilft: Der Sand rieselt langsam von oben nach unten. Ist alles unten, ist die Zeit vorbei. Links ist noch viel oben, rechts fast nichts mehr. Wenn man etwas gerne macht, vergeht die Zeit schneller. Wenn man warten muss, dauert sie länger – obwohl sie gleich lang ist."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Mit einer Sanduhr kann man Zeit sichtbar machen: Der Sand läuft immer gleich schnell."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Tag und Nacht",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z6",
+        "hintergrund": "bg_land",
+        "animation": "Die Sonne wandert, der Mond kommt hervor.",
+        "ton": "Vogelgezwitscher, später Grillen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 1,
+            "start": {
+              "x": 60,
+              "y": 110,
+              "s": 0.9
+            },
+            "end": {
+              "x": 130,
+              "y": 96,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 1,
+            "start": {
+              "x": 260,
+              "y": 100,
+              "s": 0.7,
+              "o": 0.3
+            },
+            "end": {
+              "x": 250,
+              "y": 92,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Am Tag scheint die Sonne. In der Nacht kommt der Mond. Dann schlafen wir.",
+              "6-8": "Wenn die Sonne am Himmel steht, ist Tag, und wenn sie weg ist, ist Nacht. Das kommt davon, dass sich die Erde dreht, einmal in 24 Stunden. {kind.name} steht am Morgen auf, ist am Mittag in der Schule oder beim Spielen, am Abend wird es dunkel, und in der Nacht schlafen wir und ruhen uns aus."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Erde dreht sich einmal in 24 Stunden um sich selbst. Das ergibt Tag und Nacht."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Die Woche hat sieben Tage",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z7",
+        "hintergrund": "bg_zimmer",
+        "animation": "Der Kalender blättert, ein Tag leuchtet auf.",
+        "ton": "Blättern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "k1",
+            "objekt": "kalender",
+            "p": {
+              "tag": 2,
+              "farbe": "#2e86de"
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 226,
+              "y": 152,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "b1",
+            "objekt": "ball",
+            "layer": 1.6,
+            "at": {
+              "x": 60,
+              "y": 205,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "b2",
+            "objekt": "ball",
+            "layer": 1.6,
+            "at": {
+              "x": 240,
+              "y": 205,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag und Sonntag. Sieben Tage – und dann fängt es wieder von vorne an.",
+              "6-8": "Eine Woche hat sieben Tage: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag und Sonntag. Am Wochenende, also Samstag und Sonntag, ist keine Schule. Im Kalender sind sie orange. Danach fängt die nächste Woche wieder mit Montag an."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Eine Woche hat sieben Tage. Samstag und Sonntag nennt man das Wochenende."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Monate und Jahreszeiten",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z8",
+        "hintergrund": "bg_land",
+        "animation": "Die Jahreszeiten wechseln nacheinander.",
+        "ton": "Vogel, Wind, Regen, Glöckchen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "layer": 0
+          },
+          {
+            "id": "k1",
+            "objekt": "kalender",
+            "p": {
+              "farbe": "#5cb85c"
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 72,
+              "y": 162,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "k2",
+            "objekt": "kalender",
+            "p": {
+              "farbe": "#f4b400"
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 132,
+              "y": 162,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "k3",
+            "objekt": "kalender",
+            "p": {
+              "farbe": "#e08a2e"
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 192,
+              "y": 162,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "k4",
+            "objekt": "kalender",
+            "p": {
+              "farbe": "#2e86de"
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 252,
+              "y": 162,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "blume",
+            "objekt": "blume",
+            "layer": 1.6,
+            "at": {
+              "x": 72,
+              "y": 196,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 1.4,
+            "at": {
+              "x": 132,
+              "y": 84,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "baum",
+            "objekt": "baum",
+            "layer": 1.6,
+            "at": {
+              "x": 192,
+              "y": 198,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "schnee",
+            "objekt": "schnee",
+            "layer": 3,
+            "start": {
+              "o": 0.3
+            },
+            "end": {
+              "o": 0.7
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Zwölf Monate gibt es im Jahr. Frühling, Sommer, Herbst und Winter: das sind die vier Jahreszeiten.",
+              "6-8": "Ein Jahr hat zwölf Monate. Je drei Monate gehören zu einer Jahreszeit: Im Frühling blüht die Blume, im Sommer scheint die Sonne heiß, im Herbst fallen die Blätter, im Winter schneit es. Danach beginnt wieder der Frühling."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Ein Jahr hat 12 Monate und vier Jahreszeiten: Frühling, Sommer, Herbst, Winter."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Silvester und Neujahr",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z9",
+        "hintergrund": "bg_silvester",
+        "animation": "Die Raketen steigen auf und platzen zu buntem Feuerwerk, der Sektkorken knallt, im Glas steigen Perlen auf, Konfetti schwebt.",
+        "ton": "Feuerwerk, Korkenknall, Glocke schlägt zwölf",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_silvester",
+            "layer": 0
+          },
+          {
+            "id": "mond",
+            "objekt": "sv_mond",
+            "layer": 1,
+            "at": {
+              "x": 172,
+              "y": 42,
+              "s": 1.05
+            }
+          },
+          {
+            "id": "erde",
+            "objekt": "sv_zeitzonen",
+            "layer": 1.1,
+            "at": {
+              "x": 252,
+              "y": 150,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "rak1",
+            "objekt": "sv_rakete",
+            "p": {
+              "h": 70,
+              "r": 22,
+              "f": "#ffd23f",
+              "g": "#ff5d8f",
+              "b": -2.3,
+              "dauer": 3.6
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 86,
+              "y": 168,
+              "s": 1
+            }
+          },
+          {
+            "id": "rak2",
+            "objekt": "sv_rakete",
+            "p": {
+              "h": 76,
+              "r": 22,
+              "f": "#5cd6ff",
+              "g": "#ffffff",
+              "art": "ring",
+              "b": -1.5,
+              "dauer": 4.2
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 120,
+              "y": 168,
+              "s": 1
+            }
+          },
+          {
+            "id": "rak3",
+            "objekt": "sv_rakete",
+            "p": {
+              "h": 74,
+              "r": 24,
+              "f": "#ff9f1c",
+              "g": "#9b5de5",
+              "art": "weide",
+              "b": -2.9,
+              "dauer": 3.9
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 186,
+              "y": 168,
+              "s": 1
+            }
+          },
+          {
+            "id": "fw1",
+            "objekt": "sv_feuerwerk",
+            "p": {
+              "r": 14,
+              "f": "#7bed9f",
+              "g": "#ffffff",
+              "b": -1.1,
+              "dauer": 3.2
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 36,
+              "y": 104,
+              "s": 1
+            }
+          },
+          {
+            "id": "fw2",
+            "objekt": "sv_feuerwerk",
+            "p": {
+              "r": 13,
+              "f": "#ff6b6b",
+              "g": "#ffd23f",
+              "art": "ring",
+              "b": -0.4,
+              "dauer": 2.8
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 238,
+              "y": 72,
+              "s": 1
+            }
+          },
+          {
+            "id": "tisch",
+            "objekt": "sv_stehtisch",
+            "layer": 1.5,
+            "at": {
+              "x": 152,
+              "y": 198,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "flasche",
+            "objekt": "sv_sektflasche",
+            "layer": 1.6,
+            "at": {
+              "x": 140,
+              "y": 144,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "glas1",
+            "objekt": "sv_sektglas",
+            "p": {
+              "voll": 0.75
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 160,
+              "y": 144,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "glas2",
+            "objekt": "sv_sektglas",
+            "p": {
+              "voll": 0.6,
+              "b": 1.1
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 170,
+              "y": 145,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "freund1",
+            "objekt": "freund",
+            "p": {
+              "v": 1,
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 104,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · freund1"
+          },
+          {
+            "id": "freund2",
+            "objekt": "freund",
+            "p": {
+              "v": 2,
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 204,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · freund2"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "konfetti",
+            "objekt": "sv_konfetti",
+            "p": {
+              "w": 250,
+              "hoch": 110,
+              "n": 44
+            },
+            "layer": 3,
+            "at": {
+              "x": 148,
+              "y": 176,
+              "s": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Heute ist Silvester! Um Mitternacht steigen Raketen in den Nachthimmel, und alle rufen: „Frohes neues Jahr!“ Auf der anderen Seite der Erde ist jetzt noch Tag.",
+              "6-8": "Heute ist Silvester, der letzte Abend im Jahr. Um Mitternacht beginnt das neue Jahr: {kind.name} und die Freunde stoßen an – die Großen mit Sekt, die Kinder mit Traubensaft –, und Raketen leuchten am dunklen Himmel. Neujahr kommt aber nicht überall gleichzeitig: Die Erde dreht sich, und wo bei uns Nacht ist, ist anderswo noch Tag. Frohes neues Jahr!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Wenn bei uns Mittag ist, beginnt in Neuseeland schon das neue Jahr. Die Erde hat viele Zeitzonen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 10,
+      "name": "Wie alt bist du?",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "z10",
+        "hintergrund": "bg_zimmer",
+        "animation": "Der Kalendertag blinkt, die Ballons schaukeln.",
+        "ton": "Geburtstagslied, dann leises Gute-Nacht-Lied",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "kuchen",
+            "objekt": "kuchen",
+            "layer": 1.5,
+            "at": {
+              "x": 150,
+              "y": 190,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "k",
+            "objekt": "kalender",
+            "p": {
+              "tag": 14,
+              "farbe": "#e63946"
+            },
+            "layer": 1,
+            "at": {
+              "x": 230,
+              "y": 120,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "b1",
+            "objekt": "ballon",
+            "layer": 1,
+            "at": {
+              "x": 74,
+              "y": 114,
+              "s": 1
+            }
+          },
+          {
+            "id": "b2",
+            "objekt": "ballon",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 120,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Ein Jahr ist vorbei: Heute ist Geburtstag! Wieder ein Jahr älter. Und nun ab ins Bett – morgen ist ein neuer Tag.",
+              "6-8": "Wenn der Tag im Kalender kommt, an dem {kind.name} geboren wurde, ist Geburtstag: ein Jahr ist vergangen, und man ist ein Jahr älter. {kind.name} wird bald {kind.alter}. Jetzt aber schnell ins Bett. Morgen ist ein neuer Tag, und Zeit ist kostbar. Gute Nacht!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Ein Jahr hat 365 Tage. Mit jedem Geburtstag ist man ein Jahr älter."
+          }
+        ]
+      }
+    }
+  ]
+}

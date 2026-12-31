@@ -1,0 +1,59 @@
+[project]
+name = "rainbowpopcornfactory-backend"
+version = "0.1.0"
+description = "Backend der RainbowPopcornFactory (FastAPI)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "sqlalchemy>=2.0.30",
+    "alembic>=1.13",
+    "psycopg[binary]>=3.2",
+    "redis>=5.0",
+    "arq>=0.26",
+    "pyyaml>=6.0",
+    "defusedxml>=0.7",
+    "python-multipart>=0.0.9",
+    "httpx>=0.27",
+    # Vorlesen auf dem Server (docs/03 Nr. 137): Piper (GPL-3.0, läuft lokal auf der CPU) und MP3-Kodierung
+    "piper-tts>=1.3",
+    "lameenc>=1.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+# Deutsche Typografie (– „“) in Texten und Kommentaren ist erwünscht
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+known-third-party = ["alembic"]
+
+[tool.ruff.lint.per-file-ignores]
+# Prompt-Texte für die KI: lange Zeilen sind dort gewollt
+"app/ai/operationen.py" = ["E501"]
+"app/ai/svg_erzeugung.py" = ["E501"]
+"app/services/katalog_import.py" = ["E501"]

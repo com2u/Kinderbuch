@@ -1,0 +1,94 @@
+# Testliste „Prompt → Operationen“ (Abnahme WP-10): 20 Wünsche mit dem erwarteten Ergebnis.
+# Seiten aus data/stories/geburtstagsmorgen.json. Prüfen mit dem echten Modell:
+#   docker compose exec backend python -m app.cli ki-bewerten
+#
+# erwartet: Liste von Bedingungen; jede muss von mindestens einer gültigen Operation erfüllt werden.
+#   op, id, katalog, achse, wert, typ, bild: müssen übereinstimmen
+#   x, y, s, r, o, ebene: "+" größer als vorher, "-" kleiner als vorher, "<148" / ">105" Vergleich, Zahl = ±10 %
+#   enthaelt: Text kommt vor · anzahl: so viele passende Operationen (Standard 1)
+#   keine: true → es darf keine gültige Operation geben
+faelle:
+  - prompt: Mach das größer
+    seite: 1
+    auswahl: [haustier]
+    erwartet: [{ op: transform, id: haustier, s: "+" }]
+
+  - prompt: Schieb den Hund nach rechts
+    seite: 1
+    erwartet: [{ op: transform, id: haustier, x: "+" }]
+
+  - prompt: Der Hund soll schlafen
+    seite: 1
+    erwartet: [{ op: set_variant, id: haustier, achse: schlaf, wert: true }]
+
+  - prompt: Mia soll beide Arme hochreißen
+    seite: 1
+    erwartet: [{ op: set_variant, id: kind, achse: arms, wert: up }]
+
+  - prompt: Noch zwei Ballons links
+    seite: 1
+    erwartet: [{ op: add_instance, katalog: ballon, anzahl: 2, x: "<148" }]
+
+  - prompt: Entferne den gelben Ballon
+    seite: 1
+    erwartet: [{ op: delete, id: ballon3 }]
+
+  - prompt: Lösch den lila Ballon
+    seite: 1
+    erwartet: [{ op: delete, id: ballon4 }]
+
+  - prompt: Dreh das ein bisschen nach links
+    seite: 1
+    auswahl: [kuchen]
+    erwartet: [{ op: transform, id: kuchen, r: "<0" }]
+
+  - prompt: "Ändere den Untertitel in: Ein Tag nur für Mia"
+    seite: 1
+    erwartet: [{ op: set_text, id: t1, enthaelt: "Ein Tag nur für" }]
+
+  - prompt: Lass den Hund „Wuff!“ rufen
+    seite: 1
+    erwartet: [{ op: add_text, typ: blase, enthaelt: "Wuff" }]
+
+  - prompt: Mach es halb durchsichtig
+    seite: 1
+    auswahl: [kuchen]
+    erwartet: [{ op: transform, id: kuchen, o: "-" }]
+
+  - prompt: Kopier das
+    seite: 1
+    auswahl: [kind]
+    erwartet: [{ op: copy, id: kind }]
+
+  - prompt: Bring den Kuchen ganz nach vorne
+    seite: 1
+    erwartet: [{ op: reorder, id: kuchen, ebene: "+" }]
+
+  - prompt: Die Kerzen sollen aus sein
+    seite: 4
+    erwartet: [{ op: set_variant, id: kuchen, achse: flammen, wert: false }]
+
+  - prompt: Papa soll staunen
+    seite: 4
+    erwartet: [{ op: set_variant, id: papa, achse: expr, wert: wow }]
+
+  - prompt: Am Ende soll der Hund bis zum Tisch laufen
+    seite: 4
+    bild: ende
+    erwartet: [{ op: transform, id: haustier, bild: ende, x: "+" }]
+
+  - prompt: Mach daraus einen Park
+    seite: 1
+    erwartet: [{ op: set_background, katalog: bg_park }]
+
+  - prompt: Füge oben rechts eine Sonne ein
+    seite: 1
+    erwartet: [{ op: add_instance, katalog: sonne, x: ">148", y: "<105" }]
+
+  - prompt: Erzeuge einen ganz neuen Drachen mit grünen Flügeln
+    seite: 1
+    erwartet: [{ keine: true }]
+
+  - prompt: "Füge unten links eine Erzählbox ein: Heute ist ein besonderer Tag."
+    seite: 1
+    erwartet: [{ op: add_text, typ: erzaehl, enthaelt: "besonderer Tag", x: "<148", y: ">105" }]

@@ -1,0 +1,5211 @@
+{
+  "id": "wimmeleuropa",
+  "titel": "Eine Reise durch Europa",
+  "typ": "wimmelbild",
+  "thema": null,
+  "interaktionen": [],
+  "daten": {
+    "schema_version": 1,
+    "id": "wimmeleuropa",
+    "hintergrund": "Europakarte voller Wahrzeichen",
+    "objekte": [
+      {
+        "id": "hintergrund",
+        "objekt": "bg_europa",
+        "layer": 0
+      },
+      {
+        "id": "segelschiff-1",
+        "objekt": "segelschiff",
+        "layer": 1.26,
+        "at": {
+          "x": 50,
+          "y": 78,
+          "s": 0.0853
+        },
+        "lw": 5
+      },
+      {
+        "id": "wal-1",
+        "objekt": "wal",
+        "layer": 1.21,
+        "at": {
+          "x": 36,
+          "y": 62,
+          "s": 0.0566
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-1",
+        "objekt": "delphin",
+        "layer": 1.22,
+        "at": {
+          "x": 60,
+          "y": 66,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-1",
+        "objekt": "moewen",
+        "layer": 1.2,
+        "at": {
+          "x": 70,
+          "y": 60,
+          "s": 0.1739
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-1",
+        "objekt": "schiff",
+        "layer": 1.4,
+        "at": {
+          "x": 40,
+          "y": 120,
+          "s": 0.08
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-2",
+        "objekt": "delphin",
+        "layer": 1.47,
+        "at": {
+          "x": 52,
+          "y": 140,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "wal-2",
+        "objekt": "wal",
+        "layer": 1.5,
+        "at": {
+          "x": 38,
+          "y": 150,
+          "s": 0.0566
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-1",
+        "objekt": "segelboot",
+        "layer": 1.53,
+        "at": {
+          "x": 58,
+          "y": 160,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "containerschiff-1",
+        "objekt": "containerschiff",
+        "layer": 1.35,
+        "at": {
+          "x": 56,
+          "y": 105,
+          "s": 0.0805
+        },
+        "lw": 5
+      },
+      {
+        "id": "fisch-1",
+        "objekt": "fisch",
+        "layer": 1.33,
+        "at": {
+          "x": 30,
+          "y": 100,
+          "s": 0.0811
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelschiff-2",
+        "objekt": "segelschiff",
+        "layer": 1.58,
+        "at": {
+          "x": 30,
+          "y": 175,
+          "s": 0.0853
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-2",
+        "objekt": "moewen",
+        "layer": 1.59,
+        "at": {
+          "x": 62,
+          "y": 176,
+          "s": 0.1739
+        },
+        "lw": 5
+      },
+      {
+        "id": "wikingerschiff-1",
+        "objekt": "wikingerschiff",
+        "layer": 1.13,
+        "at": {
+          "x": 112,
+          "y": 38,
+          "s": 0.0978
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelschiff-3",
+        "objekt": "segelschiff",
+        "layer": 1.18,
+        "at": {
+          "x": 95,
+          "y": 55,
+          "s": 0.0775
+        },
+        "lw": 5
+      },
+      {
+        "id": "wal-3",
+        "objekt": "wal",
+        "layer": 1.08,
+        "at": {
+          "x": 80,
+          "y": 25,
+          "s": 0.0566
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-3",
+        "objekt": "delphin",
+        "layer": 1.07,
+        "at": {
+          "x": 120,
+          "y": 20,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-2",
+        "objekt": "schiff",
+        "layer": 1.13,
+        "at": {
+          "x": 70,
+          "y": 40,
+          "s": 0.08
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-3",
+        "objekt": "moewen",
+        "layer": 1.23,
+        "at": {
+          "x": 100,
+          "y": 70,
+          "s": 0.1739
+        },
+        "lw": 5
+      },
+      {
+        "id": "wikingerschiff-2",
+        "objekt": "wikingerschiff",
+        "layer": 1.23,
+        "at": {
+          "x": 119,
+          "y": 68,
+          "s": 0.0978
+        },
+        "lw": 5
+      },
+      {
+        "id": "containerschiff-2",
+        "objekt": "containerschiff",
+        "layer": 1.28,
+        "at": {
+          "x": 128,
+          "y": 84,
+          "s": 0.0805
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-2",
+        "objekt": "segelboot",
+        "layer": 1.25,
+        "at": {
+          "x": 133.3,
+          "y": 74.7,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-3",
+        "objekt": "schiff",
+        "layer": 1.32,
+        "at": {
+          "x": 122,
+          "y": 96,
+          "s": 0.07
+        },
+        "lw": 5
+      },
+      {
+        "id": "robbe-1",
+        "objekt": "robbe",
+        "layer": 1.3,
+        "at": {
+          "x": 137,
+          "y": 91,
+          "s": 0.0686
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-3",
+        "objekt": "segelboot",
+        "layer": 1.28,
+        "at": {
+          "x": 157.8,
+          "y": 83.8,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelschiff-4",
+        "objekt": "segelschiff",
+        "layer": 1.26,
+        "at": {
+          "x": 177.0,
+          "y": 79.0,
+          "s": 0.062
+        },
+        "lw": 5
+      },
+      {
+        "id": "containerschiff-3",
+        "objekt": "containerschiff",
+        "layer": 1.29,
+        "at": {
+          "x": 176,
+          "y": 88,
+          "s": 0.069
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-4",
+        "objekt": "segelboot",
+        "layer": 1.17,
+        "at": {
+          "x": 191,
+          "y": 50,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-4",
+        "objekt": "schiff",
+        "layer": 1.19,
+        "at": {
+          "x": 184,
+          "y": 56,
+          "s": 0.06
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelschiff-5",
+        "objekt": "segelschiff",
+        "layer": 1.47,
+        "at": {
+          "x": 88,
+          "y": 142,
+          "s": 0.0698
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-4",
+        "objekt": "delphin",
+        "layer": 1.5,
+        "at": {
+          "x": 96,
+          "y": 150,
+          "s": 0.0353
+        },
+        "lw": 5
+      },
+      {
+        "id": "jacht-1",
+        "objekt": "jacht",
+        "layer": 1.56,
+        "at": {
+          "x": 133,
+          "y": 168,
+          "s": 0.0485
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelschiff-6",
+        "objekt": "segelschiff",
+        "layer": 1.62,
+        "at": {
+          "x": 150,
+          "y": 186,
+          "s": 0.0698
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-5",
+        "objekt": "delphin",
+        "layer": 1.62,
+        "at": {
+          "x": 128,
+          "y": 187,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-5",
+        "objekt": "schiff",
+        "layer": 1.58,
+        "at": {
+          "x": 140,
+          "y": 174,
+          "s": 0.06
+        },
+        "lw": 5
+      },
+      {
+        "id": "luzzu-1",
+        "objekt": "luzzu",
+        "layer": 1.66,
+        "at": {
+          "x": 170,
+          "y": 198,
+          "s": 0.0505
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-5",
+        "objekt": "segelboot",
+        "layer": 1.61,
+        "at": {
+          "x": 188,
+          "y": 183,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "gondel-1",
+        "objekt": "gondel",
+        "layer": 1.48,
+        "at": {
+          "x": 159.9,
+          "y": 143.0,
+          "s": 0.0327
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-6",
+        "objekt": "segelboot",
+        "layer": 1.6,
+        "at": {
+          "x": 213,
+          "y": 180,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-6",
+        "objekt": "delphin",
+        "layer": 1.65,
+        "at": {
+          "x": 200,
+          "y": 195,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-6",
+        "objekt": "schiff",
+        "layer": 1.63,
+        "at": {
+          "x": 232.5,
+          "y": 190.9,
+          "s": 0.06
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-7",
+        "objekt": "segelboot",
+        "layer": 1.5,
+        "at": {
+          "x": 252,
+          "y": 150,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-7",
+        "objekt": "schiff",
+        "layer": 1.53,
+        "at": {
+          "x": 262,
+          "y": 158,
+          "s": 0.07
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-7",
+        "objekt": "delphin",
+        "layer": 1.48,
+        "at": {
+          "x": 240,
+          "y": 143,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-8",
+        "objekt": "segelboot",
+        "layer": 1.56,
+        "at": {
+          "x": 180.4,
+          "y": 166.6,
+          "s": 0.0364
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelschiff-7",
+        "objekt": "segelschiff",
+        "layer": 1.64,
+        "at": {
+          "x": 105,
+          "y": 192,
+          "s": 0.0698
+        },
+        "lw": 5
+      },
+      {
+        "id": "wal-4",
+        "objekt": "wal",
+        "layer": 1.42,
+        "at": {
+          "x": 25,
+          "y": 125,
+          "s": 0.0566
+        },
+        "lw": 5
+      },
+      {
+        "id": "geysir-1",
+        "objekt": "geysir",
+        "layer": 1.14,
+        "at": {
+          "x": 28,
+          "y": 42,
+          "s": 0.0464
+        },
+        "lw": 5
+      },
+      {
+        "id": "islandpferd-1",
+        "objekt": "islandpferd",
+        "layer": 1.14,
+        "at": {
+          "x": 17,
+          "y": 41.5,
+          "s": 0.0437
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-1",
+        "objekt": "kind",
+        "layer": 1.17,
+        "at": {
+          "x": 36,
+          "y": 42,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#d9d9d9",
+          "skin": "#8d5524",
+          "coat": "#2e86de"
+        }
+      },
+      {
+        "id": "schaf-1",
+        "objekt": "schaf",
+        "layer": 1.13,
+        "at": {
+          "x": 42,
+          "y": 40,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "irish_pub-1",
+        "objekt": "irish_pub",
+        "layer": 1.34,
+        "at": {
+          "x": 72,
+          "y": 102,
+          "s": 0.0461
+        },
+        "lw": 5
+      },
+      {
+        "id": "harfe-1",
+        "objekt": "harfe",
+        "layer": 1.32,
+        "at": {
+          "x": 67,
+          "y": 97,
+          "s": 0.0376
+        },
+        "lw": 5
+      },
+      {
+        "id": "kleeblatt-1",
+        "objekt": "kleeblatt",
+        "layer": 1.32,
+        "at": {
+          "x": 76,
+          "y": 95,
+          "s": 0.0507
+        },
+        "lw": 5
+      },
+      {
+        "id": "steinmauer_huegel-1",
+        "objekt": "steinmauer_huegel",
+        "layer": 1.35,
+        "at": {
+          "x": 68,
+          "y": 104,
+          "s": 0.0472
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-2",
+        "objekt": "schaf",
+        "layer": 1.35,
+        "at": {
+          "x": 75,
+          "y": 106,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-3",
+        "objekt": "schaf",
+        "layer": 1.33,
+        "at": {
+          "x": 79,
+          "y": 100,
+          "s": 0.0769
+        },
+        "lw": 5,
+        "flip": true
+      },
+      {
+        "id": "kind-2",
+        "objekt": "kind",
+        "layer": 1.34,
+        "at": {
+          "x": 71.5,
+          "y": 94.9,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#6b3e26",
+          "skin": "#e0a96d",
+          "coat": "#2a9d8f"
+        }
+      },
+      {
+        "id": "edinburgh_castle-1",
+        "objekt": "edinburgh_castle",
+        "layer": 1.29,
+        "at": {
+          "x": 94,
+          "y": 88,
+          "s": 0.0488
+        },
+        "lw": 5
+      },
+      {
+        "id": "nessie-1",
+        "objekt": "nessie",
+        "layer": 1.27,
+        "at": {
+          "x": 86,
+          "y": 80,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "dudelsack-1",
+        "objekt": "dudelsack",
+        "layer": 1.28,
+        "at": {
+          "x": 89,
+          "y": 85,
+          "s": 0.0336
+        },
+        "lw": 5
+      },
+      {
+        "id": "schotte_kilt-1",
+        "objekt": "schotte_kilt",
+        "layer": 1.28,
+        "at": {
+          "x": 92,
+          "y": 83,
+          "s": 0.0311
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-4",
+        "objekt": "schaf",
+        "layer": 1.25,
+        "at": {
+          "x": 90,
+          "y": 76,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "bigben-1",
+        "objekt": "bigben",
+        "layer": 1.38,
+        "at": {
+          "x": 104,
+          "y": 113,
+          "s": 0.0532
+        },
+        "lw": 5
+      },
+      {
+        "id": "tower_bridge-1",
+        "objekt": "tower_bridge",
+        "layer": 1.38,
+        "at": {
+          "x": 109.8,
+          "y": 113.6,
+          "s": 0.0392
+        },
+        "lw": 5
+      },
+      {
+        "id": "telefonzelle-1",
+        "objekt": "telefonzelle",
+        "layer": 1.38,
+        "at": {
+          "x": 99,
+          "y": 114,
+          "s": 0.0348
+        },
+        "lw": 5
+      },
+      {
+        "id": "doppeldeckerbus-1",
+        "objekt": "doppeldeckerbus",
+        "layer": 1.39,
+        "at": {
+          "x": 108.8,
+          "y": 120.8,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "teetasse-1",
+        "objekt": "teetasse",
+        "layer": 1.36,
+        "at": {
+          "x": 98,
+          "y": 108,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-1",
+        "objekt": "freund",
+        "layer": 1.39,
+        "at": {
+          "x": 102,
+          "y": 107,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#8a5a2b",
+          "skin": "#f8d0b0",
+          "coat": "#ff7b54"
+        },
+        "flip": true
+      },
+      {
+        "id": "cornwall_klippen-1",
+        "objekt": "cornwall_klippen",
+        "layer": 1.39,
+        "at": {
+          "x": 86.8,
+          "y": 116.6,
+          "s": 0.0458
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-5",
+        "objekt": "schaf",
+        "layer": 1.36,
+        "at": {
+          "x": 90,
+          "y": 108,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "steinmauer_huegel-2",
+        "objekt": "steinmauer_huegel",
+        "layer": 1.35,
+        "at": {
+          "x": 93,
+          "y": 104,
+          "s": 0.0377
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-3",
+        "objekt": "kind",
+        "layer": 1.4,
+        "at": {
+          "x": 89.4,
+          "y": 112.6,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#2b2b2b",
+          "skin": "#a9703f",
+          "coat": "#9b5de5"
+        }
+      },
+      {
+        "id": "kinderdijk-1",
+        "objekt": "kinderdijk",
+        "layer": 1.36,
+        "at": {
+          "x": 127,
+          "y": 107,
+          "s": 0.0423
+        },
+        "lw": 5
+      },
+      {
+        "id": "tulpen-1",
+        "objekt": "tulpen",
+        "layer": 1.35,
+        "at": {
+          "x": 125.9,
+          "y": 106.2,
+          "s": 0.053
+        },
+        "lw": 5
+      },
+      {
+        "id": "holzschuhe-1",
+        "objekt": "holzschuhe",
+        "layer": 1.35,
+        "at": {
+          "x": 130,
+          "y": 104,
+          "s": 0.075
+        },
+        "lw": 5
+      },
+      {
+        "id": "fahrrad-1",
+        "objekt": "fahrrad",
+        "layer": 1.36,
+        "at": {
+          "x": 125,
+          "y": 109,
+          "s": 0.035
+        },
+        "lw": 5
+      },
+      {
+        "id": "pommes_mayo-1",
+        "objekt": "pommes_mayo",
+        "layer": 1.37,
+        "at": {
+          "x": 129,
+          "y": 110,
+          "s": 0.0349
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-4",
+        "objekt": "kind",
+        "layer": 1.37,
+        "at": {
+          "x": 127.9,
+          "y": 102.0,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#b5541c",
+          "skin": "#ffdbac",
+          "coat": "#5cb85c"
+        }
+      },
+      {
+        "id": "atomium-1",
+        "objekt": "atomium",
+        "layer": 1.38,
+        "at": {
+          "x": 124,
+          "y": 115,
+          "s": 0.0383
+        },
+        "lw": 5
+      },
+      {
+        "id": "bruegge_haeuser-1",
+        "objekt": "bruegge_haeuser",
+        "layer": 1.38,
+        "at": {
+          "x": 118,
+          "y": 113,
+          "s": 0.0258
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-2",
+        "objekt": "freund",
+        "layer": 1.42,
+        "at": {
+          "x": 121,
+          "y": 117,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#3b2a20",
+          "skin": "#c68642",
+          "coat": "#e63946"
+        },
+        "flip": true
+      },
+      {
+        "id": "luxemburg_altstadt-1",
+        "objekt": "luxemburg_altstadt",
+        "layer": 1.4,
+        "at": {
+          "x": 132,
+          "y": 121,
+          "s": 0.0305
+        },
+        "lw": 5
+      },
+      {
+        "id": "strandkorb-1",
+        "objekt": "strandkorb",
+        "layer": 1.32,
+        "at": {
+          "x": 143.9,
+          "y": 95.1,
+          "s": 0.0372
+        },
+        "lw": 5
+      },
+      {
+        "id": "leuchtturm-1",
+        "objekt": "leuchtturm",
+        "layer": 1.33,
+        "at": {
+          "x": 141.0,
+          "y": 99.2,
+          "s": 0.0314
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-4",
+        "objekt": "moewen",
+        "layer": 1.3,
+        "at": {
+          "x": 146,
+          "y": 91,
+          "s": 0.1304
+        },
+        "lw": 5
+      },
+      {
+        "id": "elbphilharmonie-1",
+        "objekt": "elbphilharmonie",
+        "layer": 1.34,
+        "at": {
+          "x": 149,
+          "y": 101,
+          "s": 0.0638
+        },
+        "lw": 5
+      },
+      {
+        "id": "hafenkran-1",
+        "objekt": "hafenkran",
+        "layer": 1.33,
+        "at": {
+          "x": 154,
+          "y": 99,
+          "s": 0.0538
+        },
+        "lw": 5
+      },
+      {
+        "id": "fischbroetchen-1",
+        "objekt": "fischbroetchen",
+        "layer": 1.35,
+        "at": {
+          "x": 151,
+          "y": 104,
+          "s": 0.0484
+        },
+        "lw": 5
+      },
+      {
+        "id": "speicherstadt-1",
+        "objekt": "speicherstadt",
+        "layer": 1.35,
+        "at": {
+          "x": 145,
+          "y": 104,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "kapitaensmuetze-1",
+        "objekt": "kapitaensmuetze",
+        "layer": 1.34,
+        "at": {
+          "x": 142,
+          "y": 103,
+          "s": 0.05
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-5",
+        "objekt": "kind",
+        "layer": 1.4,
+        "at": {
+          "x": 146,
+          "y": 111,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#f2d16b",
+          "skin": "#8d5524",
+          "coat": "#4cc9f0"
+        }
+      },
+      {
+        "id": "stadtmusikanten-1",
+        "objekt": "stadtmusikanten",
+        "layer": 1.35,
+        "at": {
+          "x": 136,
+          "y": 105,
+          "s": 0.0403
+        },
+        "lw": 5
+      },
+      {
+        "id": "heidschnucke-1",
+        "objekt": "heidschnucke",
+        "layer": 1.36,
+        "at": {
+          "x": 142,
+          "y": 108,
+          "s": 0.0424
+        },
+        "lw": 5
+      },
+      {
+        "id": "kreidefelsen-1",
+        "objekt": "kreidefelsen",
+        "layer": 1.32,
+        "at": {
+          "x": 164.0,
+          "y": 96.7,
+          "s": 0.0556
+        },
+        "lw": 5
+      },
+      {
+        "id": "strandkorb-2",
+        "objekt": "strandkorb",
+        "layer": 1.32,
+        "at": {
+          "x": 160,
+          "y": 96,
+          "s": 0.0319
+        },
+        "lw": 5
+      },
+      {
+        "id": "leuchtturm-2",
+        "objekt": "leuchtturm",
+        "layer": 1.31,
+        "at": {
+          "x": 170.4,
+          "y": 96.4,
+          "s": 0.0262
+        },
+        "lw": 5
+      },
+      {
+        "id": "reichstag-1",
+        "objekt": "reichstag",
+        "layer": 1.34,
+        "at": {
+          "x": 159,
+          "y": 103,
+          "s": 0.0387
+        },
+        "lw": 5
+      },
+      {
+        "id": "brandenburgertor-1",
+        "objekt": "brandenburgertor",
+        "layer": 1.36,
+        "at": {
+          "x": 155,
+          "y": 108,
+          "s": 0.0436
+        },
+        "lw": 5
+      },
+      {
+        "id": "fernsehturm-1",
+        "objekt": "fernsehturm",
+        "layer": 1.35,
+        "at": {
+          "x": 167,
+          "y": 106,
+          "s": 0.0759
+        },
+        "lw": 5
+      },
+      {
+        "id": "currywurst-1",
+        "objekt": "currywurst",
+        "layer": 1.37,
+        "at": {
+          "x": 161.8,
+          "y": 110.2,
+          "s": 0.0615
+        },
+        "lw": 5
+      },
+      {
+        "id": "berlinerbaer-1",
+        "objekt": "berlinerbaer",
+        "layer": 1.36,
+        "at": {
+          "x": 170.9,
+          "y": 108.8,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "berliner_mauer-1",
+        "objekt": "berliner_mauer",
+        "layer": 1.38,
+        "at": {
+          "x": 157,
+          "y": 113.5,
+          "s": 0.0413
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-6",
+        "objekt": "kind",
+        "layer": 1.37,
+        "at": {
+          "x": 171,
+          "y": 102,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#d9d9d9",
+          "skin": "#e0a96d",
+          "coat": "#f78fb3"
+        },
+        "flip": true
+      },
+      {
+        "id": "koelner_dom-1",
+        "objekt": "koelner_dom",
+        "layer": 1.38,
+        "at": {
+          "x": 135,
+          "y": 114,
+          "s": 0.0508
+        },
+        "lw": 5
+      },
+      {
+        "id": "koelsch-1",
+        "objekt": "koelsch",
+        "layer": 1.39,
+        "at": {
+          "x": 140,
+          "y": 117,
+          "s": 0.0476
+        },
+        "lw": 5
+      },
+      {
+        "id": "weinreben-1",
+        "objekt": "weinreben",
+        "layer": 1.4,
+        "at": {
+          "x": 133,
+          "y": 119,
+          "s": 0.0402
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-3",
+        "objekt": "freund",
+        "layer": 1.41,
+        "at": {
+          "x": 130,
+          "y": 113,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#6b3e26",
+          "skin": "#f8d0b0",
+          "coat": "#ffc300"
+        },
+        "flip": true
+      },
+      {
+        "id": "weinreben-2",
+        "objekt": "weinreben",
+        "layer": 1.41,
+        "at": {
+          "x": 140.9,
+          "y": 122.2,
+          "s": 0.0402
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-1",
+        "objekt": "kuh",
+        "layer": 1.38,
+        "at": {
+          "x": 148,
+          "y": 115,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "frauenkirche_dresden-1",
+        "objekt": "frauenkirche_dresden",
+        "layer": 1.4,
+        "at": {
+          "x": 165,
+          "y": 119,
+          "s": 0.0438
+        },
+        "lw": 5
+      },
+      {
+        "id": "basteibruecke-1",
+        "objekt": "basteibruecke",
+        "layer": 1.38,
+        "at": {
+          "x": 171,
+          "y": 114,
+          "s": 0.0323
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-7",
+        "objekt": "kind",
+        "layer": 1.42,
+        "at": {
+          "x": 161,
+          "y": 116,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#8a5a2b",
+          "skin": "#a9703f",
+          "coat": "#2e86de"
+        }
+      },
+      {
+        "id": "schwarzwaldhaus-1",
+        "objekt": "schwarzwaldhaus",
+        "layer": 1.43,
+        "at": {
+          "x": 140,
+          "y": 130,
+          "s": 0.0366
+        },
+        "lw": 5
+      },
+      {
+        "id": "tanne_gruppe-1",
+        "objekt": "tanne_gruppe",
+        "layer": 1.42,
+        "at": {
+          "x": 136,
+          "y": 127,
+          "s": 0.051
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuckucksuhr-1",
+        "objekt": "kuckucksuhr",
+        "layer": 1.42,
+        "at": {
+          "x": 144,
+          "y": 126,
+          "s": 0.0269
+        },
+        "lw": 5
+      },
+      {
+        "id": "triberger_wasserfall-1",
+        "objekt": "triberger_wasserfall",
+        "layer": 1.44,
+        "at": {
+          "x": 133,
+          "y": 133,
+          "s": 0.0382
+        },
+        "lw": 5
+      },
+      {
+        "id": "frauenkirche-1",
+        "objekt": "frauenkirche",
+        "layer": 1.43,
+        "at": {
+          "x": 156,
+          "y": 130,
+          "s": 0.0516
+        },
+        "lw": 5
+      },
+      {
+        "id": "brezel-1",
+        "objekt": "brezel",
+        "layer": 1.43,
+        "at": {
+          "x": 150,
+          "y": 128,
+          "s": 0.0405
+        },
+        "lw": 5
+      },
+      {
+        "id": "masskrug-1",
+        "objekt": "masskrug",
+        "layer": 1.42,
+        "at": {
+          "x": 162.2,
+          "y": 126.7,
+          "s": 0.0541
+        },
+        "lw": 5
+      },
+      {
+        "id": "gamsbarthut-1",
+        "objekt": "gamsbarthut",
+        "layer": 1.42,
+        "at": {
+          "x": 151.4,
+          "y": 124.6,
+          "s": 0.038
+        },
+        "lw": 5
+      },
+      {
+        "id": "rautenfahne-1",
+        "objekt": "rautenfahne",
+        "layer": 1.44,
+        "at": {
+          "x": 160,
+          "y": 132.5,
+          "s": 0.0485
+        },
+        "lw": 5
+      },
+      {
+        "id": "neuschwanstein-1",
+        "objekt": "neuschwanstein",
+        "layer": 1.45,
+        "at": {
+          "x": 147,
+          "y": 134,
+          "s": 0.0462
+        },
+        "lw": 5
+      },
+      {
+        "id": "zugspitze-1",
+        "objekt": "zugspitze",
+        "layer": 1.46,
+        "at": {
+          "x": 154,
+          "y": 138,
+          "s": 0.0504
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-8",
+        "objekt": "kind",
+        "layer": 1.43,
+        "at": {
+          "x": 146,
+          "y": 121,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#2b2b2b",
+          "skin": "#ffdbac",
+          "coat": "#2a9d8f"
+        },
+        "flip": true
+      },
+      {
+        "id": "freund-4",
+        "objekt": "freund",
+        "layer": 1.44,
+        "at": {
+          "x": 158,
+          "y": 122,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#b5541c",
+          "skin": "#c68642",
+          "coat": "#ff7b54"
+        }
+      },
+      {
+        "id": "schoenbrunn-1",
+        "objekt": "schoenbrunn",
+        "layer": 1.44,
+        "at": {
+          "x": 172,
+          "y": 133,
+          "s": 0.0504
+        },
+        "lw": 5
+      },
+      {
+        "id": "riesenrad-1",
+        "objekt": "riesenrad",
+        "layer": 1.44,
+        "at": {
+          "x": 178,
+          "y": 133,
+          "s": 0.0378
+        },
+        "lw": 5
+      },
+      {
+        "id": "sachertorte-1",
+        "objekt": "sachertorte",
+        "layer": 1.45,
+        "at": {
+          "x": 175,
+          "y": 136,
+          "s": 0.0588
+        },
+        "lw": 5
+      },
+      {
+        "id": "kaffee_wien-1",
+        "objekt": "kaffee_wien",
+        "layer": 1.45,
+        "at": {
+          "x": 170,
+          "y": 136,
+          "s": 0.0391
+        },
+        "lw": 5
+      },
+      {
+        "id": "fiaker-1",
+        "objekt": "fiaker",
+        "layer": 1.45,
+        "at": {
+          "x": 180.2,
+          "y": 136.1,
+          "s": 0.0336
+        },
+        "lw": 5
+      },
+      {
+        "id": "goldenes_dachl-1",
+        "objekt": "goldenes_dachl",
+        "layer": 1.47,
+        "at": {
+          "x": 157,
+          "y": 140,
+          "s": 0.0407
+        },
+        "lw": 5
+      },
+      {
+        "id": "skifahrer-1",
+        "objekt": "skifahrer",
+        "layer": 1.47,
+        "at": {
+          "x": 150.9,
+          "y": 142.2,
+          "s": 0.0231
+        },
+        "lw": 5
+      },
+      {
+        "id": "geige-1",
+        "objekt": "geige",
+        "layer": 1.46,
+        "at": {
+          "x": 163,
+          "y": 138,
+          "s": 0.0259
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-9",
+        "objekt": "kind",
+        "layer": 1.5,
+        "at": {
+          "x": 166,
+          "y": 140,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#3b2a20",
+          "skin": "#8d5524",
+          "coat": "#9b5de5"
+        },
+        "flip": true
+      },
+      {
+        "id": "matterhorn-1",
+        "objekt": "matterhorn",
+        "layer": 1.47,
+        "at": {
+          "x": 135,
+          "y": 142,
+          "s": 0.058
+        },
+        "lw": 5
+      },
+      {
+        "id": "berner_baer-1",
+        "objekt": "berner_baer",
+        "layer": 1.46,
+        "at": {
+          "x": 132.3,
+          "y": 137.8,
+          "s": 0.0352
+        },
+        "lw": 5
+      },
+      {
+        "id": "kaesefondue-1",
+        "objekt": "kaesefondue",
+        "layer": 1.48,
+        "at": {
+          "x": 144,
+          "y": 143,
+          "s": 0.0306
+        },
+        "lw": 5
+      },
+      {
+        "id": "kaese-1",
+        "objekt": "kaese",
+        "layer": 1.49,
+        "at": {
+          "x": 138.2,
+          "y": 146.4,
+          "s": 0.0566
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuhglocke-1",
+        "objekt": "kuhglocke",
+        "layer": 1.47,
+        "at": {
+          "x": 132,
+          "y": 142,
+          "s": 0.0448
+        },
+        "lw": 5
+      },
+      {
+        "id": "alphorn-1",
+        "objekt": "alphorn",
+        "layer": 1.46,
+        "at": {
+          "x": 146,
+          "y": 138,
+          "s": 0.0365
+        },
+        "lw": 5
+      },
+      {
+        "id": "taschenmesser-1",
+        "objekt": "taschenmesser",
+        "layer": 1.49,
+        "at": {
+          "x": 141,
+          "y": 146.5,
+          "s": 0.0362
+        },
+        "lw": 5
+      },
+      {
+        "id": "schweizer_uhr-1",
+        "objekt": "schweizer_uhr",
+        "layer": 1.48,
+        "at": {
+          "x": 134,
+          "y": 145,
+          "s": 0.018
+        },
+        "lw": 5
+      },
+      {
+        "id": "schokolade-1",
+        "objekt": "schokolade",
+        "layer": 1.47,
+        "at": {
+          "x": 128.6,
+          "y": 139.8,
+          "s": 0.0439
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-10",
+        "objekt": "kind",
+        "layer": 1.48,
+        "at": {
+          "x": 136,
+          "y": 135,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#f2d16b",
+          "skin": "#e0a96d",
+          "coat": "#5cb85c"
+        },
+        "flip": true
+      },
+      {
+        "id": "eiffelturm-1",
+        "objekt": "eiffelturm",
+        "layer": 1.42,
+        "at": {
+          "x": 115,
+          "y": 126,
+          "s": 0.0733
+        },
+        "lw": 5
+      },
+      {
+        "id": "triumphbogen-1",
+        "objekt": "triumphbogen",
+        "layer": 1.43,
+        "at": {
+          "x": 109,
+          "y": 129,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "croissant_baguette-1",
+        "objekt": "croissant_baguette",
+        "layer": 1.43,
+        "at": {
+          "x": 121.2,
+          "y": 128.1,
+          "s": 0.0449
+        },
+        "lw": 5
+      },
+      {
+        "id": "baguette_korb-1",
+        "objekt": "baguette_korb",
+        "layer": 1.44,
+        "at": {
+          "x": 112.4,
+          "y": 132.2,
+          "s": 0.0417
+        },
+        "lw": 5
+      },
+      {
+        "id": "maler_staffelei-1",
+        "objekt": "maler_staffelei",
+        "layer": 1.44,
+        "at": {
+          "x": 119,
+          "y": 133,
+          "s": 0.0342
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-5",
+        "objekt": "freund",
+        "layer": 1.44,
+        "at": {
+          "x": 107,
+          "y": 123,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#d9d9d9",
+          "skin": "#f8d0b0",
+          "coat": "#e63946"
+        },
+        "flip": true
+      },
+      {
+        "id": "colmar_haeuser-1",
+        "objekt": "colmar_haeuser",
+        "layer": 1.42,
+        "at": {
+          "x": 137,
+          "y": 126,
+          "s": 0.0357
+        },
+        "lw": 5
+      },
+      {
+        "id": "strassburger_muenster-1",
+        "objekt": "strassburger_muenster",
+        "layer": 1.41,
+        "at": {
+          "x": 139,
+          "y": 123,
+          "s": 0.0212
+        },
+        "lw": 5
+      },
+      {
+        "id": "chambord-1",
+        "objekt": "chambord",
+        "layer": 1.46,
+        "at": {
+          "x": 108,
+          "y": 138,
+          "s": 0.0316
+        },
+        "lw": 5
+      },
+      {
+        "id": "chenonceau-1",
+        "objekt": "chenonceau",
+        "layer": 1.47,
+        "at": {
+          "x": 114,
+          "y": 140,
+          "s": 0.036
+        },
+        "lw": 5
+      },
+      {
+        "id": "weintrauben_glas-1",
+        "objekt": "weintrauben_glas",
+        "layer": 1.47,
+        "at": {
+          "x": 104,
+          "y": 142,
+          "s": 0.0395
+        },
+        "lw": 5
+      },
+      {
+        "id": "fahrrad-2",
+        "objekt": "fahrrad",
+        "layer": 1.48,
+        "at": {
+          "x": 111,
+          "y": 144,
+          "s": 0.035
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-11",
+        "objekt": "kind",
+        "layer": 1.49,
+        "at": {
+          "x": 120,
+          "y": 139,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#6b3e26",
+          "skin": "#a9703f",
+          "coat": "#4cc9f0"
+        },
+        "flip": true
+      },
+      {
+        "id": "mont_saint_michel-1",
+        "objekt": "mont_saint_michel",
+        "layer": 1.43,
+        "at": {
+          "x": 99,
+          "y": 128,
+          "s": 0.0395
+        },
+        "lw": 5
+      },
+      {
+        "id": "fachwerk_normandie-1",
+        "objekt": "fachwerk_normandie",
+        "layer": 1.4,
+        "at": {
+          "x": 104.6,
+          "y": 122.2,
+          "s": 0.0425
+        },
+        "lw": 5
+      },
+      {
+        "id": "camembert-1",
+        "objekt": "camembert",
+        "layer": 1.41,
+        "at": {
+          "x": 106,
+          "y": 122,
+          "s": 0.0446
+        },
+        "lw": 5
+      },
+      {
+        "id": "leuchtturm_klippe-1",
+        "objekt": "leuchtturm_klippe",
+        "layer": 1.42,
+        "at": {
+          "x": 92,
+          "y": 126,
+          "s": 0.038
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-12",
+        "objekt": "kind",
+        "layer": 1.47,
+        "at": {
+          "x": 96,
+          "y": 132,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#8a5a2b",
+          "skin": "#ffdbac",
+          "coat": "#f78fb3"
+        }
+      },
+      {
+        "id": "lavendelfeld-1",
+        "objekt": "lavendelfeld",
+        "layer": 1.49,
+        "at": {
+          "x": 130,
+          "y": 148,
+          "s": 0.0481
+        },
+        "lw": 5
+      },
+      {
+        "id": "pont_du_gard-1",
+        "objekt": "pont_du_gard",
+        "layer": 1.51,
+        "at": {
+          "x": 123,
+          "y": 152,
+          "s": 0.0472
+        },
+        "lw": 5
+      },
+      {
+        "id": "lavendel-1",
+        "objekt": "lavendel",
+        "layer": 1.49,
+        "at": {
+          "x": 126.2,
+          "y": 147.0,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "nizza_hafen-1",
+        "objekt": "nizza_hafen",
+        "layer": 1.51,
+        "at": {
+          "x": 136,
+          "y": 153,
+          "s": 0.051
+        },
+        "lw": 5
+      },
+      {
+        "id": "jacht-2",
+        "objekt": "jacht",
+        "layer": 1.52,
+        "at": {
+          "x": 142,
+          "y": 156,
+          "s": 0.0388
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-6",
+        "objekt": "freund",
+        "layer": 1.53,
+        "at": {
+          "x": 133,
+          "y": 150,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#2b2b2b",
+          "skin": "#c68642",
+          "coat": "#ffc300"
+        },
+        "flip": true
+      },
+      {
+        "id": "kuh-2",
+        "objekt": "kuh",
+        "layer": 1.49,
+        "at": {
+          "x": 110,
+          "y": 148,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-1",
+        "objekt": "baum",
+        "layer": 1.49,
+        "at": {
+          "x": 117,
+          "y": 146,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-1",
+        "objekt": "windrad",
+        "layer": 1.45,
+        "at": {
+          "x": 95.9,
+          "y": 132.6,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "zug-1",
+        "objekt": "zug",
+        "layer": 1.45,
+        "at": {
+          "x": 120,
+          "y": 134,
+          "s": 0.0462
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-2",
+        "objekt": "baum",
+        "layer": 1.49,
+        "at": {
+          "x": 102.6,
+          "y": 147.5,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-3",
+        "objekt": "kuh",
+        "layer": 1.5,
+        "at": {
+          "x": 103,
+          "y": 150,
+          "s": 0.0682
+        },
+        "lw": 5,
+        "flip": true
+      },
+      {
+        "id": "koenigspalast-1",
+        "objekt": "koenigspalast",
+        "layer": 1.56,
+        "at": {
+          "x": 92,
+          "y": 168,
+          "s": 0.0566
+        },
+        "lw": 5
+      },
+      {
+        "id": "plaza_mayor-1",
+        "objekt": "plaza_mayor",
+        "layer": 1.57,
+        "at": {
+          "x": 98,
+          "y": 172,
+          "s": 0.045
+        },
+        "lw": 5
+      },
+      {
+        "id": "jamon-1",
+        "objekt": "jamon",
+        "layer": 1.58,
+        "at": {
+          "x": 87.9,
+          "y": 172.8,
+          "s": 0.0254
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-13",
+        "objekt": "kind",
+        "layer": 1.62,
+        "at": {
+          "x": 95,
+          "y": 176,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#b5541c",
+          "skin": "#8d5524",
+          "coat": "#2e86de"
+        },
+        "flip": true
+      },
+      {
+        "id": "sagrada_familia-1",
+        "objekt": "sagrada_familia",
+        "layer": 1.55,
+        "at": {
+          "x": 113,
+          "y": 164,
+          "s": 0.053
+        },
+        "lw": 5
+      },
+      {
+        "id": "paella-1",
+        "objekt": "paella",
+        "layer": 1.56,
+        "at": {
+          "x": 107,
+          "y": 168,
+          "s": 0.0588
+        },
+        "lw": 5
+      },
+      {
+        "id": "mosaik_eidechse-1",
+        "objekt": "mosaik_eidechse",
+        "layer": 1.58,
+        "at": {
+          "x": 106.6,
+          "y": 171.6,
+          "s": 0.0467
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-14",
+        "objekt": "kind",
+        "layer": 1.57,
+        "at": {
+          "x": 103.2,
+          "y": 162.8,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#3b2a20",
+          "skin": "#e0a96d",
+          "coat": "#2a9d8f"
+        }
+      },
+      {
+        "id": "alhambra-1",
+        "objekt": "alhambra",
+        "layer": 1.63,
+        "at": {
+          "x": 93,
+          "y": 188,
+          "s": 0.0699
+        },
+        "lw": 5
+      },
+      {
+        "id": "oliven-1",
+        "objekt": "oliven",
+        "layer": 1.61,
+        "at": {
+          "x": 100,
+          "y": 183,
+          "s": 0.0303
+        },
+        "lw": 5
+      },
+      {
+        "id": "orangen-1",
+        "objekt": "orangen",
+        "layer": 1.62,
+        "at": {
+          "x": 86,
+          "y": 186,
+          "s": 0.0238
+        },
+        "lw": 5
+      },
+      {
+        "id": "gitarre-1",
+        "objekt": "gitarre",
+        "layer": 1.6,
+        "at": {
+          "x": 88,
+          "y": 181,
+          "s": 0.0298
+        },
+        "lw": 5
+      },
+      {
+        "id": "kastagnetten-1",
+        "objekt": "kastagnetten",
+        "layer": 1.63,
+        "at": {
+          "x": 98.1,
+          "y": 188.2,
+          "s": 0.0325
+        },
+        "lw": 5
+      },
+      {
+        "id": "stier-1",
+        "objekt": "stier",
+        "layer": 1.61,
+        "at": {
+          "x": 81,
+          "y": 184,
+          "s": 0.044
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-7",
+        "objekt": "freund",
+        "layer": 1.65,
+        "at": {
+          "x": 97,
+          "y": 185,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#f2d16b",
+          "skin": "#f8d0b0",
+          "coat": "#ff7b54"
+        },
+        "flip": true
+      },
+      {
+        "id": "palme-1",
+        "objekt": "palme",
+        "layer": 1.62,
+        "at": {
+          "x": 101.9,
+          "y": 184.9,
+          "s": 0.0362
+        },
+        "lw": 5
+      },
+      {
+        "id": "palme-2",
+        "objekt": "palme",
+        "layer": 1.59,
+        "at": {
+          "x": 119,
+          "y": 176,
+          "s": 0.0362
+        },
+        "lw": 5
+      },
+      {
+        "id": "sonnenschirm_strand-1",
+        "objekt": "sonnenschirm_strand",
+        "layer": 1.58,
+        "at": {
+          "x": 119.9,
+          "y": 173.6,
+          "s": 0.0282
+        },
+        "lw": 5
+      },
+      {
+        "id": "windmuehle-1",
+        "objekt": "windmuehle",
+        "layer": 1.59,
+        "at": {
+          "x": 118.0,
+          "y": 175.8,
+          "s": 0.0302
+        },
+        "lw": 5
+      },
+      {
+        "id": "don_quijote-1",
+        "objekt": "don_quijote",
+        "layer": 1.6,
+        "at": {
+          "x": 92,
+          "y": 181,
+          "s": 0.0394
+        },
+        "lw": 5
+      },
+      {
+        "id": "windmuehle-2",
+        "objekt": "windmuehle",
+        "layer": 1.59,
+        "at": {
+          "x": 98,
+          "y": 178,
+          "s": 0.0336
+        },
+        "lw": 5
+      },
+      {
+        "id": "torre_belem-1",
+        "objekt": "torre_belem",
+        "layer": 1.6,
+        "at": {
+          "x": 69.3,
+          "y": 179.8,
+          "s": 0.0362
+        },
+        "lw": 5
+      },
+      {
+        "id": "strassenbahn28-1",
+        "objekt": "strassenbahn28",
+        "layer": 1.62,
+        "at": {
+          "x": 73,
+          "y": 185,
+          "s": 0.0376
+        },
+        "lw": 5
+      },
+      {
+        "id": "sardinen-1",
+        "objekt": "sardinen",
+        "layer": 1.59,
+        "at": {
+          "x": 72,
+          "y": 177,
+          "s": 0.041
+        },
+        "lw": 5
+      },
+      {
+        "id": "azulejos-1",
+        "objekt": "azulejos",
+        "layer": 1.6,
+        "at": {
+          "x": 76,
+          "y": 181,
+          "s": 0.0291
+        },
+        "lw": 5
+      },
+      {
+        "id": "hahn_barcelos-1",
+        "objekt": "hahn_barcelos",
+        "layer": 1.57,
+        "at": {
+          "x": 71,
+          "y": 170,
+          "s": 0.0292
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-15",
+        "objekt": "kind",
+        "layer": 1.61,
+        "at": {
+          "x": 76,
+          "y": 173,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#d9d9d9",
+          "skin": "#a9703f",
+          "coat": "#9b5de5"
+        }
+      },
+      {
+        "id": "porto_haeuser-1",
+        "objekt": "porto_haeuser",
+        "layer": 1.55,
+        "at": {
+          "x": 71.6,
+          "y": 165.6,
+          "s": 0.0521
+        },
+        "lw": 5
+      },
+      {
+        "id": "portwein-1",
+        "objekt": "portwein",
+        "layer": 1.56,
+        "at": {
+          "x": 76,
+          "y": 168,
+          "s": 0.0319
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-3",
+        "objekt": "baum",
+        "layer": 1.63,
+        "at": {
+          "x": 70,
+          "y": 188,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-4",
+        "objekt": "kuh",
+        "layer": 1.53,
+        "at": {
+          "x": 80,
+          "y": 160,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "kolosseum-1",
+        "objekt": "kolosseum",
+        "layer": 1.55,
+        "at": {
+          "x": 158.4,
+          "y": 162.6,
+          "s": 0.0833
+        },
+        "lw": 5
+      },
+      {
+        "id": "petersdom-1",
+        "objekt": "petersdom",
+        "layer": 1.53,
+        "at": {
+          "x": 162,
+          "y": 160,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "pizza-1",
+        "objekt": "pizza",
+        "layer": 1.55,
+        "at": {
+          "x": 158.1,
+          "y": 162.3,
+          "s": 0.0329
+        },
+        "lw": 5
+      },
+      {
+        "id": "pasta-1",
+        "objekt": "pasta",
+        "layer": 1.56,
+        "at": {
+          "x": 164.5,
+          "y": 166.1,
+          "s": 0.0354
+        },
+        "lw": 5
+      },
+      {
+        "id": "vespa-1",
+        "objekt": "vespa",
+        "layer": 1.56,
+        "at": {
+          "x": 160.5,
+          "y": 164.8,
+          "s": 0.033
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-16",
+        "objekt": "kind",
+        "layer": 1.58,
+        "at": {
+          "x": 146.3,
+          "y": 168.1,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#6b3e26",
+          "skin": "#ffdbac",
+          "coat": "#5cb85c"
+        },
+        "flip": true
+      },
+      {
+        "id": "rialtobruecke-1",
+        "objekt": "rialtobruecke",
+        "layer": 1.48,
+        "at": {
+          "x": 157.3,
+          "y": 144.2,
+          "s": 0.0381
+        },
+        "lw": 5
+      },
+      {
+        "id": "gondel-2",
+        "objekt": "gondel",
+        "layer": 1.49,
+        "at": {
+          "x": 152,
+          "y": 147,
+          "s": 0.0327
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-8",
+        "objekt": "freund",
+        "layer": 1.5,
+        "at": {
+          "x": 156,
+          "y": 141,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#8a5a2b",
+          "skin": "#c68642",
+          "coat": "#e63946"
+        }
+      },
+      {
+        "id": "schiefer_turm-1",
+        "objekt": "schiefer_turm",
+        "layer": 1.51,
+        "at": {
+          "x": 149.2,
+          "y": 150.8,
+          "s": 0.0372
+        },
+        "lw": 5
+      },
+      {
+        "id": "florenz_dom-1",
+        "objekt": "florenz_dom",
+        "layer": 1.5,
+        "at": {
+          "x": 155,
+          "y": 150,
+          "s": 0.0322
+        },
+        "lw": 5
+      },
+      {
+        "id": "zypresse-1",
+        "objekt": "zypresse",
+        "layer": 1.52,
+        "at": {
+          "x": 152,
+          "y": 155,
+          "s": 0.0333
+        },
+        "lw": 5
+      },
+      {
+        "id": "toskana_weinberg-1",
+        "objekt": "toskana_weinberg",
+        "layer": 1.52,
+        "at": {
+          "x": 145.3,
+          "y": 157.7,
+          "s": 0.0354
+        },
+        "lw": 5
+      },
+      {
+        "id": "zypresse-2",
+        "objekt": "zypresse",
+        "layer": 1.52,
+        "at": {
+          "x": 159,
+          "y": 155.5,
+          "s": 0.0333
+        },
+        "lw": 5
+      },
+      {
+        "id": "vesuv-1",
+        "objekt": "vesuv",
+        "layer": 1.56,
+        "at": {
+          "x": 167.6,
+          "y": 168.8,
+          "s": 0.0463
+        },
+        "lw": 5
+      },
+      {
+        "id": "zitronen-1",
+        "objekt": "zitronen",
+        "layer": 1.57,
+        "at": {
+          "x": 172,
+          "y": 172,
+          "s": 0.0207
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-17",
+        "objekt": "kind",
+        "layer": 1.62,
+        "at": {
+          "x": 175,
+          "y": 178,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#2b2b2b",
+          "skin": "#8d5524",
+          "coat": "#4cc9f0"
+        }
+      },
+      {
+        "id": "eis_waffel-1",
+        "objekt": "eis_waffel",
+        "layer": 1.58,
+        "at": {
+          "x": 171.4,
+          "y": 171.6,
+          "s": 0.0192
+        },
+        "lw": 5
+      },
+      {
+        "id": "aetna-1",
+        "objekt": "aetna",
+        "layer": 1.61,
+        "at": {
+          "x": 168,
+          "y": 184,
+          "s": 0.0383
+        },
+        "lw": 5
+      },
+      {
+        "id": "trulli-1",
+        "objekt": "trulli",
+        "layer": 1.56,
+        "at": {
+          "x": 175,
+          "y": 168,
+          "s": 0.0421
+        },
+        "lw": 5
+      },
+      {
+        "id": "zitronen-2",
+        "objekt": "zitronen",
+        "layer": 1.62,
+        "at": {
+          "x": 163,
+          "y": 185,
+          "s": 0.0193
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-18",
+        "objekt": "kind",
+        "layer": 1.63,
+        "at": {
+          "x": 161.0,
+          "y": 182.7,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#b5541c",
+          "skin": "#e0a96d",
+          "coat": "#f78fb3"
+        },
+        "flip": true
+      },
+      {
+        "id": "schaf-6",
+        "objekt": "schaf",
+        "layer": 1.62,
+        "at": {
+          "x": 165,
+          "y": 187,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "mailaender_dom-1",
+        "objekt": "mailaender_dom",
+        "layer": 1.49,
+        "at": {
+          "x": 147,
+          "y": 147.5,
+          "s": 0.0391
+        },
+        "lw": 5
+      },
+      {
+        "id": "gardasee-1",
+        "objekt": "gardasee",
+        "layer": 1.47,
+        "at": {
+          "x": 152,
+          "y": 140,
+          "s": 0.0397
+        },
+        "lw": 5
+      },
+      {
+        "id": "espresso-1",
+        "objekt": "espresso",
+        "layer": 1.49,
+        "at": {
+          "x": 152,
+          "y": 146,
+          "s": 0.0243
+        },
+        "lw": 5
+      },
+      {
+        "id": "eis_waffel-2",
+        "objekt": "eis_waffel",
+        "layer": 1.5,
+        "at": {
+          "x": 140,
+          "y": 150,
+          "s": 0.0192
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-9",
+        "objekt": "freund",
+        "layer": 1.53,
+        "at": {
+          "x": 140.3,
+          "y": 150.3,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#3b2a20",
+          "skin": "#f8d0b0",
+          "coat": "#ffc300"
+        }
+      },
+      {
+        "id": "luzzu-2",
+        "objekt": "luzzu",
+        "layer": 1.66,
+        "at": {
+          "x": 164,
+          "y": 197,
+          "s": 0.0505
+        },
+        "lw": 5
+      },
+      {
+        "id": "zypresse-3",
+        "objekt": "zypresse",
+        "layer": 1.56,
+        "at": {
+          "x": 145,
+          "y": 168,
+          "s": 0.0296
+        },
+        "lw": 5
+      },
+      {
+        "id": "zug-2",
+        "objekt": "zug",
+        "layer": 1.53,
+        "at": {
+          "x": 153.2,
+          "y": 158.1,
+          "s": 0.0462
+        },
+        "lw": 5
+      },
+      {
+        "id": "tuchhallen_krakau-1",
+        "objekt": "tuchhallen_krakau",
+        "layer": 1.39,
+        "at": {
+          "x": 191.6,
+          "y": 117.4,
+          "s": 0.0496
+        },
+        "lw": 5
+      },
+      {
+        "id": "wawel-1",
+        "objekt": "wawel",
+        "layer": 1.38,
+        "at": {
+          "x": 186,
+          "y": 115,
+          "s": 0.0516
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-19",
+        "objekt": "kind",
+        "layer": 1.42,
+        "at": {
+          "x": 198,
+          "y": 118,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#f2d16b",
+          "skin": "#a9703f",
+          "coat": "#2e86de"
+        }
+      },
+      {
+        "id": "storch_nest-1",
+        "objekt": "storch_nest",
+        "layer": 1.35,
+        "at": {
+          "x": 197,
+          "y": 105,
+          "s": 0.0323
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-20",
+        "objekt": "kind",
+        "layer": 1.39,
+        "at": {
+          "x": 204,
+          "y": 107,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#d9d9d9",
+          "skin": "#ffdbac",
+          "coat": "#2a9d8f"
+        },
+        "flip": true
+      },
+      {
+        "id": "kuh-5",
+        "objekt": "kuh",
+        "layer": 1.36,
+        "at": {
+          "x": 190,
+          "y": 108,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-2",
+        "objekt": "windrad",
+        "layer": 1.35,
+        "at": {
+          "x": 185,
+          "y": 105,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "sonnenblumen-1",
+        "objekt": "sonnenblumen",
+        "layer": 1.37,
+        "at": {
+          "x": 200,
+          "y": 112,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-10",
+        "objekt": "freund",
+        "layer": 1.36,
+        "at": {
+          "x": 185,
+          "y": 98,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#6b3e26",
+          "skin": "#c68642",
+          "coat": "#ff7b54"
+        },
+        "flip": true
+      },
+      {
+        "id": "baum-4",
+        "objekt": "baum",
+        "layer": 1.33,
+        "at": {
+          "x": 192,
+          "y": 98,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "prager_burg-1",
+        "objekt": "prager_burg",
+        "layer": 1.41,
+        "at": {
+          "x": 166,
+          "y": 122.5,
+          "s": 0.0357
+        },
+        "lw": 5
+      },
+      {
+        "id": "astronomische_uhr-1",
+        "objekt": "astronomische_uhr",
+        "layer": 1.41,
+        "at": {
+          "x": 172,
+          "y": 122,
+          "s": 0.0302
+        },
+        "lw": 5
+      },
+      {
+        "id": "pilsner-1",
+        "objekt": "pilsner",
+        "layer": 1.41,
+        "at": {
+          "x": 162,
+          "y": 123,
+          "s": 0.0237
+        },
+        "lw": 5
+      },
+      {
+        "id": "budapest_parlament-1",
+        "objekt": "budapest_parlament",
+        "layer": 1.45,
+        "at": {
+          "x": 188,
+          "y": 135,
+          "s": 0.0376
+        },
+        "lw": 5
+      },
+      {
+        "id": "paprika-1",
+        "objekt": "paprika",
+        "layer": 1.46,
+        "at": {
+          "x": 183,
+          "y": 139,
+          "s": 0.0286
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-21",
+        "objekt": "kind",
+        "layer": 1.47,
+        "at": {
+          "x": 194,
+          "y": 133,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#8a5a2b",
+          "skin": "#8d5524",
+          "coat": "#9b5de5"
+        },
+        "flip": true
+      },
+      {
+        "id": "bratislava_burg-1",
+        "objekt": "bratislava_burg",
+        "layer": 1.43,
+        "at": {
+          "x": 179.8,
+          "y": 128.1,
+          "s": 0.0323
+        },
+        "lw": 5
+      },
+      {
+        "id": "hirte_karpaten-1",
+        "objekt": "hirte_karpaten",
+        "layer": 1.43,
+        "at": {
+          "x": 188,
+          "y": 128,
+          "s": 0.026
+        },
+        "lw": 5
+      },
+      {
+        "id": "bienenstock_bemalt-1",
+        "objekt": "bienenstock_bemalt",
+        "layer": 1.47,
+        "at": {
+          "x": 166,
+          "y": 142,
+          "s": 0.0347
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-7",
+        "objekt": "schaf",
+        "layer": 1.42,
+        "at": {
+          "x": 192,
+          "y": 127,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "bran_schloss-1",
+        "objekt": "bran_schloss",
+        "layer": 1.48,
+        "at": {
+          "x": 214,
+          "y": 144,
+          "s": 0.049
+        },
+        "lw": 5
+      },
+      {
+        "id": "fledermaus-1",
+        "objekt": "fledermaus",
+        "layer": 1.46,
+        "at": {
+          "x": 208,
+          "y": 137,
+          "s": 0.0342
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-22",
+        "objekt": "kind",
+        "layer": 1.52,
+        "at": {
+          "x": 220,
+          "y": 147,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#2b2b2b",
+          "skin": "#e0a96d",
+          "coat": "#5cb85c"
+        },
+        "flip": true
+      },
+      {
+        "id": "karpaten_holzkirche-1",
+        "objekt": "karpaten_holzkirche",
+        "layer": 1.42,
+        "at": {
+          "x": 205,
+          "y": 127,
+          "s": 0.0302
+        },
+        "lw": 5
+      },
+      {
+        "id": "alexander_newski-1",
+        "objekt": "alexander_newski",
+        "layer": 1.52,
+        "at": {
+          "x": 205,
+          "y": 156,
+          "s": 0.0442
+        },
+        "lw": 5
+      },
+      {
+        "id": "rosenfeld-1",
+        "objekt": "rosenfeld",
+        "layer": 1.51,
+        "at": {
+          "x": 211,
+          "y": 153,
+          "s": 0.0404
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-11",
+        "objekt": "freund",
+        "layer": 1.56,
+        "at": {
+          "x": 199,
+          "y": 158,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#b5541c",
+          "skin": "#f8d0b0",
+          "coat": "#e63946"
+        }
+      },
+      {
+        "id": "dubrovnik_mauer-1",
+        "objekt": "dubrovnik_mauer",
+        "layer": 1.53,
+        "at": {
+          "x": 183,
+          "y": 158,
+          "s": 0.0485
+        },
+        "lw": 5
+      },
+      {
+        "id": "diokletianpalast-1",
+        "objekt": "diokletianpalast",
+        "layer": 1.51,
+        "at": {
+          "x": 175,
+          "y": 153,
+          "s": 0.027
+        },
+        "lw": 5
+      },
+      {
+        "id": "feigen-1",
+        "objekt": "feigen",
+        "layer": 1.52,
+        "at": {
+          "x": 180,
+          "y": 155,
+          "s": 0.0205
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-9",
+        "objekt": "segelboot",
+        "layer": 1.53,
+        "at": {
+          "x": 172,
+          "y": 158,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-23",
+        "objekt": "kind",
+        "layer": 1.53,
+        "at": {
+          "x": 178,
+          "y": 150,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#3b2a20",
+          "skin": "#a9703f",
+          "coat": "#4cc9f0"
+        },
+        "flip": true
+      },
+      {
+        "id": "mostar_bruecke-1",
+        "objekt": "mostar_bruecke",
+        "layer": 1.51,
+        "at": {
+          "x": 186,
+          "y": 153,
+          "s": 0.0441
+        },
+        "lw": 5
+      },
+      {
+        "id": "ziege-1",
+        "objekt": "ziege",
+        "layer": 1.52,
+        "at": {
+          "x": 192,
+          "y": 156,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "ziege-2",
+        "objekt": "ziege",
+        "layer": 1.54,
+        "at": {
+          "x": 196,
+          "y": 162,
+          "s": 0.0316
+        },
+        "lw": 5,
+        "flip": true
+      },
+      {
+        "id": "kind-24",
+        "objekt": "kind",
+        "layer": 1.52,
+        "at": {
+          "x": 190,
+          "y": 147,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#f2d16b",
+          "skin": "#ffdbac",
+          "coat": "#f78fb3"
+        }
+      },
+      {
+        "id": "tallinn_tuerme-1",
+        "objekt": "tallinn_tuerme",
+        "layer": 1.24,
+        "at": {
+          "x": 209,
+          "y": 71,
+          "s": 0.0436
+        },
+        "lw": 5
+      },
+      {
+        "id": "storch_nest-2",
+        "objekt": "storch_nest",
+        "layer": 1.25,
+        "at": {
+          "x": 201.8,
+          "y": 74.8,
+          "s": 0.029
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-12",
+        "objekt": "freund",
+        "layer": 1.28,
+        "at": {
+          "x": 214,
+          "y": 74,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#d9d9d9",
+          "skin": "#c68642",
+          "coat": "#ffc300"
+        },
+        "flip": true
+      },
+      {
+        "id": "baum-5",
+        "objekt": "baum",
+        "layer": 1.28,
+        "at": {
+          "x": 211,
+          "y": 85,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-25",
+        "objekt": "kind",
+        "layer": 1.34,
+        "at": {
+          "x": 210.2,
+          "y": 91.3,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#6b3e26",
+          "skin": "#8d5524",
+          "coat": "#2e86de"
+        }
+      },
+      {
+        "id": "weinkeller-1",
+        "objekt": "weinkeller",
+        "layer": 1.45,
+        "at": {
+          "x": 222,
+          "y": 135,
+          "s": 0.0375
+        },
+        "lw": 5
+      },
+      {
+        "id": "weinfass-1",
+        "objekt": "weinfass",
+        "layer": 1.44,
+        "at": {
+          "x": 227,
+          "y": 132,
+          "s": 0.0318
+        },
+        "lw": 5
+      },
+      {
+        "id": "teppich-1",
+        "objekt": "teppich",
+        "layer": 1.46,
+        "at": {
+          "x": 231,
+          "y": 139,
+          "s": 0.0395
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-26",
+        "objekt": "kind",
+        "layer": 1.49,
+        "at": {
+          "x": 224,
+          "y": 137,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#8a5a2b",
+          "skin": "#e0a96d",
+          "coat": "#2a9d8f"
+        }
+      },
+      {
+        "id": "sophienkathedrale-1",
+        "objekt": "sophienkathedrale",
+        "layer": 1.39,
+        "at": {
+          "x": 234,
+          "y": 118,
+          "s": 0.0461
+        },
+        "lw": 5
+      },
+      {
+        "id": "hoehlenkloster-1",
+        "objekt": "hoehlenkloster",
+        "layer": 1.39,
+        "at": {
+          "x": 241,
+          "y": 117,
+          "s": 0.0403
+        },
+        "lw": 5
+      },
+      {
+        "id": "sonnenblumen-2",
+        "objekt": "sonnenblumen",
+        "layer": 1.42,
+        "at": {
+          "x": 245,
+          "y": 125,
+          "s": 0.0317
+        },
+        "lw": 5
+      },
+      {
+        "id": "sonnenblumen-3",
+        "objekt": "sonnenblumen",
+        "layer": 1.41,
+        "at": {
+          "x": 238,
+          "y": 124,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-13",
+        "objekt": "freund",
+        "layer": 1.43,
+        "at": {
+          "x": 228,
+          "y": 119,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#2b2b2b",
+          "skin": "#f8d0b0",
+          "coat": "#ff7b54"
+        }
+      },
+      {
+        "id": "santorini-1",
+        "objekt": "santorini",
+        "layer": 1.64,
+        "at": {
+          "x": 212.3,
+          "y": 197.5,
+          "s": 0.0427
+        },
+        "lw": 5
+      },
+      {
+        "id": "amphore-1",
+        "objekt": "amphore",
+        "layer": 1.62,
+        "at": {
+          "x": 202,
+          "y": 186,
+          "s": 0.033
+        },
+        "lw": 5
+      },
+      {
+        "id": "olivenbaum-1",
+        "objekt": "olivenbaum",
+        "layer": 1.6,
+        "at": {
+          "x": 196,
+          "y": 180,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-27",
+        "objekt": "kind",
+        "layer": 1.63,
+        "at": {
+          "x": 201,
+          "y": 180,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#b5541c",
+          "skin": "#a9703f",
+          "coat": "#9b5de5"
+        },
+        "flip": true
+      },
+      {
+        "id": "aphrodite_felsen-1",
+        "objekt": "aphrodite_felsen",
+        "layer": 1.66,
+        "at": {
+          "x": 245,
+          "y": 199,
+          "s": 0.0389
+        },
+        "lw": 5
+      },
+      {
+        "id": "hagia_sophia-1",
+        "objekt": "hagia_sophia",
+        "layer": 1.56,
+        "at": {
+          "x": 227.8,
+          "y": 166.6,
+          "s": 0.0449
+        },
+        "lw": 5
+      },
+      {
+        "id": "blaue_moschee-1",
+        "objekt": "blaue_moschee",
+        "layer": 1.55,
+        "at": {
+          "x": 236.6,
+          "y": 166.1,
+          "s": 0.0551
+        },
+        "lw": 5
+      },
+      {
+        "id": "cay_tulpenglas-1",
+        "objekt": "cay_tulpenglas",
+        "layer": 1.57,
+        "at": {
+          "x": 232,
+          "y": 172,
+          "s": 0.0283
+        },
+        "lw": 5
+      },
+      {
+        "id": "nazar-1",
+        "objekt": "nazar",
+        "layer": 1.57,
+        "at": {
+          "x": 223,
+          "y": 171,
+          "s": 0.0286
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-28",
+        "objekt": "kind",
+        "layer": 1.6,
+        "at": {
+          "x": 240,
+          "y": 172,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#3b2a20",
+          "skin": "#ffdbac",
+          "coat": "#5cb85c"
+        }
+      },
+      {
+        "id": "basilius-1",
+        "objekt": "basilius",
+        "layer": 1.3,
+        "at": {
+          "x": 250,
+          "y": 90,
+          "s": 0.0611
+        },
+        "lw": 5
+      },
+      {
+        "id": "matroschka-1",
+        "objekt": "matroschka",
+        "layer": 1.31,
+        "at": {
+          "x": 256,
+          "y": 94,
+          "s": 0.0427
+        },
+        "lw": 5
+      },
+      {
+        "id": "elch-1",
+        "objekt": "elch",
+        "layer": 1.1,
+        "at": {
+          "x": 185,
+          "y": 30,
+          "s": 0.0411
+        },
+        "lw": 5
+      },
+      {
+        "id": "rentier-1",
+        "objekt": "rentier",
+        "layer": 1.08,
+        "at": {
+          "x": 207,
+          "y": 23,
+          "s": 0.0365
+        },
+        "lw": 5
+      },
+      {
+        "id": "sauna-1",
+        "objekt": "sauna",
+        "layer": 1.12,
+        "at": {
+          "x": 214,
+          "y": 36,
+          "s": 0.0313
+        },
+        "lw": 5
+      },
+      {
+        "id": "lakritz-1",
+        "objekt": "lakritz",
+        "layer": 1.13,
+        "at": {
+          "x": 218,
+          "y": 40,
+          "s": 0.0294
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-14",
+        "objekt": "freund",
+        "layer": 1.14,
+        "at": {
+          "x": 222,
+          "y": 33,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#f2d16b",
+          "skin": "#c68642",
+          "coat": "#e63946"
+        }
+      },
+      {
+        "id": "tanne_gruppe-2",
+        "objekt": "tanne_gruppe",
+        "layer": 1.13,
+        "at": {
+          "x": 190,
+          "y": 40,
+          "s": 0.0612
+        },
+        "lw": 5
+      },
+      {
+        "id": "elch-2",
+        "objekt": "elch",
+        "layer": 1.16,
+        "at": {
+          "x": 166,
+          "y": 48,
+          "s": 0.0411
+        },
+        "lw": 5
+      },
+      {
+        "id": "rotes_holzhaus-1",
+        "objekt": "rotes_holzhaus",
+        "layer": 1.21,
+        "at": {
+          "x": 177,
+          "y": 64,
+          "s": 0.0435
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-29",
+        "objekt": "kind",
+        "layer": 1.26,
+        "at": {
+          "x": 172,
+          "y": 70,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#d9d9d9",
+          "skin": "#8d5524",
+          "coat": "#4cc9f0"
+        }
+      },
+      {
+        "id": "tanne_gruppe-3",
+        "objekt": "tanne_gruppe",
+        "layer": 1.19,
+        "at": {
+          "x": 170,
+          "y": 56,
+          "s": 0.0612
+        },
+        "lw": 5
+      },
+      {
+        "id": "fjord-1",
+        "objekt": "fjord",
+        "layer": 1.21,
+        "at": {
+          "x": 140,
+          "y": 62,
+          "s": 0.06
+        },
+        "lw": 5
+      },
+      {
+        "id": "lachs-1",
+        "objekt": "lachs",
+        "layer": 1.18,
+        "at": {
+          "x": 126,
+          "y": 55,
+          "s": 0.0313
+        },
+        "lw": 5
+      },
+      {
+        "id": "wikinger-1",
+        "objekt": "wikinger",
+        "layer": 1.23,
+        "at": {
+          "x": 148,
+          "y": 68,
+          "s": 0.0289
+        },
+        "lw": 5
+      },
+      {
+        "id": "elch-3",
+        "objekt": "elch",
+        "layer": 1.15,
+        "at": {
+          "x": 146.5,
+          "y": 44.9,
+          "s": 0.0377
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-30",
+        "objekt": "kind",
+        "layer": 1.26,
+        "at": {
+          "x": 138,
+          "y": 70,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#6b3e26",
+          "skin": "#e0a96d",
+          "coat": "#f78fb3"
+        }
+      },
+      {
+        "id": "eisbaer-1",
+        "objekt": "eisbaer",
+        "layer": 1.04,
+        "at": {
+          "x": 225,
+          "y": 13,
+          "s": 0.0649
+        },
+        "lw": 5
+      },
+      {
+        "id": "kleine_meerjungfrau-1",
+        "objekt": "kleine_meerjungfrau",
+        "layer": 1.29,
+        "at": {
+          "x": 159.6,
+          "y": 87.8,
+          "s": 0.0381
+        },
+        "lw": 5
+      },
+      {
+        "id": "nyhavn-1",
+        "objekt": "nyhavn",
+        "layer": 1.3,
+        "at": {
+          "x": 155.2,
+          "y": 90.8,
+          "s": 0.04
+        },
+        "lw": 5
+      },
+      {
+        "id": "lego_steine-1",
+        "objekt": "lego_steine",
+        "layer": 1.28,
+        "at": {
+          "x": 146,
+          "y": 85,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "wikingerschiff-3",
+        "objekt": "wikingerschiff",
+        "layer": 1.27,
+        "at": {
+          "x": 151.4,
+          "y": 80.4,
+          "s": 0.0435
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-15",
+        "objekt": "freund",
+        "layer": 1.33,
+        "at": {
+          "x": 144.0,
+          "y": 90.0,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#8a5a2b",
+          "skin": "#f8d0b0",
+          "coat": "#ffc300"
+        }
+      },
+      {
+        "id": "rentier-2",
+        "objekt": "rentier",
+        "layer": 1.09,
+        "at": {
+          "x": 190,
+          "y": 28,
+          "s": 0.0328
+        },
+        "lw": 5
+      },
+      {
+        "id": "tanne_gruppe-4",
+        "objekt": "tanne_gruppe",
+        "layer": 1.08,
+        "at": {
+          "x": 218,
+          "y": 25,
+          "s": 0.0612
+        },
+        "lw": 5
+      },
+      {
+        "id": "rotes_holzhaus-2",
+        "objekt": "rotes_holzhaus",
+        "layer": 1.2,
+        "at": {
+          "x": 193.2,
+          "y": 62.8,
+          "s": 0.0391
+        },
+        "lw": 5
+      },
+      {
+        "id": "storch_nest-3",
+        "objekt": "storch_nest",
+        "layer": 1.33,
+        "at": {
+          "x": 207,
+          "y": 100,
+          "s": 0.029
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-6",
+        "objekt": "kuh",
+        "layer": 1.33,
+        "at": {
+          "x": 215,
+          "y": 98,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-6",
+        "objekt": "baum",
+        "layer": 1.28,
+        "at": {
+          "x": 220,
+          "y": 85,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-3",
+        "objekt": "windrad",
+        "layer": 1.33,
+        "at": {
+          "x": 224,
+          "y": 100,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-4",
+        "objekt": "windrad",
+        "layer": 1.29,
+        "at": {
+          "x": 204,
+          "y": 88,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-7",
+        "objekt": "kuh",
+        "layer": 1.3,
+        "at": {
+          "x": 200,
+          "y": 90,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-7",
+        "objekt": "baum",
+        "layer": 1.4,
+        "at": {
+          "x": 150,
+          "y": 119,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-5",
+        "objekt": "windrad",
+        "layer": 1.33,
+        "at": {
+          "x": 130.6,
+          "y": 100.4,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-8",
+        "objekt": "kuh",
+        "layer": 1.37,
+        "at": {
+          "x": 126,
+          "y": 112,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "flugzeug-1",
+        "objekt": "flugzeug",
+        "layer": 1.23,
+        "at": {
+          "x": 160,
+          "y": 70,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "flugzeug-2",
+        "objekt": "flugzeug",
+        "layer": 1.43,
+        "at": {
+          "x": 80,
+          "y": 130,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-5",
+        "objekt": "moewen",
+        "layer": 1.47,
+        "at": {
+          "x": 130,
+          "y": 140,
+          "s": 0.1522
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-8",
+        "objekt": "baum",
+        "layer": 1.57,
+        "at": {
+          "x": 80,
+          "y": 170,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-9",
+        "objekt": "kuh",
+        "layer": 1.54,
+        "at": {
+          "x": 87.8,
+          "y": 162.8,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-9",
+        "objekt": "baum",
+        "layer": 1.47,
+        "at": {
+          "x": 196,
+          "y": 140,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "zug-3",
+        "objekt": "zug",
+        "layer": 1.35,
+        "at": {
+          "x": 172,
+          "y": 104,
+          "s": 0.0462
+        },
+        "lw": 5
+      },
+      {
+        "id": "auto-1",
+        "objekt": "auto",
+        "layer": 1.38,
+        "at": {
+          "x": 150,
+          "y": 113,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "auto-2",
+        "objekt": "auto",
+        "layer": 1.4,
+        "at": {
+          "x": 112,
+          "y": 119,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "auto-3",
+        "objekt": "auto",
+        "layer": 1.41,
+        "at": {
+          "x": 178,
+          "y": 122,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-8",
+        "objekt": "schaf",
+        "layer": 1.57,
+        "at": {
+          "x": 144,
+          "y": 172,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "oliven-2",
+        "objekt": "oliven",
+        "layer": 1.59,
+        "at": {
+          "x": 143.5,
+          "y": 176,
+          "s": 0.0253
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-31",
+        "objekt": "kind",
+        "layer": 1.59,
+        "at": {
+          "x": 145,
+          "y": 168,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#2b2b2b",
+          "skin": "#a9703f",
+          "coat": "#2e86de"
+        },
+        "flip": true
+      },
+      {
+        "id": "rotes_holzhaus-3",
+        "objekt": "rotes_holzhaus",
+        "layer": 1.25,
+        "at": {
+          "x": 165.6,
+          "y": 73.6,
+          "s": 0.0391
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-10",
+        "objekt": "kuh",
+        "layer": 1.26,
+        "at": {
+          "x": 170,
+          "y": 77,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-10",
+        "objekt": "baum",
+        "layer": 1.23,
+        "at": {
+          "x": 164.7,
+          "y": 70.2,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-6",
+        "objekt": "windrad",
+        "layer": 1.27,
+        "at": {
+          "x": 172,
+          "y": 82,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-9",
+        "objekt": "schaf",
+        "layer": 1.17,
+        "at": {
+          "x": 142,
+          "y": 50,
+          "s": 0.0769
+        },
+        "lw": 5
+      },
+      {
+        "id": "tanne_gruppe-5",
+        "objekt": "tanne_gruppe",
+        "layer": 1.12,
+        "at": {
+          "x": 153.2,
+          "y": 39.0,
+          "s": 0.051
+        },
+        "lw": 5
+      },
+      {
+        "id": "elch-4",
+        "objekt": "elch",
+        "layer": 1.09,
+        "at": {
+          "x": 164.1,
+          "y": 28.4,
+          "s": 0.0342
+        },
+        "lw": 5,
+        "flip": true
+      },
+      {
+        "id": "rentier-3",
+        "objekt": "rentier",
+        "layer": 1.07,
+        "at": {
+          "x": 178,
+          "y": 20,
+          "s": 0.0328
+        },
+        "lw": 5
+      },
+      {
+        "id": "rotes_holzhaus-4",
+        "objekt": "rotes_holzhaus",
+        "layer": 1.18,
+        "at": {
+          "x": 152,
+          "y": 54,
+          "s": 0.0348
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-11",
+        "objekt": "baum",
+        "layer": 1.2,
+        "at": {
+          "x": 156,
+          "y": 60,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "tanne_gruppe-6",
+        "objekt": "tanne_gruppe",
+        "layer": 1.17,
+        "at": {
+          "x": 222,
+          "y": 52,
+          "s": 0.051
+        },
+        "lw": 5
+      },
+      {
+        "id": "elch-5",
+        "objekt": "elch",
+        "layer": 1.15,
+        "at": {
+          "x": 226,
+          "y": 44,
+          "s": 0.0377
+        },
+        "lw": 5
+      },
+      {
+        "id": "rentier-4",
+        "objekt": "rentier",
+        "layer": 1.19,
+        "at": {
+          "x": 232,
+          "y": 56,
+          "s": 0.0328
+        },
+        "lw": 5,
+        "flip": true
+      },
+      {
+        "id": "tanne_gruppe-7",
+        "objekt": "tanne_gruppe",
+        "layer": 1.11,
+        "at": {
+          "x": 240,
+          "y": 32,
+          "s": 0.051
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-12",
+        "objekt": "baum",
+        "layer": 1.17,
+        "at": {
+          "x": 214,
+          "y": 50,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "kind-32",
+        "objekt": "kind",
+        "layer": 1.18,
+        "at": {
+          "x": 205,
+          "y": 46,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#b5541c",
+          "skin": "#ffdbac",
+          "coat": "#2a9d8f"
+        },
+        "flip": true
+      },
+      {
+        "id": "rotes_holzhaus-5",
+        "objekt": "rotes_holzhaus",
+        "layer": 1.12,
+        "at": {
+          "x": 230,
+          "y": 36,
+          "s": 0.0348
+        },
+        "lw": 5
+      },
+      {
+        "id": "sauna-2",
+        "objekt": "sauna",
+        "layer": 1.16,
+        "at": {
+          "x": 238,
+          "y": 48,
+          "s": 0.0281
+        },
+        "lw": 5
+      },
+      {
+        "id": "fisch-2",
+        "objekt": "fisch",
+        "layer": 1.11,
+        "at": {
+          "x": 118,
+          "y": 33,
+          "s": 0.0676
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-8",
+        "objekt": "delphin",
+        "layer": 1.13,
+        "at": {
+          "x": 135,
+          "y": 40,
+          "s": 0.0353
+        },
+        "lw": 5
+      },
+      {
+        "id": "wal-5",
+        "objekt": "wal",
+        "layer": 1.17,
+        "at": {
+          "x": 108,
+          "y": 50,
+          "s": 0.0472
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-10",
+        "objekt": "segelboot",
+        "layer": 1.17,
+        "at": {
+          "x": 84,
+          "y": 52,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-11",
+        "objekt": "segelboot",
+        "layer": 1.33,
+        "at": {
+          "x": 177.0,
+          "y": 92.8,
+          "s": 0.0409
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-6",
+        "objekt": "moewen",
+        "layer": 1.32,
+        "at": {
+          "x": 178,
+          "y": 95,
+          "s": 0.1304
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-11",
+        "objekt": "kuh",
+        "layer": 1.33,
+        "at": {
+          "x": 160,
+          "y": 98,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-7",
+        "objekt": "windrad",
+        "layer": 1.33,
+        "at": {
+          "x": 166.2,
+          "y": 100.0,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-12",
+        "objekt": "kuh",
+        "layer": 1.29,
+        "at": {
+          "x": 166.6,
+          "y": 86.6,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-10",
+        "objekt": "schaf",
+        "layer": 1.31,
+        "at": {
+          "x": 129.2,
+          "y": 101.1,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-13",
+        "objekt": "baum",
+        "layer": 1.42,
+        "at": {
+          "x": 196,
+          "y": 125,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-13",
+        "objekt": "kuh",
+        "layer": 1.41,
+        "at": {
+          "x": 200,
+          "y": 124,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-8",
+        "objekt": "windrad",
+        "layer": 1.37,
+        "at": {
+          "x": 208,
+          "y": 112,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "storch_nest-4",
+        "objekt": "storch_nest",
+        "layer": 1.39,
+        "at": {
+          "x": 168,
+          "y": 116,
+          "s": 0.0258
+        },
+        "lw": 5
+      },
+      {
+        "id": "zug-4",
+        "objekt": "zug",
+        "layer": 1.47,
+        "at": {
+          "x": 186.2,
+          "y": 141.0,
+          "s": 0.0462
+        },
+        "lw": 5,
+        "flip": true
+      },
+      {
+        "id": "auto-4",
+        "objekt": "auto",
+        "layer": 1.47,
+        "at": {
+          "x": 141,
+          "y": 141,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-14",
+        "objekt": "baum",
+        "layer": 1.45,
+        "at": {
+          "x": 168,
+          "y": 134,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-14",
+        "objekt": "kuh",
+        "layer": 1.45,
+        "at": {
+          "x": 160,
+          "y": 135,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-15",
+        "objekt": "baum",
+        "layer": 1.42,
+        "at": {
+          "x": 128,
+          "y": 126,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-11",
+        "objekt": "schaf",
+        "layer": 1.38,
+        "at": {
+          "x": 100,
+          "y": 113,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-16",
+        "objekt": "baum",
+        "layer": 1.34,
+        "at": {
+          "x": 96,
+          "y": 103,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-15",
+        "objekt": "kuh",
+        "layer": 1.36,
+        "at": {
+          "x": 80.2,
+          "y": 106.0,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-16",
+        "objekt": "kuh",
+        "layer": 1.33,
+        "at": {
+          "x": 72,
+          "y": 99,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-12",
+        "objekt": "schaf",
+        "layer": 1.31,
+        "at": {
+          "x": 79,
+          "y": 94,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-17",
+        "objekt": "baum",
+        "layer": 1.3,
+        "at": {
+          "x": 86,
+          "y": 90,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "tulpen-2",
+        "objekt": "tulpen",
+        "layer": 1.36,
+        "at": {
+          "x": 118.8,
+          "y": 112.1,
+          "s": 0.053
+        },
+        "lw": 5
+      },
+      {
+        "id": "windmuehle-3",
+        "objekt": "windmuehle",
+        "layer": 1.35,
+        "at": {
+          "x": 122.6,
+          "y": 110.5,
+          "s": 0.0336
+        },
+        "lw": 5
+      },
+      {
+        "id": "fahrrad-3",
+        "objekt": "fahrrad",
+        "layer": 1.39,
+        "at": {
+          "x": 133,
+          "y": 117,
+          "s": 0.035
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-17",
+        "objekt": "kuh",
+        "layer": 1.48,
+        "at": {
+          "x": 175,
+          "y": 144,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-13",
+        "objekt": "schaf",
+        "layer": 1.45,
+        "at": {
+          "x": 205,
+          "y": 136,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-18",
+        "objekt": "baum",
+        "layer": 1.44,
+        "at": {
+          "x": 212,
+          "y": 132,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "hirte_karpaten-2",
+        "objekt": "hirte_karpaten",
+        "layer": 1.41,
+        "at": {
+          "x": 220,
+          "y": 124,
+          "s": 0.0234
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-18",
+        "objekt": "kuh",
+        "layer": 1.43,
+        "at": {
+          "x": 240,
+          "y": 130,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "windrad-9",
+        "objekt": "windrad",
+        "layer": 1.37,
+        "at": {
+          "x": 255,
+          "y": 112,
+          "s": 0.0526
+        },
+        "lw": 5
+      },
+      {
+        "id": "zug-5",
+        "objekt": "zug",
+        "layer": 1.42,
+        "at": {
+          "x": 228,
+          "y": 126,
+          "s": 0.0462
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-19",
+        "objekt": "baum",
+        "layer": 1.53,
+        "at": {
+          "x": 218,
+          "y": 160,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-14",
+        "objekt": "schaf",
+        "layer": 1.56,
+        "at": {
+          "x": 248,
+          "y": 168,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-12",
+        "objekt": "segelboot",
+        "layer": 1.49,
+        "at": {
+          "x": 244.7,
+          "y": 144.1,
+          "s": 0.0364
+        },
+        "lw": 5
+      },
+      {
+        "id": "weinreben-3",
+        "objekt": "weinreben",
+        "layer": 1.49,
+        "at": {
+          "x": 208,
+          "y": 146,
+          "s": 0.0402
+        },
+        "lw": 5
+      },
+      {
+        "id": "weinreben-4",
+        "objekt": "weinreben",
+        "layer": 1.47,
+        "at": {
+          "x": 224,
+          "y": 142,
+          "s": 0.0402
+        },
+        "lw": 5
+      },
+      {
+        "id": "zypresse-4",
+        "objekt": "zypresse",
+        "layer": 1.53,
+        "at": {
+          "x": 167.6,
+          "y": 160.6,
+          "s": 0.0333
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-20",
+        "objekt": "baum",
+        "layer": 1.44,
+        "at": {
+          "x": 150,
+          "y": 133,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "oliven-3",
+        "objekt": "oliven",
+        "layer": 1.57,
+        "at": {
+          "x": 180.0,
+          "y": 169.8,
+          "s": 0.0253
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-7",
+        "objekt": "moewen",
+        "layer": 1.33,
+        "at": {
+          "x": 190,
+          "y": 100,
+          "s": 0.1304
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-8",
+        "objekt": "moewen",
+        "layer": 1.33,
+        "at": {
+          "x": 112,
+          "y": 100,
+          "s": 0.1304
+        },
+        "lw": 5
+      },
+      {
+        "id": "ziege-3",
+        "objekt": "ziege",
+        "layer": 1.59,
+        "at": {
+          "x": 250,
+          "y": 178,
+          "s": 0.0368
+        },
+        "lw": 5
+      },
+      {
+        "id": "teppich-2",
+        "objekt": "teppich",
+        "layer": 1.57,
+        "at": {
+          "x": 258,
+          "y": 172,
+          "s": 0.0461
+        },
+        "lw": 5
+      },
+      {
+        "id": "freund-16",
+        "objekt": "freund",
+        "layer": 1.63,
+        "at": {
+          "x": 262,
+          "y": 180,
+          "s": 0.029
+        },
+        "lw": 7,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#3b2a20",
+          "skin": "#c68642",
+          "coat": "#ff7b54"
+        }
+      },
+      {
+        "id": "olivenbaum-2",
+        "objekt": "olivenbaum",
+        "layer": 1.59,
+        "at": {
+          "x": 242,
+          "y": 178,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "baum-21",
+        "objekt": "baum",
+        "layer": 1.57,
+        "at": {
+          "x": 270,
+          "y": 170,
+          "s": 0.0324
+        },
+        "lw": 5
+      },
+      {
+        "id": "schaf-15",
+        "objekt": "schaf",
+        "layer": 1.61,
+        "at": {
+          "x": 275,
+          "y": 182,
+          "s": 0.0641
+        },
+        "lw": 5
+      },
+      {
+        "id": "amphore-2",
+        "objekt": "amphore",
+        "layer": 1.58,
+        "at": {
+          "x": 205.6,
+          "y": 171.6,
+          "s": 0.0283
+        },
+        "lw": 5
+      },
+      {
+        "id": "olivenbaum-3",
+        "objekt": "olivenbaum",
+        "layer": 1.57,
+        "at": {
+          "x": 200,
+          "y": 172,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "feigen-2",
+        "objekt": "feigen",
+        "layer": 1.56,
+        "at": {
+          "x": 211.7,
+          "y": 167.0,
+          "s": 0.0205
+        },
+        "lw": 5
+      },
+      {
+        "id": "ziege-4",
+        "objekt": "ziege",
+        "layer": 1.55,
+        "at": {
+          "x": 205,
+          "y": 164,
+          "s": 0.0316
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-19",
+        "objekt": "kuh",
+        "layer": 1.47,
+        "at": {
+          "x": 255.0,
+          "y": 142.2,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "sonnenblumen-4",
+        "objekt": "sonnenblumen",
+        "layer": 1.43,
+        "at": {
+          "x": 262,
+          "y": 128,
+          "s": 0.0278
+        },
+        "lw": 5
+      },
+      {
+        "id": "kuh-20",
+        "objekt": "kuh",
+        "layer": 1.45,
+        "at": {
+          "x": 270,
+          "y": 135,
+          "s": 0.0682
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-9",
+        "objekt": "delphin",
+        "layer": 1.31,
+        "at": {
+          "x": 45,
+          "y": 92,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-13",
+        "objekt": "segelboot",
+        "layer": 1.43,
+        "at": {
+          "x": 66,
+          "y": 128,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelschiff-8",
+        "objekt": "segelschiff",
+        "layer": 1.2,
+        "at": {
+          "x": 20,
+          "y": 60,
+          "s": 0.0775
+        },
+        "lw": 5
+      },
+      {
+        "id": "moewen-9",
+        "objekt": "moewen",
+        "layer": 1.29,
+        "at": {
+          "x": 40,
+          "y": 88,
+          "s": 0.1739
+        },
+        "lw": 5
+      },
+      {
+        "id": "fisch-3",
+        "objekt": "fisch",
+        "layer": 1.5,
+        "at": {
+          "x": 62,
+          "y": 150,
+          "s": 0.0811
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-14",
+        "objekt": "segelboot",
+        "layer": 1.62,
+        "at": {
+          "x": 50,
+          "y": 185,
+          "s": 0.0455
+        },
+        "lw": 5
+      },
+      {
+        "id": "delphin-10",
+        "objekt": "delphin",
+        "layer": 1.47,
+        "at": {
+          "x": 20,
+          "y": 140,
+          "s": 0.0412
+        },
+        "lw": 5
+      },
+      {
+        "id": "schiff-8",
+        "objekt": "schiff",
+        "layer": 1.21,
+        "at": {
+          "x": 85,
+          "y": 62,
+          "s": 0.08
+        },
+        "lw": 5
+      },
+      {
+        "id": "flugzeug-3",
+        "objekt": "flugzeug",
+        "layer": 1.17,
+        "at": {
+          "x": 50,
+          "y": 50,
+          "s": 0.0923
+        },
+        "lw": 5
+      },
+      {
+        "id": "segelboot-15",
+        "objekt": "segelboot",
+        "layer": 1.28,
+        "at": {
+          "x": 30,
+          "y": 85,
+          "s": 0.0455
+        },
+        "lw": 5
+      }
+    ],
+    "texte": []
+  }
+}

@@ -1,0 +1,1309 @@
+{
+  "schema_version": 1,
+  "id": "burg",
+  "titel": "Leben auf der Ritterburg",
+  "genre": "abenteuer",
+  "steckbrief": {
+    "anlass": "Lernen: Teile der Burg, Alltag und Berufe, vom Pagen zum Ritter, Turnier",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Fest steht die Burg auf dem Berg.",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz).",
+    "musik": "Ruhige Flöten und Laute, am Turnier Trommeln, am Abend leise Harfe."
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Die Burg auf dem Berg",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b1",
+        "hintergrund": "bg_burgland",
+        "animation": "Ein Ritter reitet auf dem Weg nach rechts, auf die Burg zu (ohne flip, Kopf voran). Das Kind winkt.",
+        "ton": "Hufschläge, Vogelzwitschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_burgland",
+            "layer": 0
+          },
+          {
+            "id": "burg",
+            "objekt": "burg",
+            "layer": 1,
+            "at": {
+              "x": 208,
+              "y": 186,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "reiter",
+            "objekt": "reiter",
+            "p": {
+              "pose": "schritt",
+              "lanze": "tragen",
+              "wimpel": "#e63946"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": -8,
+              "y": 190,
+              "s": 0.26
+            },
+            "end": {
+              "x": 120,
+              "y": 182,
+              "s": 0.26
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 262,
+              "y": 207,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "Hoch auf dem Berg steht eine alte Burg. Ein Ritter reitet auf sie zu. „Komm mit!“, ruft er {kind.name} zu. Fest steht die Burg auf dem Berg.",
+              "6-8": "Hoch oben auf einem Berg steht eine alte Burg. Ein Ritter reitet den Weg hinauf und winkt {kind.name} zu: „Komm mit, ich zeige dir mein Zuhause!“ Fest steht die Burg auf dem Berg."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 8,
+            "w": 92,
+            "text": "Vor etwa 1000 Jahren bauten Menschen die ersten Burgen. Sie schützten das Land und die Leute, die dort wohnten."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Zugbrücke und Tor",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b2",
+        "hintergrund": "bg_torhaus",
+        "animation": "Die Zugbrücke senkt sich (Überblendung hoch → unten), das Fallgitter hebt sich nach oben. Der Wächter schaut vom Turm.",
+        "ton": "Rasselnde Ketten, dumpfes Poltern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_torhaus",
+            "layer": 0
+          },
+          {
+            "id": "tunnel",
+            "objekt": "torhaus_tunnel",
+            "layer": 1.3,
+            "at": {
+              "x": 215,
+              "y": 140,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "gitter",
+            "objekt": "fallgitter",
+            "layer": 1.4,
+            "start": {
+              "x": 215,
+              "y": 140,
+              "s": 0.72
+            },
+            "end": {
+              "x": 215,
+              "y": 104,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "waechter",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "waechter",
+              "arms": "down"
+            },
+            "layer": 1.45,
+            "at": {
+              "x": 215,
+              "y": 70,
+              "s": 0.27
+            }
+          },
+          {
+            "id": "torhaus",
+            "objekt": "torhaus",
+            "layer": 1.5,
+            "at": {
+              "x": 215,
+              "y": 140,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "bruecke_auf",
+            "objekt": "zugbruecke",
+            "p": {
+              "auf": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 215,
+              "y": 140,
+              "s": 0.72
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "bruecke_ab",
+            "objekt": "zugbruecke",
+            "p": {
+              "auf": false
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 215,
+              "y": 140,
+              "s": 0.72
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "ritter",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "ritter",
+              "arms": "wave"
+            },
+            "layer": 2,
+            "at": {
+              "x": 140,
+              "y": 204,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 84,
+              "y": 207,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 135,
+            "text": {
+              "4-5": "Um die Burg liegt ein Graben mit Wasser. Der Ritter ruft: „Brücke runter!“ Die Ketten rasseln. Das Tor öffnet sich.",
+              "6-8": "Rund um die Burg liegt ein tiefer Graben mit Wasser. Der Ritter ruft dem Wächter zu. Die Ketten rasseln, die Zugbrücke senkt sich, und das schwere Gitter am Tor wird nach oben gezogen. So kommt kein Fremder ungefragt hinein."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 12,
+            "y": 84,
+            "w": 110,
+            "text": "Die Zugbrücke und das Fallgitter schützten das Tor. Nachts war die Brücke oben."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Im Burghof",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b3",
+        "hintergrund": "bg_burghof",
+        "animation": "Das Kind geht von links nach rechts in den Hof, die Hühner laufen nach rechts. Die Magd holt Wasser.",
+        "ton": "Gackern, Hufgetrappel, Stimmengewirr",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_burghof",
+            "layer": 0
+          },
+          {
+            "id": "pferd",
+            "objekt": "pferd",
+            "p": {
+              "pose": "steh",
+              "decke": {
+                "muster": "streifen",
+                "c1": "#c1272d",
+                "c2": "#f4efe0"
+              }
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 56,
+              "y": 150,
+              "s": 0.28
+            }
+          },
+          {
+            "id": "brunnen",
+            "objekt": "burgbrunnen",
+            "layer": 1.5,
+            "at": {
+              "x": 140,
+              "y": 182,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "magd",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "magd",
+              "arms": "down"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 182,
+              "y": 192,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "burgherrin",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "burgherrin",
+              "arms": "wave"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 238,
+              "y": 190,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "fass",
+            "objekt": "fass",
+            "layer": 1.6,
+            "at": {
+              "x": 272,
+              "y": 200,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "huhn1",
+            "objekt": "huhn",
+            "layer": 1.8,
+            "start": {
+              "x": 20,
+              "y": 202,
+              "s": 0.55
+            },
+            "end": {
+              "x": 84,
+              "y": 202,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "huhn2",
+            "objekt": "huhn",
+            "layer": 1.8,
+            "start": {
+              "x": -12,
+              "y": 198,
+              "s": 0.45
+            },
+            "end": {
+              "x": 52,
+              "y": 198,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": -10,
+              "y": 207,
+              "s": 0.42
+            },
+            "end": {
+              "x": 96,
+              "y": 207,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 135,
+            "text": {
+              "4-5": "Im Burghof ist viel los! Hühner gackern, ein Pferd schaut aus dem Stall. Die Magd holt Wasser aus dem Brunnen.",
+              "6-8": "Im Burghof ist viel los. Hühner picken zwischen den Steinen, ein Pferd schaut aus dem Stall, und die Magd holt Wasser aus dem Brunnen. Hier wohnen und arbeiten viele Menschen. Der hohe Turm in der Mitte ist der Bergfried."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 6,
+            "w": 92,
+            "text": "Der Bergfried war ein Wach- und Zufluchtsturm. Von oben sah man weit ins Land."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Die Schmiede",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b4",
+        "hintergrund": "bg_schmiede",
+        "animation": "Der Schmied hält mit der Zange das glühende Eisen und hämmert darauf (Hammer hebt und senkt sich), Funken sprühen.",
+        "ton": "Klang, Klang! Zischen im Wasser",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_schmiede",
+            "layer": 0
+          },
+          {
+            "id": "schwert_wand",
+            "objekt": "schwert",
+            "layer": 1,
+            "at": {
+              "x": 170,
+              "y": 116,
+              "s": 0.3
+            },
+            "p": {
+              "scheide": true
+            }
+          },
+          {
+            "id": "esse",
+            "objekt": "schmiede_esse",
+            "layer": 1.2,
+            "at": {
+              "x": 236,
+              "y": 150,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "bottich",
+            "objekt": "wasserbottich",
+            "layer": 1.4,
+            "at": {
+              "x": 186,
+              "y": 206,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "schmied",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "schmied",
+              "arms": "down"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 118,
+              "y": 200,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "amboss",
+            "objekt": "schmied_amboss",
+            "p": {
+              "funken": true
+            },
+            "layer": 1.8,
+            "at": {
+              "x": 118,
+              "y": 208,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "zange",
+            "objekt": "zange",
+            "p": {
+              "glut": true
+            },
+            "layer": 1.9,
+            "at": {
+              "x": 109,
+              "y": 182,
+              "s": 0.42
+            }
+          },
+          {
+            "id": "hammer",
+            "objekt": "hammer",
+            "layer": 1.9,
+            "start": {
+              "x": 127,
+              "y": 182,
+              "s": 0.42,
+              "r": -30
+            },
+            "end": {
+              "x": 127,
+              "y": 182,
+              "s": 0.42,
+              "r": -85
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 44,
+              "y": 207,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 135,
+            "text": {
+              "4-5": "In der Schmiede glüht das Feuer. Der Schmied hämmert heißes Eisen. Klang, klang! So entstehen Hufeisen und Schwerter.",
+              "6-8": "In der Schmiede glüht das Feuer. Das Eisen wird heiß, weich und rot, und der Schmied formt es mit dem Hammer. Klang, klang! So entstehen Hufeisen, Werkzeug und Schwerter."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 152,
+            "y": 12,
+            "w": 74,
+            "text": "Heißes Eisen wird weich. Kalt ist es hart und stark."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Rittersaal und Festmahl",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b5",
+        "hintergrund": "bg_rittersaal",
+        "animation": "Das Feuer im Kamin flackert, die Fackeln leuchten, die Gäste an der Tafel winken.",
+        "ton": "Knistern, Lachen, Laute",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_rittersaal",
+            "layer": 0
+          },
+          {
+            "id": "fackel1",
+            "objekt": "fackel",
+            "layer": 1,
+            "at": {
+              "x": 120,
+              "y": 116,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "fackel2",
+            "objekt": "fackel",
+            "layer": 1,
+            "at": {
+              "x": 172,
+              "y": 116,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "kamin",
+            "objekt": "kamin",
+            "layer": 1.2,
+            "at": {
+              "x": 264,
+              "y": 130,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "gast1",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "ritter",
+              "arms": "wave"
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 100,
+              "y": 170,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "gast2",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "burgherrin",
+              "arms": "down"
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 152,
+              "y": 170,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "gast3",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "knappe",
+              "arms": "wave",
+              "traegt": "nichts"
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 204,
+              "y": 170,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "tafel",
+            "objekt": "rittertafel",
+            "layer": 1.6,
+            "at": {
+              "x": 156,
+              "y": 192,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 30,
+              "y": 207,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Im großen Saal gibt es ein Festessen. Fackeln und ein Feuer machen es hell und warm. Alle essen mit den Fingern.",
+              "6-8": "Im Rittersaal wird gefeiert. Fackeln und das Feuer im Kamin machen es hell und warm. Auf der langen Tafel stehen Braten, Brot und Krüge. Gegessen wird mit Messer und Fingern, denn Gabeln gibt es noch nicht."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 190,
+            "y": 12,
+            "w": 96,
+            "text": "Im Mittelalter aß man mit Messer, Löffel und Fingern. Gabeln kamen erst viel später."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Vom Pagen zum Ritter",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b6",
+        "hintergrund": "bg_burghof",
+        "animation": "Page, Knappe und Ritter erscheinen nacheinander von links nach rechts (Einblenden), die Pfeile zeigen nach rechts. Das Kind übt mit dem Holzschwert.",
+        "ton": "Holz klappert, Aufmunterung",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_burghof",
+            "layer": 0
+          },
+          {
+            "id": "puppe",
+            "objekt": "strohpuppe",
+            "layer": 1.5,
+            "at": {
+              "x": 262,
+              "y": 194,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "page",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "page",
+              "arms": "down",
+              "traegt": "krug"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 92,
+              "y": 198,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "pfeil1",
+            "objekt": "pfeil_weiter",
+            "layer": 1.7,
+            "start": {
+              "x": 122,
+              "y": 154,
+              "s": 0.7,
+              "o": 0
+            },
+            "end": {
+              "x": 122,
+              "y": 154,
+              "s": 0.7,
+              "o": 1
+            }
+          },
+          {
+            "id": "knappe",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "knappe",
+              "arms": "down",
+              "traegt": "holzschwert"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 150,
+              "y": 198,
+              "s": 0.5,
+              "o": 0
+            },
+            "end": {
+              "x": 150,
+              "y": 198,
+              "s": 0.5,
+              "o": 1
+            }
+          },
+          {
+            "id": "pfeil2",
+            "objekt": "pfeil_weiter",
+            "layer": 1.7,
+            "start": {
+              "x": 180,
+              "y": 154,
+              "s": 0.7,
+              "o": 0
+            },
+            "end": {
+              "x": 180,
+              "y": 154,
+              "s": 0.7,
+              "o": 1
+            }
+          },
+          {
+            "id": "ritter",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "ritter",
+              "arms": "down"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 210,
+              "y": 198,
+              "s": 0.5,
+              "o": 0
+            },
+            "end": {
+              "x": 210,
+              "y": 198,
+              "s": 0.5,
+              "o": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 40,
+              "y": 207,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "holzschwert",
+            "objekt": "schwert",
+            "p": {
+              "holz": true
+            },
+            "layer": 2.3,
+            "at": {
+              "x": 58,
+              "y": 152,
+              "s": 0.26
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 135,
+            "text": {
+              "4-5": "Wer Ritter werden will, muss üben. Erst ist man Page, dann Knappe. Und {kind.name} übt schon mit dem Holzschwert!",
+              "6-8": "Ritter wird man nicht über Nacht. Mit etwa sieben Jahren kommt ein Junge als Page auf eine Burg. Als Knappe lernt er später reiten und kämpfen. Mit etwa 21 wird er zum Ritter. {kind.name} übt schon einmal mit dem Holzschwert."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 6,
+            "w": 92,
+            "text": "Page, Knappe, Ritter: Das Lernen dauerte viele Jahre."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Das Turnier",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b7",
+        "hintergrund": "bg_turnierplatz",
+        "animation": "Zwei Ritter reiten aufeinander zu, getrennt durch die Schranke: der vordere von links nach rechts (ohne flip), der hintere von rechts nach links (flip). Kopf und Lanze zeigen in Fahrtrichtung.",
+        "ton": "Trompeten, Hufdonner, Jubel",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_turnierplatz",
+            "layer": 0
+          },
+          {
+            "id": "kette1",
+            "objekt": "wimpelkette",
+            "layer": 1,
+            "at": {
+              "x": 83,
+              "y": 92,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kette2",
+            "objekt": "wimpelkette",
+            "layer": 1,
+            "at": {
+              "x": 207,
+              "y": 92,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "tribuene",
+            "objekt": "tribuene",
+            "layer": 1.2,
+            "at": {
+              "x": 218,
+              "y": 152,
+              "s": 0.56
+            }
+          },
+          {
+            "id": "ritter_hinten",
+            "objekt": "reiter",
+            "p": {
+              "pose": "galopp",
+              "lanze": "angriff",
+              "rock": "#2e86de",
+              "rock2": "#f4efe0",
+              "helm": "normann",
+              "decke": {
+                "muster": "kreuz",
+                "c1": "#2e86de",
+                "c2": "#f4efe0"
+              },
+              "farbe": "schimmel"
+            },
+            "flip": true,
+            "layer": 1.4,
+            "start": {
+              "x": 340,
+              "y": 182,
+              "s": 0.25
+            },
+            "end": {
+              "x": 198,
+              "y": 182,
+              "s": 0.25
+            }
+          },
+          {
+            "id": "schranke",
+            "objekt": "schranke",
+            "layer": 1.6,
+            "at": {
+              "x": 148,
+              "y": 184,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "ritter_vorn",
+            "objekt": "reiter",
+            "p": {
+              "pose": "galopp",
+              "lanze": "angriff",
+              "rock": "#c1272d",
+              "rock2": "#e6b422",
+              "helm": "topf",
+              "decke": {
+                "muster": "raute",
+                "c1": "#c1272d",
+                "c2": "#e6b422"
+              },
+              "farbe": "braun"
+            },
+            "layer": 1.8,
+            "start": {
+              "x": -50,
+              "y": 206,
+              "s": 0.28
+            },
+            "end": {
+              "x": 104,
+              "y": 206,
+              "s": 0.28
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 262,
+              "y": 207,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 135,
+            "text": {
+              "4-5": "Heute ist Turnier! Zwei Ritter reiten aufeinander zu. Alle jubeln. Die Lanzen sind stumpf, so passiert nichts.",
+              "6-8": "Heute ist Turnier! Zwei Ritter reiten auf Pferden aufeinander zu, und alle jubeln. Die Lanzen sind stumpf, und eine Schranke trennt die Reiter. Jeder Ritter hat Farben und ein Zeichen auf Schild und Decke, an dem man ihn erkennt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 6,
+            "w": 92,
+            "text": "Beim Turnier ging es um Geschick und Mut. Die Ritter trugen Helm, Schild und Rüstung."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Burgküche und Vorratskeller",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b8",
+        "hintergrund": "bg_burgkueche",
+        "animation": "Der Koch dreht den Bratspieß, Dampf steigt aus dem Kessel. Das Kind schaut in den Keller.",
+        "ton": "Brutzeln, Klappern von Töpfen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_burgkueche",
+            "layer": 0
+          },
+          {
+            "id": "keller",
+            "objekt": "kellerblick",
+            "layer": 1.1,
+            "at": {
+              "x": 256,
+              "y": 150,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "herd",
+            "objekt": "kessel_herd",
+            "layer": 1.4,
+            "at": {
+              "x": 78,
+              "y": 194,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "koch",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "koch",
+              "arms": "wave"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 140,
+              "y": 200,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "spiess",
+            "objekt": "bratspiess",
+            "layer": 1.5,
+            "at": {
+              "x": 196,
+              "y": 196,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 270,
+              "y": 208,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 135,
+            "text": {
+              "4-5": "In der Küche brutzelt der Braten. Der Koch rührt im Kessel. Im kühlen Keller liegen Käse, Schinken und Fässer.",
+              "6-8": "In der Burgküche brutzelt der Braten am Spieß, und der Koch rührt im großen Kessel. Einen Kühlschrank gibt es nicht. Darum liegen Käse, Schinken und Fässer im kühlen Keller. Fleisch wird mit Salz und Rauch haltbar gemacht."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 200,
+            "y": 6,
+            "w": 90,
+            "text": "Salz, Rauch und Kälte hielten Essen frisch. So reichte es durch den Winter."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Falkner, Wächter und gute Nacht",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b9",
+        "hintergrund": "bg_wehrgang",
+        "animation": "Der Falke fliegt von der Hand des Falkners nach rechts und oben (Kopf voran, ohne flip). Der Abend wird dunkel, der Nachtwächter erscheint mit Laterne, das Kind wird müde.",
+        "ton": "Flügelschlag, Abendglocke, leises Eulenrufen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wehrgang",
+            "layer": 0
+          },
+          {
+            "id": "falkner",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "falkner",
+              "arms": "wave"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 96,
+              "y": 205,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "falke_sitzt",
+            "objekt": "falke",
+            "p": {
+              "pose": "sitzt"
+            },
+            "layer": 1.7,
+            "at": {
+              "x": 119,
+              "y": 112,
+              "s": 0.8
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "falke_fliegt",
+            "objekt": "falke",
+            "p": {
+              "pose": "fliegt"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 119,
+              "y": 106,
+              "s": 0.8,
+              "o": 0
+            },
+            "end": {
+              "x": 255,
+              "y": 92,
+              "s": 0.75,
+              "o": 1
+            }
+          },
+          {
+            "id": "waechter",
+            "objekt": "burgvolk",
+            "p": {
+              "art": "waechter",
+              "arms": "down",
+              "laterne": true
+            },
+            "layer": 3.7,
+            "at": {
+              "x": 236,
+              "y": 205,
+              "s": 0.5
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "nachtfilter",
+            "objekt": "nachtfilter",
+            "layer": 3.5,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 3.6,
+            "at": {
+              "x": 196,
+              "y": 62,
+              "s": 0.5
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 3.6,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "kind_wach",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 4,
+            "at": {
+              "x": 40,
+              "y": 207,
+              "s": 0.42
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "kind_muede",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 4,
+            "at": {
+              "x": 40,
+              "y": 207,
+              "s": 0.42
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Auf der Mauer lässt der Falkner seinen Falken fliegen. Am Abend geht der Wächter mit der Laterne herum. Gute Nacht, Burg! Fest steht die Burg auf dem Berg.",
+              "6-8": "Oben auf der Mauer lässt der Falkner seinen Falken fliegen. Der Handschuh schützt ihn vor den scharfen Krallen. Am Abend geht der Nachtwächter mit der Laterne herum und passt auf. {kind.name} gähnt. Gute Nacht, Burg! Fest steht die Burg auf dem Berg."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 6,
+            "w": 92,
+            "text": "Wächter hielten Tag und Nacht Ausschau. Der Falkner jagte mit Greifvögeln."
+          }
+        ]
+      }
+    }
+  ]
+}

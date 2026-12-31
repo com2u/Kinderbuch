@@ -1,0 +1,47 @@
+# Webseite im Container "web" (docker-compose.prod.yml). ${AUTH_PROXY_SECRET} setzt nginx beim Start aus der Umgebung ein.
+
+# Öffentlich (über den Nginx Proxy Manager): Seiten ausliefern, /api an das Backend weiterreichen.
+# Die Anmelde-Kopfzeilen (Remote-User, X-Proxy-Secret, …) setzt der Nginx Proxy Manager und bleiben unverändert.
+server {
+    listen 80;
+    root /usr/share/nginx/html;
+    index index.html;
+    client_max_body_size 25m;
+
+    location /api/ {
+        proxy_pass http://backend:8000;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $http_x_forwarded_proto;
+        proxy_read_timeout 300s;
+    }
+
+    # Startseite nie zwischenspeichern, Dateien mit Hash lange
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+    }
+    location / {
+        try_files $uri /index.html;
+        add_header Cache-Control "no-store";
+    }
+}
+
+# Nur intern (kein Port nach außen): für den Worker beim PDF-Export. Setzt die Kennung des Export-Dienstes (Rolle Eltern).
+server {
+    listen 8080;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    location /api/ {
+        proxy_pass http://backend:8000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Proxy-Secret "${AUTH_PROXY_SECRET}";
+        proxy_set_header Remote-User "pdf-export";
+        proxy_set_header Remote-Name "PDF-Export";
+        proxy_set_header Remote-Groups "rpf-eltern";
+        proxy_read_timeout 120s;
+    }
+    location / {
+        try_files $uri /index.html;
+    }
+}

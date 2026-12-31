@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------- Geheimnisse und lokale Einstellungen
+# Niemals ins Repository: Zugangsdaten, Schlüssel, Server-Einstellungen
+.env
+.env.*
+!.env.example
+deploy/*.env
+!deploy/*.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.kdbx
+secrets/
+.secrets/
+.netrc
+
+# ---------------------------------------------------------------- Daten der Anwender (Kinderdaten, Fotos, Sicherungen)
+# storage/ enthält Galerie, Katalog-Grafiken, Musik, Stimmen, Datenbank-Sicherungen und PDF-Exporte
+storage/
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+
+# ---------------------------------------------------------------- Python
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+backend/.venv/
+.venv/
+*.egg-info/
+
+# ---------------------------------------------------------------- Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+
+# ---------------------------------------------------------------- Auslieferung (upload_*.sh)
+/web/
+
+# ---------------------------------------------------------------- Werkzeuge, Editor, Betriebssystem, Arbeitsreste
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+w.html

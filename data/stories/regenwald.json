@@ -1,0 +1,1203 @@
+{
+  "schema_version": 1,
+  "id": "regenwald",
+  "titel": "Im Regenwald",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Lernen: Amazonas-Regenwald, Stockwerke, Tiere, Menschen, Schutz",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Pst – der Wald lebt!",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz).",
+    "musik": "Regentropfen, Vogelrufe, Zikaden, Wasserplätschern, leises Trommeln"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Ankunft am großen Fluss",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw1",
+        "hintergrund": "Regenwald am Fluss im Morgennebel (bg_regenwald, nebel)",
+        "animation": "Das Kanu mit dem Kind gleitet von links nach rechts ins Bild, das Kind winkt; zwei Aras fliegen nach rechts über den Fluss; der Nebel lichtet sich.",
+        "ton": "Wasserplätschern, Vogelrufe, Zikaden",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald",
+            "p": {
+              "stimmung": "nebel"
+            },
+            "layer": 0
+          },
+          {
+            "id": "ara1",
+            "objekt": "ara_flug",
+            "layer": 1,
+            "start": {
+              "x": 30,
+              "y": 150,
+              "s": 0.36
+            },
+            "end": {
+              "x": 214,
+              "y": 116,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "ara2",
+            "objekt": "ara_flug",
+            "layer": 1,
+            "start": {
+              "x": -30,
+              "y": 162,
+              "s": 0.28
+            },
+            "end": {
+              "x": 84,
+              "y": 132,
+              "s": 0.28
+            }
+          },
+          {
+            "id": "nebel",
+            "objekt": "regenwald_nebel",
+            "layer": 1.2,
+            "at": {
+              "x": 150,
+              "y": 150,
+              "s": 1.1
+            },
+            "start": {
+              "o": 0.85
+            },
+            "end": {
+              "o": 0.25
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": -60,
+              "y": 192,
+              "s": 0.4
+            },
+            "end": {
+              "x": 130,
+              "y": 192,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "kanu",
+            "objekt": "kanu",
+            "layer": 1.8,
+            "start": {
+              "x": -60,
+              "y": 193,
+              "s": 0.9
+            },
+            "end": {
+              "x": 130,
+              "y": 193,
+              "s": 0.9
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "{kind.name} fährt mit dem Boot über einen riesigen Fluss. Das ist der Amazonas in Südamerika. Ringsum wächst der Regenwald. Pst – der Wald lebt!",
+              "6-8": "Früh am Morgen gleitet {kind.name} im Boot über den Amazonas. Nebel hängt über dem Wasser, und ringsum ragt der Regenwald auf, so weit man sehen kann. Es duftet nach feuchter Erde, und überall zwitschert, quakt und kreischt es. Pst – der Wald lebt!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Amazonas-Regenwald in Südamerika ist der größte Regenwald der Erde. Der Amazonas führt mehr Wasser als jeder andere Fluss."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Warm und feucht",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw2",
+        "hintergrund": "Regenwald am Fluss, Tag (bg_regenwald, tag)",
+        "animation": "Eine dunkle Regenwolke wächst über dem Wald, der Regen fällt von oben nach unten.",
+        "ton": "Donnergrollen in der Ferne, Regenprasseln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald",
+            "p": {
+              "stimmung": "tag"
+            },
+            "layer": 0
+          },
+          {
+            "id": "wolke",
+            "objekt": "regenwolke",
+            "layer": 1,
+            "start": {
+              "x": 226,
+              "y": 50,
+              "s": 0.7,
+              "o": 0.2
+            },
+            "end": {
+              "x": 214,
+              "y": 52,
+              "s": 1.45,
+              "o": 1
+            }
+          },
+          {
+            "id": "seerose",
+            "objekt": "seerose_riesig",
+            "p": {
+              "blume": false
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 48,
+              "y": 184,
+              "s": 0.75
+            }
+          },
+          {
+            "id": "frosch",
+            "objekt": "laubfrosch_rot",
+            "layer": 1.5,
+            "at": {
+              "x": 50,
+              "y": 180,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "kanu",
+            "objekt": "kanu",
+            "layer": 1.8,
+            "at": {
+              "x": 140,
+              "y": 196,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 1.7,
+            "at": {
+              "x": 140,
+              "y": 195,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "blatt",
+            "objekt": "blattschirm",
+            "layer": 2.1,
+            "at": {
+              "x": 157.3,
+              "y": 137,
+              "s": 1
+            }
+          },
+          {
+            "id": "regen",
+            "objekt": "regen",
+            "layer": 3,
+            "start": {
+              "x": 0,
+              "y": -30,
+              "o": 0
+            },
+            "end": {
+              "x": 0,
+              "y": 6,
+              "o": 0.9
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Im Regenwald ist es immer warm. Fast jeden Tag regnet es! {kind.name} hält ein riesiges Blatt über den Kopf. So bleibt {kind.er_sie} trocken.",
+              "6-8": "Dicke Wolken schieben sich über die Baumkronen, und schon plätschert der Regen herab. {kind.name} hält ein riesiges Blatt als Regenschirm über den Kopf. Im Regenwald ist es das ganze Jahr warm, und es regnet fast jeden Tag. Weil Wärme und Wasser nie fehlen, wachsen die Pflanzen hier besonders üppig."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 96,
+            "w": 92,
+            "text": "Im Regenwald ist es das ganze Jahr über warm und feucht. Es regnet sehr oft und sehr viel. Darum wachsen dort so viele Pflanzen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Die Stockwerke des Waldes",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw3",
+        "hintergrund": "Querschnitt durch den Wald (bg_regenwald_innen)",
+        "animation": "Ein Ara fliegt von links nach rechts über das Kronendach; die Ameisen am Boden laufen ein Stück nach rechts.",
+        "ton": "Vogelrufe von oben, am Boden fast still",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald_innen",
+            "layer": 0
+          },
+          {
+            "id": "ara",
+            "objekt": "ara_flug",
+            "layer": 1,
+            "start": {
+              "x": 50,
+              "y": 60,
+              "s": 0.4
+            },
+            "end": {
+              "x": 168,
+              "y": 44,
+              "s": 0.4
+            }
+          },
+          {
+            "id": "affe",
+            "objekt": "kapuzineraffe",
+            "layer": 1.2,
+            "at": {
+              "x": 112,
+              "y": 70,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "ast",
+            "objekt": "regenwald_ast",
+            "p": {
+              "l": 80
+            },
+            "layer": 1.3,
+            "at": {
+              "x": 252,
+              "y": 146,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "frosch",
+            "objekt": "laubfrosch_rot",
+            "layer": 1.4,
+            "at": {
+              "x": 256,
+              "y": 143,
+              "s": 0.65
+            }
+          },
+          {
+            "id": "ameisen",
+            "objekt": "blattschneiderameise_kolonne",
+            "p": {
+              "n": 3
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 236,
+              "y": 199,
+              "s": 0.5
+            },
+            "end": {
+              "x": 266,
+              "y": 199,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 194,
+              "y": 205,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 20,
+            "y": 150,
+            "w": 140,
+            "text": {
+              "4-5": "Der Wald hat Stockwerke wie ein Haus. Unten ist es dunkel. Oben im Kronendach scheint die Sonne. Dort wohnen die meisten Tiere.",
+              "6-8": "Der Regenwald ist wie ein Haus mit Stockwerken. Ganz unten, am Waldboden, ist es dämmrig und still. Darüber wachsen im Unterholz Büsche und Farne. Das Kronendach ist ein dichtes grünes Dach aus Blättern. Dort ist es hell, und dort leben die meisten Tiere. Nur wenige Urwaldriesen ragen noch darüber hinaus."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Regenwald hat vier Stockwerke: Waldboden, Unterholz, Kronendach und die Urwaldriesen. Im Kronendach leben die meisten Tiere."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Am Waldboden",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw4",
+        "hintergrund": "Dämmriger Waldboden (bg_regenwald_boden)",
+        "animation": "Die Blattschneiderameisen laufen mit ihren Blättern von links nach rechts zum Nest; leere Ameisen laufen vom Nest nach links zurück zum Baum.",
+        "ton": "leises Tropfen, Zikaden",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald_boden",
+            "layer": 0
+          },
+          {
+            "id": "stamm",
+            "objekt": "regenwald_stamm",
+            "layer": 1,
+            "at": {
+              "x": 22,
+              "y": 176,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "farn1",
+            "objekt": "regenwald_farn",
+            "layer": 1.1,
+            "at": {
+              "x": 112,
+              "y": 140,
+              "s": 1
+            }
+          },
+          {
+            "id": "farn2",
+            "objekt": "regenwald_farn",
+            "layer": 1.1,
+            "at": {
+              "x": 206,
+              "y": 136,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "pilze1",
+            "objekt": "regenwald_pilz",
+            "layer": 1.4,
+            "at": {
+              "x": 70,
+              "y": 166,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "pilze2",
+            "objekt": "regenwald_pilz",
+            "layer": 1.4,
+            "at": {
+              "x": 275,
+              "y": 150,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "nest",
+            "objekt": "regenwald_nest",
+            "layer": 1.5,
+            "at": {
+              "x": 254,
+              "y": 188,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 168,
+              "y": 170,
+              "s": 0.38
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "ameisen",
+            "objekt": "blattschneiderameise_kolonne",
+            "p": {
+              "n": 6
+            },
+            "layer": 1.8,
+            "start": {
+              "x": -60,
+              "y": 190,
+              "s": 0.95
+            },
+            "end": {
+              "x": 116,
+              "y": 190,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "rueck",
+            "objekt": "blattschneiderameise_kolonne",
+            "p": {
+              "n": 3,
+              "blatt": false
+            },
+            "flip": true,
+            "layer": 1.9,
+            "start": {
+              "x": 240,
+              "y": 203,
+              "s": 0.85
+            },
+            "end": {
+              "x": 96,
+              "y": 203,
+              "s": 0.85
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Am Boden ist es dunkel und feucht. Blattschneiderameisen tragen Blattstücke nach Hause. Zwischen den Wurzeln wachsen Pilze.",
+              "6-8": "Am Waldboden entdeckt {kind.name} eine lange Ameisenstraße. Die Blattschneiderameisen tragen Stücke von Blättern wie kleine grüne Segel zu ihrem Nest. Dort wächst ein Pilz auf den zerkauten Blättern. Er ist ihr Futter. Auch die Pilze zwischen den Wurzeln haben eine Aufgabe: Sie zersetzen altes Laub und Holz."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Blattschneiderameisen fressen die Blätter nicht, sondern züchten darauf einen Pilz als Nahrung. Pilze am Boden machen aus altem Laub wieder Nahrung für Pflanzen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Im Kronendach",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw5",
+        "hintergrund": "Mitten im Blätterdach (bg_regenwald_krone, a)",
+        "animation": "Ein Ara fliegt von links nach rechts heran und landet auf dem Ast.",
+        "ton": "Papageien-Kreischen, Zwitschern, Rascheln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald_krone",
+            "p": {
+              "v": "a"
+            },
+            "layer": 0
+          },
+          {
+            "id": "tukan",
+            "objekt": "tukan",
+            "layer": 1.2,
+            "at": {
+              "x": 150,
+              "y": 134,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "ast",
+            "objekt": "regenwald_ast",
+            "p": {
+              "l": 250
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 150,
+              "y": 178,
+              "s": 1
+            }
+          },
+          {
+            "id": "orchidee",
+            "objekt": "orchidee",
+            "layer": 1.5,
+            "at": {
+              "x": 106,
+              "y": 174,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "affe",
+            "objekt": "kapuzineraffe",
+            "layer": 1.6,
+            "at": {
+              "x": 206,
+              "y": 174,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "ara_flug",
+            "objekt": "ara_flug",
+            "layer": 1.7,
+            "start": {
+              "x": -44,
+              "y": 100,
+              "s": 0.5,
+              "o": 1
+            },
+            "end": {
+              "x": 46,
+              "y": 150,
+              "s": 0.5,
+              "o": 0
+            }
+          },
+          {
+            "id": "ara",
+            "objekt": "ara",
+            "p": {
+              "ast": false
+            },
+            "layer": 1.7,
+            "at": {
+              "x": 52,
+              "y": 174,
+              "s": 0.62
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 262,
+              "y": 176,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Hoch oben ist es hell und bunt. Der Tukan hat einen riesigen Schnabel. Der Ara hat lange Schwanzfedern. Ein Äffchen frisst eine Frucht.",
+              "6-8": "Im Kronendach ist es hell und laut. Der Tukan pflückt mit seinem riesigen bunten Schnabel Früchte. Ein roter Ara landet auf dem Ast. Seine langen Schwanzfedern helfen ihm beim Fliegen. Ein Kapuzineraffe frisst Früchte und Insekten. Und auf den Ästen blühen Orchideen, die ihr Wasser aus der feuchten Luft holen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Im Kronendach leben die meisten Tiere des Regenwaldes. Manche verlassen die Baumkronen fast nie."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Das Faultier und der Jaguar",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw6",
+        "hintergrund": "Schattiges Blätterdach (bg_regenwald_krone, b)",
+        "animation": "Das Faultier hangelt ganz langsam an einem Ast nach rechts; der Jaguar liegt ruhig auf einem dicken Ast.",
+        "ton": "leises Blätterrauschen, ferne Vogelrufe",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald_krone",
+            "p": {
+              "v": "b"
+            },
+            "layer": 0
+          },
+          {
+            "id": "ast_oben",
+            "objekt": "regenwald_ast",
+            "p": {
+              "l": 230
+            },
+            "layer": 1.3,
+            "at": {
+              "x": 150,
+              "y": 92,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "faultier",
+            "objekt": "faultier_haengt",
+            "layer": 1.4,
+            "start": {
+              "x": 88,
+              "y": 95,
+              "s": 0.8
+            },
+            "end": {
+              "x": 132,
+              "y": 95,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "ast_jaguar",
+            "objekt": "regenwald_ast",
+            "p": {
+              "l": 200
+            },
+            "layer": 1.3,
+            "at": {
+              "x": 200,
+              "y": 176,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "jaguar",
+            "objekt": "jaguar",
+            "layer": 1.5,
+            "at": {
+              "x": 206,
+              "y": 172,
+              "s": 0.82
+            }
+          },
+          {
+            "id": "ast_kind",
+            "objekt": "regenwald_ast",
+            "p": {
+              "l": 100
+            },
+            "layer": 1.3,
+            "at": {
+              "x": 50,
+              "y": 196,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 44,
+              "y": 193,
+              "s": 0.38
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Das Faultier hängt am Ast und ist ganz langsam. Auf dem dicken Ast ruht ein Jaguar. Er ist satt und müde.",
+              "6-8": "Ganz langsam hangelt sich das Faultier am Ast entlang. Es hat viel Zeit, denn seine Blätter-Nahrung gibt nur wenig Kraft. Auf einem dicken Ast ruht ein Jaguar. Er ist die größte Raubkatze Amerikas und kann sogar gut schwimmen. Heute ist er satt und döst. {kind.name} bleibt leise in sicherer Entfernung."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Faultiere bewegen sich langsam, um Kraft zu sparen. Der Jaguar ist die größte Raubkatze Amerikas und hat ein Fell mit Rosetten-Flecken."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Auf dem Fluss",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw7",
+        "hintergrund": "Regenwald am Fluss, Tag (bg_regenwald, tag)",
+        "animation": "Das Kanu gleitet langsam nach rechts; der rosa Flussdelfin schwimmt von links nach rechts durchs Bild.",
+        "ton": "Wasserplätschern, Froschquaken",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald",
+            "p": {
+              "stimmung": "tag"
+            },
+            "layer": 0
+          },
+          {
+            "id": "anakonda",
+            "objekt": "anakonda",
+            "layer": 1,
+            "at": {
+              "x": 272,
+              "y": 141,
+              "s": 0.42
+            }
+          },
+          {
+            "id": "seerose3",
+            "objekt": "seerose_riesig",
+            "p": {
+              "blume": false
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 176,
+              "y": 156,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "delfin",
+            "objekt": "flussdelfin",
+            "layer": 1.3,
+            "start": {
+              "x": -14,
+              "y": 158,
+              "s": 0.7
+            },
+            "end": {
+              "x": 50,
+              "y": 156,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "seerose1",
+            "objekt": "seerose_riesig",
+            "layer": 1.5,
+            "at": {
+              "x": 238,
+              "y": 178,
+              "s": 1.05
+            }
+          },
+          {
+            "id": "frosch",
+            "objekt": "laubfrosch_rot",
+            "layer": 1.6,
+            "at": {
+              "x": 254,
+              "y": 171,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 116,
+              "y": 195,
+              "s": 0.4
+            },
+            "end": {
+              "x": 140,
+              "y": 195,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "kanu",
+            "objekt": "kanu",
+            "layer": 1.8,
+            "start": {
+              "x": 116,
+              "y": 196,
+              "s": 0.9
+            },
+            "end": {
+              "x": 140,
+              "y": 196,
+              "s": 0.9
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Auf dem Fluss schwimmen riesige Seerosen-Blätter. Ein Frosch mit roten Augen sitzt darauf. Und da: ein rosa Delfin!",
+              "6-8": "Auf dem Wasser schwimmen riesige Seerosenblätter mit hochgebogenem Rand. Ein Laubfrosch mit roten Augen sitzt darauf, denn die Blätter tragen leichte Tiere. {kind.name} bleibt im Boot, für Menschen sind sie nicht gemacht. Plötzlich taucht ein rosa Flussdelfin auf! Weit hinten ruht eine Anakonda auf einem Baumstamm. Sie schläft."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Victoria-Seerose hat die größten Schwimmblätter der Welt. Rippen auf der Unterseite machen sie stabil, darum tragen sie leichte Tiere."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Menschen im Wald und der Kakao",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw8",
+        "hintergrund": "Lichtung am Flussufer (bg_regenwald_ufer)",
+        "animation": "Das Kind geht von links nach rechts zum Dorf; der Dorfbewohner winkt.",
+        "ton": "Stimmen, Hühner, Trommeln, Wasserplätschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald_ufer",
+            "layer": 0
+          },
+          {
+            "id": "kanu",
+            "objekt": "kanu",
+            "layer": 1,
+            "at": {
+              "x": 30,
+              "y": 152,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "baum",
+            "objekt": "kakaobaum",
+            "layer": 1.3,
+            "at": {
+              "x": 150,
+              "y": 172,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "huette",
+            "objekt": "dorfhuette",
+            "layer": 1.4,
+            "at": {
+              "x": 252,
+              "y": 176,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kakao",
+            "objekt": "kakao",
+            "layer": 1.7,
+            "at": {
+              "x": 140,
+              "y": 201,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "frau",
+            "objekt": "regenwald_dorfbewohner",
+            "p": {
+              "art": "frau",
+              "arms": "down"
+            },
+            "layer": 1.8,
+            "at": {
+              "x": 188,
+              "y": 200,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "mann",
+            "objekt": "regenwald_dorfbewohner",
+            "p": {
+              "art": "mann",
+              "arms": "wave"
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 226,
+              "y": 194,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 60,
+              "y": 202,
+              "s": 0.4
+            },
+            "end": {
+              "x": 92,
+              "y": 202,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 125,
+            "text": {
+              "4-5": "Im Regenwald wohnen auch Menschen. Am Kakaobaum wachsen dicke Früchte. Aus Kakao wird Schokolade!",
+              "6-8": "Am Flussufer liegt ein Dorf. Schon seit sehr langer Zeit leben Menschen im Regenwald. Sie fahren mit dem Boot, fischen und ernten Früchte. {kind.name} darf einen Kakaobaum ansehen: Die gelben Früchte wachsen direkt am Stamm. In ihnen stecken die Kakaobohnen, aus denen Schokolade gemacht wird."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Kakaobaum stammt aus den Regenwäldern Südamerikas. Aus den Bohnen in seinen Früchten macht man Schokolade."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Der Wald muss bleiben",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "rw9",
+        "hintergrund": "Lichtung am Fluss (bg_regenwald_ufer), Wolken über dem Wald",
+        "animation": "Das Kind pflanzt einen kleinen Baum, er wächst; Aras fliegen nach rechts; Wolken steigen über dem Wald auf.",
+        "ton": "Vogelrufe, leises Trommeln, Wind in den Blättern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_regenwald_ufer",
+            "layer": 0
+          },
+          {
+            "id": "wolke1",
+            "objekt": "wolke",
+            "layer": 0.8,
+            "start": {
+              "x": 96,
+              "y": 96,
+              "s": 0.35,
+              "o": 0
+            },
+            "end": {
+              "x": 104,
+              "y": 56,
+              "s": 0.7,
+              "o": 1
+            }
+          },
+          {
+            "id": "wolke2",
+            "objekt": "wolke",
+            "layer": 0.8,
+            "start": {
+              "x": 230,
+              "y": 92,
+              "s": 0.3,
+              "o": 0
+            },
+            "end": {
+              "x": 236,
+              "y": 58,
+              "s": 0.6,
+              "o": 1
+            }
+          },
+          {
+            "id": "ara1",
+            "objekt": "ara_flug",
+            "layer": 1,
+            "start": {
+              "x": 20,
+              "y": 112,
+              "s": 0.36
+            },
+            "end": {
+              "x": 176,
+              "y": 96,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "ara2",
+            "objekt": "ara_flug",
+            "layer": 1,
+            "start": {
+              "x": -36,
+              "y": 126,
+              "s": 0.3
+            },
+            "end": {
+              "x": 112,
+              "y": 116,
+              "s": 0.3
+            }
+          },
+          {
+            "id": "setzling",
+            "objekt": "regenwald_setzling",
+            "layer": 1.5,
+            "at": {
+              "x": 178,
+              "y": 196
+            },
+            "start": {
+              "s": 0.18
+            },
+            "end": {
+              "s": 0.62
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 120,
+              "y": 200,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Regenwald macht frische Luft und viele Wolken. Sehr viele Tiere wohnen dort. Darum pflanzt {kind.name} einen kleinen Baum. Pst – der Wald lebt!",
+              "6-8": "Zum Abschied pflanzt {kind.name} einen kleinen Baum. Die Bäume des Waldes geben Sauerstoff ab, und aus dem Wasser, das sie verdunsten, werden neue Wolken. In diesem Wald leben unglaublich viele Tiere und Pflanzen. Werden zu viele Bäume gefällt, verlieren sie ihr Zuhause. Darum ist es wichtig, den Regenwald zu schützen. Pst – der Wald lebt!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 96,
+            "w": 92,
+            "text": "Regenwälder sind die Heimat sehr vieler Tier- und Pflanzenarten. Sie geben Sauerstoff ab und beeinflussen das Wetter. Wir helfen, wenn wir Papier sparen und Holz aus geschützten Wäldern wählen."
+          }
+        ]
+      }
+    }
+  ]
+}

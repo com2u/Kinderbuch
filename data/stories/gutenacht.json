@@ -1,0 +1,1172 @@
+{
+  "schema_version": 1,
+  "id": "gutenacht",
+  "titel": "Gute Nacht, {wohnort}!",
+  "genre": "alltag",
+  "steckbrief": {
+    "anlass": "Einschlafen",
+    "alter": "2–8 Jahre (Textstufen 2–3, 4–5, 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "2-3",
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "abspielen",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "kuscheltier: Teddy oder Hase, mit eigenem Namen"
+    ],
+    "platzhalterText": [
+      "{kind.name} + Pronomenformen",
+      "{wohnort}: die eigene Stadt im Titel und im Text",
+      "{kuscheltier.name}"
+    ],
+    "platzhalterBild": [
+      "kuscheltier.{art}: Teddy, Hase (erweiterbar)",
+      "💡 später: Wahrzeichen des Wohnorts als Silhouette im Hintergrund"
+    ],
+    "refrain": "Gute Nacht, …! (jede Seite sagt einem Ort Gute Nacht)",
+    "erzaehlform": "Er/Sie-Form im Präsens; Muster „Wiederholung“: jede Seite endet mit „Gute Nacht, …!“; Textstufe 2–3 nur ein Satz pro Seite",
+    "musik": "Ruhiges Schlaflied (vorproduziert), wird zum Ende immer leiser"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Titel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n1",
+        "hintergrund": "Stadt am Abend (bg_stadt), Häuserreihe mit erleuchteten Fenstern",
+        "animation": "Der Mond geht auf, die Sterne erscheinen.",
+        "ton": "Schlaflied-Intro",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stadt",
+            "layer": 0
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 0.5,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "start": {
+              "x": 150,
+              "y": 130,
+              "s": 1.4
+            },
+            "end": {
+              "x": 150,
+              "y": 82,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "haus1",
+            "objekt": "haus",
+            "p": {
+              "h": 70,
+              "f": "#f4a261",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 34,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus2",
+            "objekt": "haus",
+            "p": {
+              "h": 90,
+              "f": "#e9c46a",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 90,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus3",
+            "objekt": "haus",
+            "p": {
+              "h": 62,
+              "f": "#84a59d",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 148,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus4",
+            "objekt": "haus",
+            "p": {
+              "h": 84,
+              "f": "#f28482",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 206,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus5",
+            "objekt": "haus",
+            "p": {
+              "h": 96,
+              "f": "#a8dadc",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 262,
+              "y": 174,
+              "s": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "titelhell",
+            "x": 20,
+            "y": 16,
+            "w": 257,
+            "text": "Gute Nacht, {wohnort}!"
+          },
+          {
+            "typ": "untertitelhell",
+            "x": 58,
+            "y": 44,
+            "w": 181,
+            "text": "Eine Einschlafgeschichte für {kind.name}"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Am Fenster",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n2",
+        "hintergrund": "Kinderzimmerwand mit großem Fenster (fensterwand), draußen die Stadt (bg_stadt)",
+        "animation": "Der Mond steigt im Fenster auf.",
+        "ton": "Leises Schlaflied",
+        "objekte": [
+          {
+            "id": "stadt",
+            "objekt": "bg_stadt",
+            "layer": 0
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "start": {
+              "x": 196,
+              "y": 74,
+              "s": 0.8
+            },
+            "end": {
+              "x": 206,
+              "y": 46,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "haus1",
+            "objekt": "haus",
+            "p": {
+              "h": 80,
+              "f": "#e9c46a",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 100,
+              "y": 172,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "haus2",
+            "objekt": "haus",
+            "p": {
+              "h": 96,
+              "f": "#f28482",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 148,
+              "y": 172,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus3",
+            "objekt": "haus",
+            "p": {
+              "h": 70,
+              "f": "#84a59d",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 198,
+              "y": 172,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "wand",
+            "objekt": "fensterwand",
+            "layer": 2
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 3,
+            "at": {
+              "x": 146,
+              "y": 238,
+              "s": 0.62
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "kuscheltier",
+            "objekt": "kuscheltier",
+            "layer": 3.1,
+            "at": {
+              "x": 174,
+              "y": 214,
+              "s": 0.9
+            },
+            "slot": "Bild · kuscheltier.{kuscheltier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 8,
+            "y": 166,
+            "w": 106,
+            "text": {
+              "2-3": "Es ist Abend in {wohnort}.",
+              "4-5": "Es ist Abend in {wohnort}. {kind.name} schaut mit {kuscheltier.name} aus dem Fenster.",
+              "6-8": "Es ist Abend in {wohnort}. Im Schlafanzug steht {kind.name} am Fenster, {kuscheltier.name} fest im Arm. Die ganze Stadt macht sich bereit zum Schlafen."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Die Bäckerei",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n3",
+        "hintergrund": "Stadt am Abend (bg_stadt)",
+        "animation": "Das Licht in der Bäckerei geht aus (Überblendung hell → dunkel). Der Bäcker winkt und geht nach rechts nach Hause.",
+        "ton": "Türglocke, Schlüssel",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stadt",
+            "layer": 0
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 252,
+              "y": 40,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus_l",
+            "objekt": "haus",
+            "p": {
+              "h": 84,
+              "f": "#a8dadc",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 34,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus_r",
+            "objekt": "haus",
+            "p": {
+              "h": 76,
+              "f": "#e9c46a",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 268,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "baeckerei_dunkel",
+            "objekt": "baeckerei",
+            "p": {
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 150,
+              "y": 174,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "baeckerei_hell",
+            "objekt": "baeckerei",
+            "p": {
+              "licht": true
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 150,
+              "y": 174,
+              "s": 1.4
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "baecker",
+            "objekt": "baecker",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 190,
+              "y": 200,
+              "s": 0.58
+            },
+            "end": {
+              "x": 236,
+              "y": 200,
+              "s": 0.58
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "2-3": "Gute Nacht, Bäckerei!",
+              "4-5": "In der Bäckerei geht das Licht aus. Der Bäcker winkt und geht nach Hause. Gute Nacht, Bäckerei!",
+              "6-8": "In der Bäckerei geht das Licht aus. Der Bäcker schließt die Tür ab, winkt und geht nach Hause. Morgen ganz früh backt er wieder frische Brötchen. Gute Nacht, Bäckerei!"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 180,
+            "y": 62,
+            "w": 56,
+            "h": 15,
+            "tail": [
+              196,
+              96
+            ],
+            "zeigen": "start",
+            "sprecher": "Bäcker",
+            "text": "Schlaft gut!"
+          },
+          {
+            "typ": "wissen",
+            "x": 200,
+            "y": 12,
+            "w": 88,
+            "text": "Bäcker fangen oft schon mitten in der Nacht an zu arbeiten, damit morgens frische Brötchen fertig sind."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Der Spielplatz",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n4",
+        "hintergrund": "Park bei Nacht (bg_park, Nachtfarben)",
+        "animation": "Die Schaukel schwingt aus und bleibt hängen. Die Katze rollt sich zusammen (Überblendung wach → schlafend).",
+        "ton": "Leises Quietschen der Schaukel, das verstummt",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "p": {
+              "nacht": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 0.5
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 250,
+              "y": 40,
+              "s": 1
+            }
+          },
+          {
+            "id": "schaukel",
+            "objekt": "schaukelgeruest",
+            "layer": 1,
+            "at": {
+              "x": 86,
+              "y": 192,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "schaukelsitz",
+            "objekt": "schaukelsitz",
+            "layer": 1.1,
+            "at": {
+              "x": 86,
+              "y": 111.4,
+              "s": 1.3
+            },
+            "start": {
+              "r": 32
+            },
+            "end": {
+              "r": 0
+            }
+          },
+          {
+            "id": "rutsche",
+            "objekt": "rutsche",
+            "layer": 1,
+            "at": {
+              "x": 196,
+              "y": 194,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "katze_wach",
+            "objekt": "katze",
+            "layer": 2,
+            "at": {
+              "x": 252,
+              "y": 202,
+              "s": 1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "katze_schlaf",
+            "objekt": "katze",
+            "p": {
+              "schlaf": true
+            },
+            "layer": 2,
+            "at": {
+              "x": 252,
+              "y": 202,
+              "s": 1
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "2-3": "Gute Nacht, Schaukel!",
+              "4-5": "Auf dem Spielplatz ist es still. Die Schaukel schwingt noch ein bisschen, dann hält sie an. Gute Nacht, Schaukel! Gute Nacht, Rutsche!",
+              "6-8": "Auf dem Spielplatz ist kein Kind mehr. Die Schaukel schwingt noch ein letztes Mal hin und her, dann bleibt sie still hängen. Eine Katze rollt sich neben der Rutsche zusammen. Gute Nacht, Spielplatz!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Der letzte Bus",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n5",
+        "hintergrund": "Stadt am Abend (bg_stadt)",
+        "animation": "Der Bus fährt nach rechts aus dem Bild.",
+        "ton": "Brummen, das leiser wird",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stadt",
+            "layer": 0
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 60,
+              "y": 40,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus1",
+            "objekt": "haus",
+            "p": {
+              "h": 80,
+              "f": "#e9c46a",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 40,
+              "y": 172,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus2",
+            "objekt": "haus",
+            "p": {
+              "h": 64,
+              "f": "#84a59d",
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 100,
+              "y": 172,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus3",
+            "objekt": "haus",
+            "p": {
+              "h": 92,
+              "f": "#f4a261",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 160,
+              "y": 172,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus4",
+            "objekt": "haus",
+            "p": {
+              "h": 70,
+              "f": "#a8dadc",
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 220,
+              "y": 172,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus5",
+            "objekt": "haus",
+            "p": {
+              "h": 86,
+              "f": "#f28482",
+              "licht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 272,
+              "y": 172,
+              "s": 1
+            }
+          },
+          {
+            "id": "bus",
+            "objekt": "bus",
+            "layer": 2,
+            "start": {
+              "x": 110,
+              "y": 194,
+              "s": 1.4
+            },
+            "end": {
+              "x": 370,
+              "y": 194,
+              "s": 1.4
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "2-3": "Gute Nacht, kleiner Bus!",
+              "4-5": "Der letzte Bus fährt nach Hause ins Depot. Brumm, brumm … Gute Nacht, kleiner Bus!",
+              "6-8": "Der letzte Bus des Tages fährt leise brummend ins Depot. Seine Lichter werden immer kleiner. Gute Nacht, kleiner Bus – morgen früh bringst du wieder alle zur Arbeit und zur Schule."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Die Eule",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n6",
+        "hintergrund": "Park bei Nacht (bg_park, Nachtfarben), großer Baum",
+        "animation": "Die Eule öffnet die Augen (Überblendung schlafend → wach).",
+        "ton": "„Huhu!“",
+        "interaktion": "Antippen & Reagieren: Eule antippen → „Huhu!“ und Blinzeln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "p": {
+              "nacht": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 0.5
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 252,
+              "y": 40,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "baum",
+            "objekt": "baum",
+            "layer": 1,
+            "at": {
+              "x": 160,
+              "y": 200,
+              "s": 2.2
+            }
+          },
+          {
+            "id": "eule_schlaf",
+            "objekt": "eule",
+            "layer": 2,
+            "at": {
+              "x": 136,
+              "y": 96,
+              "s": 1.6
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "eule_wach",
+            "objekt": "eule",
+            "p": {
+              "wach": true
+            },
+            "layer": 2,
+            "at": {
+              "x": 136,
+              "y": 96,
+              "s": 1.6
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 110,
+            "text": {
+              "2-3": "Nur die Eule ist noch wach. Huhu!",
+              "4-5": "Alle gehen schlafen. Alle? Nein! Im Baum macht die Eule ihre großen Augen auf. Huhu!",
+              "6-8": "Alle gehen schlafen. Alle? Nein! Hoch oben im Baum öffnet die Eule ihre großen, runden Augen. Für sie fängt der Tag jetzt erst an. Huhu!"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 190,
+            "y": 98,
+            "w": 40,
+            "h": 15,
+            "tail": [
+              160,
+              72
+            ],
+            "zeigen": "ende",
+            "sprecher": "Eule",
+            "text": "Huhu!"
+          },
+          {
+            "typ": "wissen",
+            "x": 200,
+            "y": 130,
+            "w": 88,
+            "text": "Eulen können ihren Kopf sehr weit drehen – sogar über die Schulter nach hinten."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Licht aus!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n7",
+        "hintergrund": "Stadt bei Nacht (bg_stadt, Nachtfarben)",
+        "animation": "In allen Häusern gehen die Lichter aus (Überblendung hell → dunkel). Später gestaffelt: eins nach dem anderen.",
+        "ton": "Leises „Klick“ pro Haus",
+        "interaktion": "Antippen: Fenster antippen → Licht geht aus (im Kindermodus selbst ausschalten)",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stadt",
+            "p": {
+              "nacht": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 0.5
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 150,
+              "y": 60,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "haus1_dunkel",
+            "objekt": "haus",
+            "p": {
+              "h": 70,
+              "f": "#f4a261",
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 34,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus1_hell",
+            "objekt": "haus",
+            "p": {
+              "h": 70,
+              "f": "#f4a261",
+              "licht": true
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 34,
+              "y": 174,
+              "s": 1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "haus2_dunkel",
+            "objekt": "haus",
+            "p": {
+              "h": 90,
+              "f": "#e9c46a",
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 90,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus2_hell",
+            "objekt": "haus",
+            "p": {
+              "h": 90,
+              "f": "#e9c46a",
+              "licht": true
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 90,
+              "y": 174,
+              "s": 1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "haus3_dunkel",
+            "objekt": "haus",
+            "p": {
+              "h": 62,
+              "f": "#84a59d",
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 148,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus3_hell",
+            "objekt": "haus",
+            "p": {
+              "h": 62,
+              "f": "#84a59d",
+              "licht": true
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 148,
+              "y": 174,
+              "s": 1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "haus4_dunkel",
+            "objekt": "haus",
+            "p": {
+              "h": 84,
+              "f": "#f28482",
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 206,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus4_hell",
+            "objekt": "haus",
+            "p": {
+              "h": 84,
+              "f": "#f28482",
+              "licht": true
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 206,
+              "y": 174,
+              "s": 1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "haus5_dunkel",
+            "objekt": "haus",
+            "p": {
+              "h": 96,
+              "f": "#a8dadc",
+              "licht": false
+            },
+            "layer": 1,
+            "at": {
+              "x": 262,
+              "y": 174,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus5_hell",
+            "objekt": "haus",
+            "p": {
+              "h": 96,
+              "f": "#a8dadc",
+              "licht": true
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 262,
+              "y": 174,
+              "s": 1
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 120,
+            "text": {
+              "2-3": "Gute Nacht, liebe Nachbarn!",
+              "4-5": "In allen Häusern gehen die Lichter aus, eins nach dem anderen. Gute Nacht, liebe Nachbarn!",
+              "6-8": "Überall in {wohnort} gehen die Lichter aus – erst im roten Haus, dann im gelben, dann im blauen. Bald leuchten nur noch der Mond und die Sterne. Gute Nacht, liebe Nachbarn!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Gute Nacht",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "n8",
+        "hintergrund": "Kinderzimmer bei Nacht (bg_zimmer + Nachtfilter)",
+        "animation": "Der Mond steigt im Fenster, das Zimmer wird dunkel.",
+        "ton": "Schlaflied klingt aus",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "p": {
+              "nacht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "bett",
+            "objekt": "bett",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "kuscheltier",
+            "objekt": "kuscheltier",
+            "layer": 3.1,
+            "at": {
+              "x": 114,
+              "y": 160,
+              "s": 0.6
+            },
+            "slot": "Bild · kuscheltier.{kuscheltier}"
+          },
+          {
+            "id": "decke",
+            "objekt": "decke",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 3,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "nacht",
+            "objekt": "nachtfilter",
+            "layer": 3.5,
+            "start": {
+              "o": 0.4
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 3.6,
+            "start": {
+              "x": 214,
+              "y": 106,
+              "s": 0.6
+            },
+            "end": {
+              "x": 236,
+              "y": 80,
+              "s": 0.6
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "2-3": "Gute Nacht, {kuscheltier.name}. Gute Nacht, {kind.name}.",
+              "4-5": "{kind.name} kuschelt sich mit {kuscheltier.name} ins Bett. Die ganze Stadt schläft. Gute Nacht, {kuscheltier.name}. Gute Nacht, {kind.name}.",
+              "6-8": "{kind.name} kuschelt sich mit {kuscheltier.name} unter die Decke. Draußen schläft die ganze Stadt, nur der Mond hält Wache. Gute Nacht, {kuscheltier.name}. Gute Nacht, {kind.name}. Träum etwas Schönes!"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

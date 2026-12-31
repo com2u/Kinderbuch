@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 150">
+  <!-- Wortmarke (Entwurf). Liegt außerhalb des Katalogs; vor der Freigabe Schrift in Pfade wandeln. -->
+  <defs>
+    <linearGradient id="rainbow" x1="0" x2="1">
+      <stop offset="0" stop-color="#e63946"/>
+      <stop offset=".25" stop-color="#ffc300"/>
+      <stop offset=".5" stop-color="#5cb85c"/>
+      <stop offset=".75" stop-color="#2e86de"/>
+      <stop offset="1" stop-color="#9b5de5"/>
+    </linearGradient>
+  </defs>
+  <text x="0" y="108" font-family="Nunito, 'Varela Round', Andika, system-ui, sans-serif" font-weight="800" font-size="112" letter-spacing="-1">
+    <tspan fill="url(#rainbow)">Rainbow</tspan><tspan fill="currentColor">Popcorn</tspan><tspan fill="currentColor" font-weight="400">Factory</tspan>
+  </text>
+</svg>

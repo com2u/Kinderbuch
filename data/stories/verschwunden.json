@@ -1,0 +1,698 @@
+{
+  "schema_version": 1,
+  "id": "verschwunden",
+  "titel": "{haustier.name} ist verschwunden!",
+  "genre": "abenteuer",
+  "steckbrief": {
+    "anlass": "Spielen und Entdecken, Mut machen",
+    "alter": "3–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "haustier: Pflicht, Standard Hund",
+      "eltern: optional (Avatar)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen",
+      "{haustier.name}, {haustier.der_die}, {haustier.art}",
+      "{eltern.wer}"
+    ],
+    "platzhalterBild": [
+      "**tier**: hund | katze | hase … → Haustier auf allen Seiten, Spuren bleiben Pfotenspuren",
+      "Lieblingsfarbe: Ball"
+    ],
+    "refrain": "Wo steckt {haustier.name} nur?",
+    "erzaehlform": "Er/Sie-Form im Präsens; Suchen und Finden, Refrain als Sprechblase; gutes Ende ohne Schreck",
+    "musik": "Neugierige Pizzicato-Melodie, bei Seite 7 weich und warm"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Der leere Napf",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v1",
+        "hintergrund": "Zimmer (bg_zimmer), leerer Napf am Boden",
+        "animation": "Das Kind kommt ins Zimmer und schaut sich um.",
+        "ton": "Stille, ein einsames Ticken",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "napf",
+            "objekt": "napf",
+            "p": {
+              "voll": false
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 210,
+              "y": 200,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "start": {
+              "x": 40,
+              "y": 200,
+              "s": 0.44
+            },
+            "end": {
+              "x": 104,
+              "y": 200,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Heute Morgen ist der Napf von {haustier.name} noch ganz leer. Und {haustier.name} ist gar nicht da!",
+              "6-8": "Heute Morgen wartet {kind.name} auf {haustier.name}. Sonst wartet {haustier.name} schon an der Tür. Aber der Napf ist leer, und im ganzen Zimmer rührt sich nichts."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 150,
+            "y": 70,
+            "w": 92,
+            "h": 20,
+            "tail": [
+              118,
+              150
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "{haustier.name}? Wo steckst du?"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Spuren im Flur",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v2",
+        "hintergrund": "Flur (bg_flur), Pfotenspuren zur Tür",
+        "animation": "Das Kind folgt den Spuren mit der Lupe zur Haustür.",
+        "ton": "Tapsende Schritte",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_flur",
+            "layer": 0
+          },
+          {
+            "id": "spur",
+            "objekt": "pfotenspur",
+            "p": {
+              "n": 7,
+              "d": 17
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 70,
+              "y": 198
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 60,
+              "y": 198,
+              "s": 0.42
+            },
+            "end": {
+              "x": 150,
+              "y": 198,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "lupe",
+            "objekt": "lupe",
+            "layer": 2.1,
+            "start": {
+              "x": 76,
+              "y": 178,
+              "s": 0.7
+            },
+            "end": {
+              "x": 166,
+              "y": 178,
+              "s": 0.7
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 160,
+            "text": {
+              "4-5": "Da! Kleine Pfotenspuren! {kind.name} holt die Lupe und folgt ihnen durch den Flur.",
+              "6-8": "Im Flur entdeckt {kind.name} kleine Pfotenspuren. {kind.Er_sie} holt die Lupe und folgt ihnen Schritt für Schritt – bis zur Haustür, die einen Spalt offen steht."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 196,
+            "y": 46,
+            "w": 86,
+            "h": 18,
+            "tail": [
+              176,
+              86
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Hier lang!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Im Park",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v3",
+        "hintergrund": "Park (bg_park), Pfotenspuren im Gras",
+        "animation": "Ein Schmetterling flattert vorbei, das Kind sucht weiter.",
+        "ton": "Vogelgezwitscher",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "spur",
+            "objekt": "pfotenspur",
+            "p": {
+              "n": 5,
+              "d": 19
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 150,
+              "y": 204
+            }
+          },
+          {
+            "id": "ball",
+            "objekt": "ball",
+            "layer": 1.6,
+            "at": {
+              "x": 262,
+              "y": 200,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 56,
+              "y": 203,
+              "s": 0.44
+            },
+            "end": {
+              "x": 116,
+              "y": 203,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "schmetterling",
+            "objekt": "schmetterling",
+            "layer": 3,
+            "start": {
+              "x": 60,
+              "y": 110,
+              "s": 0.8
+            },
+            "end": {
+              "x": 130,
+              "y": 92,
+              "s": 0.8
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Spuren führen in den Park. Ein Schmetterling flattert vorbei. Aber wo ist {haustier.name}?",
+              "6-8": "Die Spuren führen bis in den Park. Ein Schmetterling tanzt an {kind.name} vorbei, doch von {haustier.name} gibt es nur diese Spuren im Gras. Neben dem Weg liegt ein roter Ball."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Beim Bäcker",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v4",
+        "hintergrund": "Platz (bg_platz), Bäcker vor den Häusern",
+        "animation": "Das Kind läuft zum Bäcker, der Bäcker zeigt Richtung Park.",
+        "ton": "Laden-Glöckchen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "baecker",
+            "objekt": "baecker",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 214,
+              "y": 200,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "start": {
+              "x": 40,
+              "y": 203,
+              "s": 0.44
+            },
+            "end": {
+              "x": 130,
+              "y": 203,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Vor der Bäckerei fragt {kind.name} den Bäcker. „Ja, {haustier.name} war hier!“, ruft er.",
+              "6-8": "Vor der Bäckerei steht der Bäcker. „Hast du {haustier.name} gesehen?“, fragt {kind.name}. „Aber ja!“, sagt er. „{haustier.name} hat an meinem Brötchenkorb geschnuppert und ist dann zum Hügel dort hinten gelaufen.“"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 176,
+            "y": 60,
+            "w": 100,
+            "h": 20,
+            "tail": [
+              212,
+              118
+            ],
+            "zeigen": "ende",
+            "sprecher": "bäcker",
+            "text": "{haustier.name} lief zum Hügel!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Zur Höhle",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v5",
+        "hintergrund": "Park (bg_park), Hügel mit einer Höhle",
+        "animation": "Das Kind schleicht leise zur Höhle.",
+        "ton": "Leises Rascheln, Flüstern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "hoehle",
+            "objekt": "hoehle",
+            "layer": 1,
+            "at": {
+              "x": 230,
+              "y": 200,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "spur",
+            "objekt": "pfotenspur",
+            "p": {
+              "n": 4,
+              "d": 17
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 130,
+              "y": 198
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "start": {
+              "x": 50,
+              "y": 203,
+              "s": 0.44
+            },
+            "end": {
+              "x": 120,
+              "y": 203,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Spuren enden vor einer kleinen Höhle. Es ist ganz still. Was ist da drin?",
+              "6-8": "Die Spuren enden vor einer kleinen Höhle am Hügel. Drinnen ist es dunkel und ganz still. {kind.name} holt tief Luft und schleicht leise näher."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 150,
+            "y": 60,
+            "w": 70,
+            "h": 16,
+            "tail": [
+              126,
+              160
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Psst …"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Gefunden!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v6",
+        "hintergrund": "Park (bg_park), Höhle mit schlafendem Haustier",
+        "animation": "Das Haustier liegt zusammengerollt in der Höhle, das Kind schaut hinein.",
+        "ton": "Leises Schnarchen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "hoehle",
+            "objekt": "hoehle",
+            "layer": 1,
+            "at": {
+              "x": 200,
+              "y": 200,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "p": {
+              "schlaf": true
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 200,
+              "y": 196,
+              "s": 0.8
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 96,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Da liegt {haustier.name}! Zusammengerollt und müde. Das war ein gemütliches Versteck.",
+              "6-8": "Und da liegt {haustier.name}! Zusammengerollt wie ein Knäuel schläft {haustier.name} in der Höhle. Das viele Schnuppern und Rennen hat müde gemacht."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 80,
+            "y": 76,
+            "w": 84,
+            "h": 18,
+            "tail": [
+              98,
+              134
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Da bist du ja!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Umarmung",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v7",
+        "hintergrund": "Park (bg_park), Kind und Haustier mit Ball",
+        "animation": "Das Haustier wacht auf und springt dem Kind entgegen.",
+        "ton": "Freudiges Bellen/Miauen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "ball",
+            "objekt": "ball",
+            "layer": 1.6,
+            "at": {
+              "x": 240,
+              "y": 201,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "start": {
+              "x": 240,
+              "y": 201,
+              "s": 1
+            },
+            "end": {
+              "x": 150,
+              "y": 201,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 96,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "{haustier.name} wacht auf und springt los. Wie schön, dass {kind.name} den Ausreißer gefunden hat!",
+              "6-8": "{haustier.name} blinzelt, streckt sich und springt {kind.name} entgegen. „Ich habe dich überall gesucht!“, lacht {kind.name}. Das Abenteuer war schön, aber nach Hause geht es jetzt doch am besten zusammen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 192,
+            "y": 64,
+            "w": 96,
+            "text": "Tiere haben eine feine Nase: Hunde riechen viel besser als Menschen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Wieder zu Hause",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "v8",
+        "hintergrund": "Zimmer (bg_zimmer), voller Napf",
+        "animation": "Das Haustier frisst, das Kind lächelt.",
+        "ton": "Knusperndes Fressen, Musik zum Ausklang",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "napf",
+            "objekt": "napf",
+            "p": {
+              "voll": true
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 210,
+              "y": 200,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "at": {
+              "x": 180,
+              "y": 201,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 96,
+              "y": 200,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Zu Hause ist der Napf wieder voll. Mmh! {haustier.name} hat großen Hunger. Und {kind.name} ist jetzt ein echter Spurensucher.",
+              "6-8": "Zu Hause wartet der volle Napf. {haustier.name} lässt es sich schmecken, und {kind.name} schaut zufrieden zu. Morgen bleibt die Tür zu – und wenn nicht, weiß {kind.name} ja jetzt, wie man Spuren liest."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

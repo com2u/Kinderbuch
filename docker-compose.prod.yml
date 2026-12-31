@@ -1,0 +1,115 @@
+# RainbowPopcornFactory – Betrieb auf dem Server (Controller), gestartet von upload_backend.sh
+#   Alles läuft auf dem Controller: Webseite (web), Backend, Worker, Datenbank, Redis.
+#   Der Nginx Proxy Manager hat zwei Einträge: die Webseite -> FRONTEND_PORT, die API -> BACKEND_PORT.
+name: kinderbuch
+
+x-gemeinsam: &gemeinsam
+  restart: unless-stopped
+  env_file:
+    - .env
+  environment: &umgebung
+    DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-rpf}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD fehlt in .env}@db:5432/${POSTGRES_DB:-rpf}
+    REDIS_URL: redis://redis:6379/0
+    DATA_DIR: /srv/data
+    STORAGE_DIR: /srv/storage
+    HOME: /tmp
+  volumes:
+    - ./data:/srv/data
+    - ./storage:/srv/storage
+  depends_on:
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+
+services:
+  backend:
+    <<: *gemeinsam
+    build:
+      context: ./backend
+      target: backend
+    image: kinderbuch-backend:prod
+    container_name: kinderbuch-backend
+    # ohne --reload; Datenbank zuerst auf den neuesten Stand bringen
+    command: ["sh", "-c", "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips='*'"]
+    ports:
+      - "${BACKEND_PORT:-8334}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+  worker:
+    <<: *gemeinsam
+    build:
+      context: ./backend
+      target: worker
+    image: kinderbuch-worker:prod
+    container_name: kinderbuch-worker
+    environment:
+      <<: *umgebung
+      # Die Druckseite für das PDF kommt vom internen Port der Webseite, nicht aus dem Internet
+      EXPORT_FRONTEND_URL: http://web:8080
+    command: ["arq", "app.jobs.worker.WorkerSettings"]
+
+  # Die Webseite (im Container gebaut) und die Weiterleitung von /api an das Backend.
+  #  - Port 80 (veröffentlicht als FRONTEND_PORT): für den Nginx Proxy Manager; die Anmelde-Kopfzeilen von Authelia
+  #    gehen unverändert an das Backend.
+  #  - Port 8080 (nur intern, nicht veröffentlicht): für den Worker, mit der Kennung des Export-Dienstes.
+  web:
+    build:
+      context: ./frontend
+      target: betrieb
+    image: kinderbuch-web:prod
+    container_name: kinderbuch-web
+    restart: unless-stopped
+    environment:
+      AUTH_PROXY_SECRET: ${AUTH_PROXY_SECRET:?AUTH_PROXY_SECRET fehlt in .env}
+    volumes:
+      - ./deploy/web.conf.template:/etc/nginx/templates/default.conf.template:ro
+    ports:
+      - "${FRONTEND_PORT:-4627}:80"
+    depends_on:
+      - backend
+
+  db:
+    image: postgres:16-alpine
+    container_name: kinderbuch-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rpf}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-rpf}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: kinderbuch-redis
+    restart: unless-stopped
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+# Eigenes Netz mit festem Adressbereich: Auf Servern mit vielen Docker-Projekten sind Dockers Standardbereiche oft
+# aufgebraucht ("non-overlapping IPv4 address pool"). Bei Überschneidung KINDERBUCH_SUBNET in der .env ändern.
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${KINDERBUCH_SUBNET:-${RPF_SUBNET:-10.189.77.0/24}}
+
+volumes:
+  pgdata:
+  redisdata:

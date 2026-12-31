@@ -1,0 +1,1208 @@
+{
+  "schema_version": 1,
+  "id": "geburtstagsmorgen",
+  "titel": "Der große Geburtstagsmorgen",
+  "genre": "familie",
+  "steckbrief": {
+    "anlass": "Geburtstag",
+    "alter": "3–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "eltern: Mama, Papa oder beide (Avatar)",
+      "geschwister: optional, 0–1 (Avatar)",
+      "haustier: Standard Hund; austauschbar (Katalog) oder KI-Grafik",
+      "freund1, freund2: Gäste (Avatar)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname}, {kind.name_gen}, {kind.alter}",
+      "{kind.er_sie}, {kind.ihn_sie}, {kind.ihm_ihr}, {kind.seinen_ihren} … (Großschreibung: {kind.Er_sie})",
+      "{eltern.wer} + Mehrzahl {eltern?strahlen|strahlt}",
+      "{geschenk.ein}",
+      "{haustier.name}, {haustier.laut}",
+      "{freund1.name}, {freund2.name}"
+    ],
+    "platzhalterBild": [
+      "kuchen.kerzen-{alter}: eigene Grafik je Alter 2–12",
+      "geschenkinhalt.{wunschgeschenk}: Fahrrad, Teddy, Dino, Buch",
+      "haustier.{art}: Hund (Standard), Katze, Hase, Meerschweinchen, Wellensittich, KI-Tier",
+      "Lieblingsfarbe: Pyjama, Ballons, Girlande, Geschenkpapier, Rucksack"
+    ],
+    "refrain": "Heute ist {kind.name_gen} Geburtstag!",
+    "erzaehlform": "Er/Sie-Form im Präsens, kurze Sätze; direkte Rede nur in Sprechblasen; Refrain auf Seite 2 und 8",
+    "musik": "Fröhlicher Geburtstagssong (vorproduziert); Seite 8 ruhige Spieluhr-Variante"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Titel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g1",
+        "hintergrund": "Partyraum (bg_titel): hellblaue Wand, Konfetti, rosa Boden",
+        "animation": "Ballons steigen von unten ins Bild; der Titel steht von Anfang an.",
+        "ton": "Musik-Intro",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_titel",
+            "layer": 0
+          },
+          {
+            "id": "girlande",
+            "objekt": "girlande",
+            "p": {
+              "w": 230,
+              "sag": 10,
+              "k": 13
+            },
+            "layer": 1,
+            "at": {
+              "x": 148,
+              "y": 4
+            },
+            "slot": "Farbe · Girlande ({farbe})"
+          },
+          {
+            "id": "ballon1",
+            "objekt": "ballon",
+            "p": {
+              "f": "#e63946"
+            },
+            "layer": 1,
+            "start": {
+              "x": 36,
+              "y": 250
+            },
+            "end": {
+              "x": 36,
+              "y": 150
+            }
+          },
+          {
+            "id": "ballon2",
+            "objekt": "ballon",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 1,
+            "start": {
+              "x": 58,
+              "y": 270
+            },
+            "end": {
+              "x": 58,
+              "y": 138
+            },
+            "slot": "Farbe · Ballon ({farbe})"
+          },
+          {
+            "id": "ballon3",
+            "objekt": "ballon",
+            "p": {
+              "f": "#ffc300"
+            },
+            "layer": 1,
+            "start": {
+              "x": 254,
+              "y": 262
+            },
+            "end": {
+              "x": 254,
+              "y": 142
+            }
+          },
+          {
+            "id": "ballon4",
+            "objekt": "ballon",
+            "p": {
+              "f": "#9b5de5"
+            },
+            "layer": 1,
+            "start": {
+              "x": 232,
+              "y": 280
+            },
+            "end": {
+              "x": 232,
+              "y": 156
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 3,
+            "at": {
+              "x": 118,
+              "y": 198,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "at": {
+              "x": 160,
+              "y": 199,
+              "s": 1.1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "kuchen",
+            "objekt": "kuchen",
+            "p": {
+              "n": "$alter"
+            },
+            "layer": 3,
+            "at": {
+              "x": 212,
+              "y": 197,
+              "s": 1.25
+            },
+            "slot": "Bild · kuchen.kerzen-{alter}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "titel",
+            "x": 28,
+            "y": 24,
+            "w": 241,
+            "text": "Der große Geburtstagsmorgen"
+          },
+          {
+            "typ": "untertitel",
+            "x": 68,
+            "y": 56,
+            "w": 161,
+            "text": "Eine Geschichte für {kind.name}"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Aufwachen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g2",
+        "hintergrund": "Kinderzimmer am Morgen (bg_zimmer) mit Fenster, Regal, Bild",
+        "animation": "Die Sonne steigt im Fenster auf. Das Kind wechselt von „verschlafen“ zu „hellwach mit Armen oben“ (Überblendung zweier Posen). Die Sprechblase erscheint am Ende.",
+        "ton": "Vogelzwitschern, leise Musik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 1.1,
+            "start": {
+              "x": 214,
+              "y": 104,
+              "s": 0.42
+            },
+            "end": {
+              "x": 234,
+              "y": 80,
+              "s": 0.42
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "bett",
+            "objekt": "bett",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind_muede",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            },
+            "slot": "Avatar · kind (verschlafen)"
+          },
+          {
+            "id": "kind_wach",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "decke",
+            "objekt": "decke",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 3,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            },
+            "slot": "Farbe · Bettdecke ({farbe})"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "p": {
+              "schlaf": true
+            },
+            "layer": 3,
+            "at": {
+              "x": 205,
+              "y": 201,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Die Sonne kitzelt {kind.name} an der Nase. {kind.Er_sie} reibt sich die Augen – und dann fällt es {kind.ihm_ihr} ein: Heute ist {kind.name_gen} Geburtstag!",
+              "6-8": "Die ersten Sonnenstrahlen kitzeln {kind.name} an der Nase. Draußen zwitschern die Vögel. Plötzlich ist {kind.er_sie} hellwach: Heute ist {kind.name_gen} Geburtstag! {kind.Er_sie} wird {kind.alter} Jahre alt."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 16,
+            "y": 84,
+            "w": 52,
+            "h": 15,
+            "tail": [
+              78,
+              116
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Juhu!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Psst!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g3",
+        "hintergrund": "Flur (bg_flur) mit Bildern, Küchentür rechts (Lichtspalt unten)",
+        "animation": "Das Kind schleicht von links zur Küchentür, das Haustier tapst hinterher.",
+        "ton": "Tapsende Schritte, Flüstern hinter der Tür",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_flur",
+            "layer": 0
+          },
+          {
+            "id": "tuer",
+            "objekt": "tuer",
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 178,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 3,
+            "start": {
+              "x": 46,
+              "y": 198,
+              "s": 0.42
+            },
+            "end": {
+              "x": 150,
+              "y": 196,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "start": {
+              "x": -10,
+              "y": 201,
+              "s": 1
+            },
+            "end": {
+              "x": 100,
+              "y": 201,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 160,
+            "text": {
+              "4-5": "Leise, leise schleicht {kind.name} zur Küche. {haustier.name} tapst hinterher. Hinter der Tür flüstert jemand …",
+              "6-8": "Auf Zehenspitzen schleicht {kind.name} durch den Flur, und {haustier.name} tapst leise hinterher. Hinter der Küchentür raschelt Papier, und jemand flüstert. Was ist da nur los?"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 194,
+            "y": 52,
+            "w": 94,
+            "h": 22,
+            "tail": [
+              222,
+              96
+            ],
+            "sprecher": "eltern (hinter der Tür)",
+            "text": "Psst! Gleich wacht {kind.spitzname} auf!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Überraschung!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g4",
+        "hintergrund": "Küche (bg_kueche) mit Fliesen, Schränken, Lampe",
+        "animation": "Das Kind kommt von links herein. Eltern und Geschwister stehen schon da. Die Sprechblase „Überraschung!“ erscheint am Ende.",
+        "ton": "„Überraschung!“ (Stimmen), Musik setzt ein",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_kueche",
+            "layer": 0
+          },
+          {
+            "id": "girlande",
+            "objekt": "girlande",
+            "p": {
+              "w": 200,
+              "sag": 8,
+              "k": 11
+            },
+            "layer": 1,
+            "at": {
+              "x": 150,
+              "y": 4
+            },
+            "slot": "Farbe · Girlande ({farbe})"
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "up",
+              "expr": "happy"
+            },
+            "cond": "mama",
+            "layer": 1.5,
+            "at": {
+              "x": 232,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "cond": "papa",
+            "layer": 1.5,
+            "at": {
+              "x": 268,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "tisch",
+            "objekt": "tisch",
+            "layer": 2,
+            "at": {
+              "x": 170,
+              "y": 198,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "kuchen",
+            "objekt": "kuchen",
+            "p": {
+              "n": "$alter"
+            },
+            "layer": 3,
+            "at": {
+              "x": 150,
+              "y": 154
+            },
+            "slot": "Bild · kuchen.kerzen-{alter}"
+          },
+          {
+            "id": "geschenk",
+            "objekt": "geschenk",
+            "layer": 3,
+            "at": {
+              "x": 204,
+              "y": 154,
+              "s": 0.9
+            },
+            "slot": "Farbe · Geschenkpapier ({farbe})"
+          },
+          {
+            "id": "deckel",
+            "objekt": "deckel",
+            "layer": 3.1,
+            "at": {
+              "x": 204,
+              "y": 134.2,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "geschwister",
+            "objekt": "geschwister",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "cond": "geschwister",
+            "layer": 3,
+            "at": {
+              "x": 100,
+              "y": 203,
+              "s": 0.38
+            },
+            "slot": "Avatar · geschwister"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 3,
+            "start": {
+              "x": -25,
+              "y": 202,
+              "s": 0.42
+            },
+            "end": {
+              "x": 62,
+              "y": 202,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "start": {
+              "x": -60,
+              "y": 205,
+              "s": 0.9
+            },
+            "end": {
+              "x": 22,
+              "y": 205,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 14,
+            "w": 122,
+            "text": {
+              "4-5": "Die Tür geht auf. Auf dem Tisch steht ein Kuchen mit {kind.alter} Kerzen! {eltern.wer} {eltern?strahlen|strahlt} über das ganze Gesicht.",
+              "6-8": "Die Tür schwingt auf, und {kind.name} bleibt der Mund offen stehen. Bunte Fähnchen hängen an der Decke, und auf dem Tisch steht ein Kuchen mit {kind.alter} brennenden Kerzen. {eltern.wer} {eltern?strahlen|strahlt} über das ganze Gesicht."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 196,
+            "y": 62,
+            "w": 96,
+            "h": 24,
+            "tail": [
+              240,
+              108
+            ],
+            "zeigen": "ende",
+            "sprecher": "eltern",
+            "text": "Überraschung! Alles Gute zum Geburtstag, {kind.spitzname}!"
+          },
+          {
+            "typ": "wissen",
+            "x": 12,
+            "y": 98,
+            "w": 96,
+            "text": "In Italien zupft man dem Geburtstagskind zum Spaß am Ohrläppchen – einmal für jedes Lebensjahr."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Wünschen und Pusten",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g5",
+        "hintergrund": "Nahaufnahme Küche: Wand (bg_kueche) und Tischplatte im Vordergrund",
+        "animation": "Die Kamera ist nah. Start: Kerzen brennen. Ende: Kerzen sind aus, kleine Rauchfähnchen (Überblendung zweier Kuchen-Varianten).",
+        "ton": "„Fffffuuuh!“, danach Applaus",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_kueche",
+            "layer": 0
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "blow"
+            },
+            "layer": 1,
+            "at": {
+              "x": 150,
+              "y": 250,
+              "s": 1.25
+            },
+            "slot": "Avatar · kind (Nahaufnahme)"
+          },
+          {
+            "id": "tischplatte",
+            "objekt": "tischnah",
+            "layer": 1.5
+          },
+          {
+            "id": "kuchen_an",
+            "objekt": "kuchen",
+            "p": {
+              "n": "$alter",
+              "flammen": true
+            },
+            "layer": 2,
+            "at": {
+              "x": 150,
+              "y": 205,
+              "s": 2
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            },
+            "slot": "Bild · kuchen.kerzen-{alter}"
+          },
+          {
+            "id": "kuchen_aus",
+            "objekt": "kuchen",
+            "p": {
+              "n": "$alter",
+              "flammen": false
+            },
+            "layer": 2,
+            "at": {
+              "x": 150,
+              "y": 205,
+              "s": 2
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 10,
+            "y": 12,
+            "w": 96,
+            "text": {
+              "4-5": "{kind.name} macht die Augen zu und wünscht sich etwas. Dann pustet {kind.er_sie}: Fffffuuuh! Alle Kerzen sind aus!",
+              "6-8": "{kind.name} macht die Augen ganz fest zu und denkt sich einen geheimen Wunsch aus. Dann holt {kind.er_sie} tief Luft und pustet – fffffuuuh! – alle {kind.alter} Kerzen auf einmal aus."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 197,
+            "y": 12,
+            "w": 90,
+            "text": "Man sagt: Wer alle Kerzen mit einem Atemzug auspustet, dessen Wunsch geht in Erfüllung. Verraten darf man ihn aber nicht!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Das Geschenk",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g6",
+        "hintergrund": "Wohnzimmer (bg_wohnzimmer) mit Sofa und Fenster",
+        "animation": "Der Deckel fliegt nach oben rechts und dreht sich. Das Wunschgeschenk wächst aus dem Paket. Das Haustier springt hoch.",
+        "ton": "„Plopp!“, Jubel, Bellen (je nach Haustier)",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wohnzimmer",
+            "layer": 0
+          },
+          {
+            "id": "geschwister",
+            "objekt": "geschwister",
+            "p": {
+              "arms": "wave"
+            },
+            "cond": "geschwister",
+            "layer": 2,
+            "at": {
+              "x": 108,
+              "y": 202,
+              "s": 0.38
+            },
+            "slot": "Avatar · geschwister"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 70,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "inhalt",
+            "objekt": "geschenkinhalt",
+            "layer": 2.5,
+            "start": {
+              "x": 150,
+              "y": 190,
+              "s": 0.6,
+              "o": 0
+            },
+            "end": {
+              "x": 150,
+              "y": 160,
+              "s": 1.7,
+              "o": 1
+            },
+            "slot": "Bild · geschenk.{geschenk}"
+          },
+          {
+            "id": "geschenk",
+            "objekt": "geschenk",
+            "layer": 3,
+            "at": {
+              "x": 150,
+              "y": 196,
+              "s": 1.6
+            },
+            "slot": "Farbe · Geschenkpapier ({farbe})"
+          },
+          {
+            "id": "deckel",
+            "objekt": "deckel",
+            "layer": 3.1,
+            "start": {
+              "x": 150,
+              "y": 160.8,
+              "s": 1.6,
+              "r": 0
+            },
+            "end": {
+              "x": 212,
+              "y": 112,
+              "s": 1.6,
+              "r": 32
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "start": {
+              "x": 242,
+              "y": 203,
+              "s": 1
+            },
+            "end": {
+              "x": 242,
+              "y": 184,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 110,
+            "y": 12,
+            "w": 178,
+            "text": {
+              "4-5": "Da liegt ja noch ein Paket! {kind.name} zieht an der Schleife … und heraus kommt {geschenk.ein}!",
+              "6-8": "Neben dem Sofa wartet ein großes Paket mit einer goldenen Schleife. {kind.name} zieht vorsichtig daran, der Deckel springt auf – und heraus kommt {geschenk.ein}! {haustier.name} hüpft vor Aufregung im Kreis."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 8,
+            "y": 66,
+            "w": 82,
+            "h": 24,
+            "tail": [
+              66,
+              124
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Genau das habe ich mir gewünscht!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Die Gäste kommen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g7",
+        "hintergrund": "Wohnzimmer (bg_wohnzimmer), Haustür offen rechts",
+        "animation": "Die Freunde kommen durch die Tür. Sie starten klein und hinten und werden beim Hereinlaufen größer.",
+        "ton": "Türklingel „Ding-dong!“, Kinderlachen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wohnzimmer",
+            "layer": 0
+          },
+          {
+            "id": "tuer",
+            "objekt": "tuer",
+            "p": {
+              "offen": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 236,
+              "y": 186,
+              "s": 1.25
+            }
+          },
+          {
+            "id": "girlande",
+            "objekt": "girlande",
+            "p": {
+              "w": 180,
+              "sag": 8,
+              "k": 11
+            },
+            "layer": 1,
+            "at": {
+              "x": 118,
+              "y": 4
+            },
+            "slot": "Farbe · Girlande ({farbe})"
+          },
+          {
+            "id": "ballon1",
+            "objekt": "ballon",
+            "p": {
+              "f": "#e63946"
+            },
+            "layer": 1,
+            "at": {
+              "x": 32,
+              "y": 150
+            }
+          },
+          {
+            "id": "ballon2",
+            "objekt": "ballon",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 1,
+            "at": {
+              "x": 50,
+              "y": 140
+            }
+          },
+          {
+            "id": "freund1",
+            "objekt": "freund",
+            "p": {
+              "v": 1,
+              "arms": "wave"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 236,
+              "y": 184,
+              "s": 0.28,
+              "o": 0
+            },
+            "end": {
+              "x": 196,
+              "y": 203,
+              "s": 0.42,
+              "o": 1
+            },
+            "slot": "Avatar · freund1"
+          },
+          {
+            "id": "freund2",
+            "objekt": "freund",
+            "p": {
+              "v": 2,
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 240,
+              "y": 184,
+              "s": 0.26,
+              "o": 0
+            },
+            "end": {
+              "x": 156,
+              "y": 203,
+              "s": 0.42,
+              "o": 1
+            },
+            "slot": "Avatar · freund2"
+          },
+          {
+            "id": "geschwister",
+            "objekt": "geschwister",
+            "p": {
+              "arms": "up"
+            },
+            "cond": "geschwister",
+            "layer": 2,
+            "at": {
+              "x": 118,
+              "y": 204,
+              "s": 0.38
+            },
+            "slot": "Avatar · geschwister"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 88,
+              "y": 203,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "at": {
+              "x": 36,
+              "y": 206,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 20,
+            "w": 150,
+            "text": {
+              "4-5": "Ding-dong! {freund1.name} und {freund2.name} kommen zur Feier. Jetzt wird gespielt, gelacht und Kuchen gegessen.",
+              "6-8": "Ding-dong! Es klingelt an der Tür. {freund1.name} und {freund2.name} kommen zur Geburtstagsfeier. Den ganzen Nachmittag wird gespielt, gelacht, getanzt und natürlich Kuchen gegessen."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 184,
+            "y": 30,
+            "w": 84,
+            "h": 18,
+            "tail": [
+              186,
+              126
+            ],
+            "zeigen": "ende",
+            "sprecher": "freund1 + freund2",
+            "text": "Hurra, {kind.spitzname}!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Gute Nacht",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "g8",
+        "hintergrund": "Kinderzimmer am Abend (bg_zimmer + Nachtfilter), Mond im Fenster",
+        "animation": "Der Mond steigt im Fenster auf, das Zimmer wird dunkler (Nachtfilter blendet ein).",
+        "ton": "Spieluhr-Version des Geburtstagslieds, leiser werdend",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "p": {
+              "nacht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "bett",
+            "objekt": "bett",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "decke",
+            "objekt": "decke",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 3,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "inhalt",
+            "objekt": "geschenkinhalt",
+            "layer": 3,
+            "at": {
+              "x": 186,
+              "y": 203,
+              "s": 1
+            },
+            "slot": "Bild · geschenk.{geschenk}"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "p": {
+              "schlaf": true
+            },
+            "layer": 3,
+            "at": {
+              "x": 244,
+              "y": 204,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "nachtfilter",
+            "objekt": "nachtfilter",
+            "layer": 3.5,
+            "start": {
+              "o": 0.3
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 3.6,
+            "start": {
+              "x": 214,
+              "y": 106,
+              "s": 0.6
+            },
+            "end": {
+              "x": 236,
+              "y": 80,
+              "s": 0.6
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Am Abend liegt {kind.name} müde im Bett. Was für ein schöner Tag! Leise flüstert {kind.er_sie}: Heute war {kind.name_gen} Geburtstag.",
+              "6-8": "Am Abend kuschelt sich {kind.name} müde in die Decke. Draußen geht der Mond auf. Was für ein wunderschöner Tag! Bevor {kind.er_sie} einschläft, flüstert {kind.er_sie} leise: Heute war {kind.name_gen} Geburtstag. Gute Nacht!"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+  "id": "wimmeldinos",
+  "titel": "Im Land der Dinosaurier",
+  "typ": "wimmelbild",
+  "thema": null,
+  "interaktionen": [],
+  "daten": {
+    "schema_version": 1,
+    "id": "wimmeldinos",
+    "hintergrund": "Urzeitlandschaft (Zeitreise-Mischbild: Jura und Kreide) mit Vulkan, Fluss, Urmeer, Felswand und Sumpf (bg_dl_urzeit)",
+    "objekte": [
+      {
+        "id": "hintergrund",
+        "objekt": "bg_dl_urzeit",
+        "layer": 0
+      },
+      {
+        "id": "dl_quetzalcoatlus-1",
+        "objekt": "dl_quetzalcoatlus",
+        "layer": 2.3,
+        "at": {
+          "x": 64,
+          "y": 58,
+          "s": 0.2981
+        },
+        "lw": 1.66
+      },
+      {
+        "id": "pteranodon-1",
+        "objekt": "pteranodon",
+        "layer": 2.2,
+        "at": {
+          "x": 182,
+          "y": 50,
+          "s": 0.2252
+        },
+        "lw": 2.2
+      },
+      {
+        "id": "pteranodon-2",
+        "objekt": "pteranodon",
+        "layer": 2.2,
+        "at": {
+          "x": 128,
+          "y": 30,
+          "s": 0.1722
+        },
+        "lw": 2.87,
+        "flip": true
+      },
+      {
+        "id": "pteranodon-3",
+        "objekt": "pteranodon",
+        "layer": 2.2,
+        "at": {
+          "x": 238,
+          "y": 24,
+          "s": 0.1457
+        },
+        "lw": 3.4
+      },
+      {
+        "id": "pteranodon-4",
+        "objekt": "pteranodon",
+        "layer": 2.3,
+        "at": {
+          "x": 252,
+          "y": 113,
+          "s": 0.2252
+        },
+        "lw": 2.2
+      },
+      {
+        "id": "dl_urfisch-1",
+        "objekt": "dl_urfisch",
+        "layer": 1.5,
+        "at": {
+          "x": 272,
+          "y": 124,
+          "s": 0.1833
+        },
+        "lw": 2.7
+      },
+      {
+        "id": "dl_archaeopteryx-1",
+        "objekt": "dl_archaeopteryx",
+        "layer": 1.4,
+        "at": {
+          "x": 14,
+          "y": 99,
+          "s": 0.155
+        },
+        "lw": 3.19
+      },
+      {
+        "id": "dino_nest-1",
+        "objekt": "dino_nest",
+        "layer": 1.4,
+        "at": {
+          "x": 31,
+          "y": 99,
+          "s": 0.1327
+        },
+        "lw": 3.73
+      },
+      {
+        "id": "dl_urzeitsaeuger-1",
+        "objekt": "dl_urzeitsaeuger",
+        "layer": 1.4,
+        "at": {
+          "x": 47,
+          "y": 99,
+          "s": 0.1047
+        },
+        "lw": 4.73,
+        "flip": true
+      },
+      {
+        "id": "dino_urvogel-1",
+        "objekt": "dino_urvogel",
+        "layer": 1.4,
+        "at": {
+          "x": 24,
+          "y": 66,
+          "s": 0.096
+        },
+        "lw": 5.16
+      },
+      {
+        "id": "felsen-1",
+        "objekt": "felsen",
+        "layer": 1.46,
+        "at": {
+          "x": 8,
+          "y": 137,
+          "s": 0.306
+        },
+        "lw": 1.62
+      },
+      {
+        "id": "felsen-2",
+        "objekt": "felsen",
+        "layer": 1.47,
+        "at": {
+          "x": 54,
+          "y": 140,
+          "s": 0.2263
+        },
+        "lw": 2.19
+      },
+      {
+        "id": "brachiosaurus-1",
+        "objekt": "brachiosaurus",
+        "layer": 1.4,
+        "at": {
+          "x": 98,
+          "y": 121,
+          "s": 0.1955
+        },
+        "lw": 2.53,
+        "flip": true
+      },
+      {
+        "id": "brachiosaurus-2",
+        "objekt": "brachiosaurus",
+        "layer": 1.4,
+        "at": {
+          "x": 190,
+          "y": 120,
+          "s": 0.2177
+        },
+        "lw": 2.27
+      },
+      {
+        "id": "dino_baum-1",
+        "objekt": "dino_baum",
+        "layer": 1.42,
+        "at": {
+          "x": 74,
+          "y": 126,
+          "s": 0.177
+        },
+        "lw": 2.8
+      },
+      {
+        "id": "dl_araukarie-1",
+        "objekt": "dl_araukarie",
+        "layer": 1.41,
+        "at": {
+          "x": 212,
+          "y": 124,
+          "s": 0.2143
+        },
+        "lw": 2.31
+      },
+      {
+        "id": "dl_ginkgo-1",
+        "objekt": "dl_ginkgo",
+        "layer": 1.45,
+        "at": {
+          "x": 26,
+          "y": 134,
+          "s": 0.2083
+        },
+        "lw": 2.38
+      },
+      {
+        "id": "dl_riesenschachtelhalm-1",
+        "objekt": "dl_riesenschachtelhalm",
+        "layer": 1.44,
+        "at": {
+          "x": 4,
+          "y": 133,
+          "s": 0.1818
+        },
+        "lw": 2.72
+      },
+      {
+        "id": "dl_lavastrom-1",
+        "objekt": "dl_lavastrom",
+        "layer": 1.2,
+        "at": {
+          "x": 153,
+          "y": 119,
+          "s": 0.1489
+        },
+        "lw": 3.32
+      },
+      {
+        "id": "dl_nestgruppe-1",
+        "objekt": "dl_nestgruppe",
+        "layer": 1.45,
+        "at": {
+          "x": 62,
+          "y": 136,
+          "s": 0.2165
+        },
+        "lw": 2.29
+      },
+      {
+        "id": "dl_eier-1",
+        "objekt": "dl_eier",
+        "layer": 1.46,
+        "at": {
+          "x": 80,
+          "y": 138,
+          "s": 0.1437
+        },
+        "lw": 3.44,
+        "p": {
+          "v": 2
+        }
+      },
+      {
+        "id": "maiasaura-1",
+        "objekt": "maiasaura",
+        "layer": 1.46,
+        "at": {
+          "x": 100,
+          "y": 137,
+          "s": 0.1487
+        },
+        "lw": 3.33,
+        "flip": true
+      },
+      {
+        "id": "dino_baby-1",
+        "objekt": "dino_baby",
+        "layer": 1.46,
+        "at": {
+          "x": 88,
+          "y": 138,
+          "s": 0.1295
+        },
+        "lw": 3.82
+      },
+      {
+        "id": "dl_knochenfund-1",
+        "objekt": "dl_knochenfund",
+        "layer": 1.43,
+        "at": {
+          "x": 128,
+          "y": 128,
+          "s": 0.139
+        },
+        "lw": 3.56
+      },
+      {
+        "id": "palaeontologin-1",
+        "objekt": "palaeontologin",
+        "layer": 1.43,
+        "at": {
+          "x": 116,
+          "y": 129,
+          "s": 0.0741
+        },
+        "lw": 6,
+        "flip": true
+      },
+      {
+        "id": "dl_dilophosaurus-1",
+        "objekt": "dl_dilophosaurus",
+        "layer": 1.45,
+        "at": {
+          "x": 150,
+          "y": 134,
+          "s": 0.1112
+        },
+        "lw": 4.45,
+        "flip": true
+      },
+      {
+        "id": "dl_pachycephalosaurus-1",
+        "objekt": "dl_pachycephalosaurus",
+        "layer": 1.46,
+        "at": {
+          "x": 166,
+          "y": 138,
+          "s": 0.0908
+        },
+        "lw": 5.45
+      },
+      {
+        "id": "dl_pachycephalosaurus-2",
+        "objekt": "dl_pachycephalosaurus",
+        "layer": 1.46,
+        "at": {
+          "x": 182,
+          "y": 138,
+          "s": 0.0908
+        },
+        "lw": 5.45,
+        "flip": true
+      },
+      {
+        "id": "dl_gallimimus-1",
+        "objekt": "dl_gallimimus",
+        "layer": 1.43,
+        "at": {
+          "x": 176,
+          "y": 128,
+          "s": 0.1143
+        },
+        "lw": 4.33,
+        "flip": true
+      },
+      {
+        "id": "dl_gallimimus-2",
+        "objekt": "dl_gallimimus",
+        "layer": 1.43,
+        "at": {
+          "x": 192,
+          "y": 129,
+          "s": 0.1149
+        },
+        "lw": 4.31,
+        "flip": true
+      },
+      {
+        "id": "dl_gallimimus-3",
+        "objekt": "dl_gallimimus",
+        "layer": 1.42,
+        "at": {
+          "x": 206,
+          "y": 127,
+          "s": 0.1136
+        },
+        "lw": 4.36,
+        "flip": true
+      },
+      {
+        "id": "dl_gallimimus-4",
+        "objekt": "dl_gallimimus",
+        "layer": 1.43,
+        "at": {
+          "x": 220,
+          "y": 130,
+          "s": 0.1156
+        },
+        "lw": 4.28,
+        "flip": true
+      },
+      {
+        "id": "dl_velociraptor-1",
+        "objekt": "dl_velociraptor",
+        "layer": 1.46,
+        "at": {
+          "x": 232,
+          "y": 137,
+          "s": 0.0898
+        },
+        "lw": 5.51,
+        "flip": true
+      },
+      {
+        "id": "farn-1",
+        "objekt": "farn",
+        "layer": 1.52,
+        "at": {
+          "x": 242,
+          "y": 139,
+          "s": 0.1489
+        },
+        "lw": 3.32
+      },
+      {
+        "id": "dino_palmfarn-1",
+        "objekt": "dino_palmfarn",
+        "layer": 1.43,
+        "at": {
+          "x": 236,
+          "y": 128,
+          "s": 0.1951
+        },
+        "lw": 2.54
+      },
+      {
+        "id": "dl_baumfarn-1",
+        "objekt": "dl_baumfarn",
+        "layer": 1.45,
+        "at": {
+          "x": 224,
+          "y": 136,
+          "s": 0.1928
+        },
+        "lw": 2.57
+      },
+      {
+        "id": "dino_schachtelhalm-1",
+        "objekt": "dino_schachtelhalm",
+        "layer": 1.4,
+        "at": {
+          "x": 118,
+          "y": 121,
+          "s": 0.1765
+        },
+        "lw": 2.81
+      },
+      {
+        "id": "farn-2",
+        "objekt": "farn",
+        "layer": 1.41,
+        "at": {
+          "x": 100,
+          "y": 124,
+          "s": 0.1489
+        },
+        "lw": 3.32
+      },
+      {
+        "id": "pilz-1",
+        "objekt": "pilz",
+        "layer": 1.46,
+        "at": {
+          "x": 48,
+          "y": 138,
+          "s": 0.1636
+        },
+        "lw": 3.03
+      },
+      {
+        "id": "pilz-2",
+        "objekt": "pilz",
+        "layer": 1.45,
+        "at": {
+          "x": 54,
+          "y": 136,
+          "s": 0.1091
+        },
+        "lw": 4.54
+      },
+      {
+        "id": "dl_iguanodon-1",
+        "objekt": "dl_iguanodon",
+        "layer": 1.51,
+        "at": {
+          "x": 94,
+          "y": 154,
+          "s": 0.1373
+        },
+        "lw": 3.61,
+        "flip": true
+      },
+      {
+        "id": "dl_iguanodon-2",
+        "objekt": "dl_iguanodon",
+        "layer": 1.53,
+        "at": {
+          "x": 116,
+          "y": 160,
+          "s": 0.1415
+        },
+        "lw": 3.5,
+        "flip": true
+      },
+      {
+        "id": "dl_iguanodon-3",
+        "objekt": "dl_iguanodon",
+        "layer": 1.52,
+        "at": {
+          "x": 136,
+          "y": 155,
+          "s": 0.138
+        },
+        "lw": 3.59,
+        "flip": true
+      },
+      {
+        "id": "dino_baby-2",
+        "objekt": "dino_baby",
+        "layer": 1.55,
+        "at": {
+          "x": 108,
+          "y": 164,
+          "s": 0.1482
+        },
+        "lw": 3.34,
+        "flip": true
+      },
+      {
+        "id": "dl_parasaurolophus-1",
+        "objekt": "dl_parasaurolophus",
+        "layer": 1.54,
+        "at": {
+          "x": 158,
+          "y": 163,
+          "s": 0.1386
+        },
+        "lw": 3.57,
+        "flip": true
+      },
+      {
+        "id": "dl_spinosaurus-1",
+        "objekt": "dl_spinosaurus",
+        "layer": 1.51,
+        "at": {
+          "x": 212,
+          "y": 154,
+          "s": 0.1506
+        },
+        "lw": 3.29
+      },
+      {
+        "id": "dl_urfisch-2",
+        "objekt": "dl_urfisch",
+        "layer": 1.53,
+        "at": {
+          "x": 236,
+          "y": 158,
+          "s": 0.2022
+        },
+        "lw": 2.45
+      },
+      {
+        "id": "dl_urfisch-3",
+        "objekt": "dl_urfisch",
+        "layer": 1.5,
+        "at": {
+          "x": 246,
+          "y": 150,
+          "s": 0.1589
+        },
+        "lw": 3.12,
+        "flip": true
+      },
+      {
+        "id": "dl_urfisch-4",
+        "objekt": "dl_urfisch",
+        "layer": 1.55,
+        "at": {
+          "x": 14,
+          "y": 150,
+          "s": 0.1765
+        },
+        "lw": 2.8
+      },
+      {
+        "id": "dl_urfisch-5",
+        "objekt": "dl_urfisch",
+        "layer": 1.55,
+        "at": {
+          "x": 26,
+          "y": 157,
+          "s": 0.1829
+        },
+        "lw": 2.71,
+        "flip": true
+      },
+      {
+        "id": "dl_urfisch-6",
+        "objekt": "dl_urfisch",
+        "layer": 1.55,
+        "at": {
+          "x": 38,
+          "y": 150,
+          "s": 0.1765
+        },
+        "lw": 2.8
+      },
+      {
+        "id": "dl_urfisch-7",
+        "objekt": "dl_urfisch",
+        "layer": 1.55,
+        "at": {
+          "x": 22,
+          "y": 163,
+          "s": 0.1884
+        },
+        "lw": 2.63
+      },
+      {
+        "id": "dl_urfisch-8",
+        "objekt": "dl_urfisch",
+        "layer": 1.55,
+        "at": {
+          "x": 46,
+          "y": 160,
+          "s": 0.1857
+        },
+        "lw": 2.67,
+        "flip": true
+      },
+      {
+        "id": "dl_urfisch-9",
+        "objekt": "dl_urfisch",
+        "layer": 1.55,
+        "at": {
+          "x": 58,
+          "y": 152,
+          "s": 0.1783
+        },
+        "lw": 2.78
+      },
+      {
+        "id": "felsen-3",
+        "objekt": "felsen",
+        "layer": 1.53,
+        "at": {
+          "x": 72,
+          "y": 160,
+          "s": 0.1268
+        },
+        "lw": 3.91
+      },
+      {
+        "id": "felsen-4",
+        "objekt": "felsen",
+        "layer": 1.52,
+        "at": {
+          "x": 76,
+          "y": 156,
+          "s": 0.0845
+        },
+        "lw": 5.86
+      },
+      {
+        "id": "dl_seerose-1",
+        "objekt": "dl_seerose",
+        "layer": 1.27,
+        "at": {
+          "x": 178,
+          "y": 148,
+          "s": 0.2549
+        },
+        "lw": 1.94
+      },
+      {
+        "id": "dl_seerose-2",
+        "objekt": "dl_seerose",
+        "layer": 1.27,
+        "at": {
+          "x": 66,
+          "y": 146,
+          "s": 0.2242
+        },
+        "lw": 2.21
+      },
+      {
+        "id": "plesiosaurus-1",
+        "objekt": "plesiosaurus",
+        "layer": 1.55,
+        "at": {
+          "x": 277,
+          "y": 148,
+          "s": 0.173
+        },
+        "lw": 2.86
+      },
+      {
+        "id": "dl_mosasaurus-1",
+        "objekt": "dl_mosasaurus",
+        "layer": 1.4,
+        "at": {
+          "x": 279,
+          "y": 126,
+          "s": 0.0759
+        },
+        "lw": 6
+      },
+      {
+        "id": "dl_ichthyosaurus-1",
+        "objekt": "dl_ichthyosaurus",
+        "layer": 1.6,
+        "at": {
+          "x": 278,
+          "y": 178,
+          "s": 0.125
+        },
+        "lw": 3.96
+      },
+      {
+        "id": "dl_archelon-1",
+        "objekt": "dl_archelon",
+        "layer": 1.7,
+        "at": {
+          "x": 283,
+          "y": 200,
+          "s": 0.1152
+        },
+        "lw": 4.3
+      },
+      {
+        "id": "ammonit-1",
+        "objekt": "ammonit",
+        "layer": 1.6,
+        "at": {
+          "x": 268,
+          "y": 164,
+          "s": 0.1951
+        },
+        "lw": 2.54
+      },
+      {
+        "id": "ammonit-2",
+        "objekt": "ammonit",
+        "layer": 1.6,
+        "at": {
+          "x": 288,
+          "y": 170,
+          "s": 0.1951
+        },
+        "lw": 2.54
+      },
+      {
+        "id": "ammonit-3",
+        "objekt": "ammonit",
+        "layer": 1.56,
+        "at": {
+          "x": 286,
+          "y": 152,
+          "s": 0.1707
+        },
+        "lw": 2.9
+      },
+      {
+        "id": "dl_urfisch-10",
+        "objekt": "dl_urfisch",
+        "layer": 1.6,
+        "at": {
+          "x": 290,
+          "y": 186,
+          "s": 0.15
+        },
+        "lw": 3.3
+      },
+      {
+        "id": "dl_trilobit-1",
+        "objekt": "dl_trilobit",
+        "layer": 1.6,
+        "at": {
+          "x": 247,
+          "y": 178,
+          "s": 0.1159
+        },
+        "lw": 4.27
+      },
+      {
+        "id": "dl_trilobit-2",
+        "objekt": "dl_trilobit",
+        "layer": 1.65,
+        "at": {
+          "x": 254,
+          "y": 190,
+          "s": 0.1159
+        },
+        "lw": 4.27,
+        "flip": true
+      },
+      {
+        "id": "ammonit-4",
+        "objekt": "ammonit",
+        "layer": 1.57,
+        "at": {
+          "x": 244,
+          "y": 168,
+          "s": 0.1951
+        },
+        "lw": 2.54
+      },
+      {
+        "id": "dino_ei-1",
+        "objekt": "dino_ei",
+        "layer": 1.6,
+        "at": {
+          "x": 241,
+          "y": 186,
+          "s": 0.24
+        },
+        "lw": 2.06
+      },
+      {
+        "id": "dl_diplodocus-1",
+        "objekt": "dl_diplodocus",
+        "layer": 1.59,
+        "at": {
+          "x": 64,
+          "y": 176,
+          "s": 0.2133
+        },
+        "lw": 2.32
+      },
+      {
+        "id": "dl_compsognathus-1",
+        "objekt": "dl_compsognathus",
+        "layer": 1.64,
+        "at": {
+          "x": 90,
+          "y": 184,
+          "s": 0.0968
+        },
+        "lw": 5.12
+      },
+      {
+        "id": "dl_ankylosaurus-1",
+        "objekt": "dl_ankylosaurus",
+        "layer": 1.6,
+        "at": {
+          "x": 134,
+          "y": 179,
+          "s": 0.1448
+        },
+        "lw": 3.42,
+        "flip": true
+      },
+      {
+        "id": "triceratops-1",
+        "objekt": "triceratops",
+        "layer": 1.59,
+        "at": {
+          "x": 162,
+          "y": 177,
+          "s": 0.185
+        },
+        "lw": 2.68
+      },
+      {
+        "id": "triceratops-2",
+        "objekt": "triceratops",
+        "layer": 1.57,
+        "at": {
+          "x": 204,
+          "y": 171,
+          "s": 0.1599
+        },
+        "lw": 3.1,
+        "flip": true
+      },
+      {
+        "id": "dl_wasserloch-1",
+        "objekt": "dl_wasserloch",
+        "layer": 1.41,
+        "at": {
+          "x": 202,
+          "y": 203,
+          "s": 0.4879
+        },
+        "lw": 1.6
+      },
+      {
+        "id": "dl_stegosaurus-1",
+        "objekt": "dl_stegosaurus",
+        "layer": 1.66,
+        "at": {
+          "x": 176,
+          "y": 197,
+          "s": 0.1869
+        },
+        "lw": 2.65
+      },
+      {
+        "id": "dl_libelle-1",
+        "objekt": "dl_libelle",
+        "layer": 2,
+        "at": {
+          "x": 175.44,
+          "y": 174.76,
+          "s": 0.1238
+        },
+        "lw": 4
+      },
+      {
+        "id": "dl_allosaurus-1",
+        "objekt": "dl_allosaurus",
+        "layer": 1.62,
+        "at": {
+          "x": 244,
+          "y": 185,
+          "s": 0.14
+        },
+        "lw": 3.54,
+        "flip": true
+      },
+      {
+        "id": "trex-1",
+        "objekt": "trex",
+        "layer": 1.69,
+        "at": {
+          "x": 114,
+          "y": 207,
+          "s": 0.2002
+        },
+        "lw": 2.47
+      },
+      {
+        "id": "dl_parasaurolophus-2",
+        "objekt": "dl_parasaurolophus",
+        "layer": 1.69,
+        "at": {
+          "x": 262,
+          "y": 207,
+          "s": 0.1683
+        },
+        "lw": 2.94
+      },
+      {
+        "id": "dino_baby-3",
+        "objekt": "dino_baby",
+        "layer": 1.7,
+        "at": {
+          "x": 238,
+          "y": 209,
+          "s": 0.1805
+        },
+        "lw": 2.74
+      },
+      {
+        "id": "dl_compsognathus-2",
+        "objekt": "dl_compsognathus",
+        "layer": 1.7,
+        "at": {
+          "x": 152,
+          "y": 206,
+          "s": 0.0887
+        },
+        "lw": 5.58,
+        "flip": true
+      },
+      {
+        "id": "dl_compsognathus-3",
+        "objekt": "dl_compsognathus",
+        "layer": 1.71,
+        "at": {
+          "x": 160,
+          "y": 208,
+          "s": 0.0887
+        },
+        "lw": 5.58
+      },
+      {
+        "id": "dl_urkrokodil-1",
+        "objekt": "dl_urkrokodil",
+        "layer": 1.66,
+        "at": {
+          "x": 46,
+          "y": 199,
+          "s": 0.2025
+        },
+        "lw": 2.44
+      },
+      {
+        "id": "dl_seerose-3",
+        "objekt": "dl_seerose",
+        "layer": 1.4,
+        "at": {
+          "x": 16,
+          "y": 198,
+          "s": 0.2861
+        },
+        "lw": 1.73
+      },
+      {
+        "id": "dl_seerose-4",
+        "objekt": "dl_seerose",
+        "layer": 1.39,
+        "at": {
+          "x": 72,
+          "y": 197,
+          "s": 0.2493
+        },
+        "lw": 1.99
+      },
+      {
+        "id": "dl_seerose-5",
+        "objekt": "dl_seerose",
+        "layer": 1.38,
+        "at": {
+          "x": 30,
+          "y": 193,
+          "s": 0.2101
+        },
+        "lw": 2.36
+      },
+      {
+        "id": "schilf-1",
+        "objekt": "schilf",
+        "layer": 1.67,
+        "at": {
+          "x": 94,
+          "y": 200,
+          "s": 0.1856
+        },
+        "lw": 2.67
+      },
+      {
+        "id": "schilf-2",
+        "objekt": "schilf",
+        "layer": 1.65,
+        "at": {
+          "x": 4,
+          "y": 194,
+          "s": 0.1856
+        },
+        "lw": 2.67
+      },
+      {
+        "id": "dl_riesenschachtelhalm-2",
+        "objekt": "dl_riesenschachtelhalm",
+        "layer": 1.63,
+        "at": {
+          "x": 100,
+          "y": 188,
+          "s": 0.1818
+        },
+        "lw": 2.72
+      },
+      {
+        "id": "dl_riesenschachtelhalm-3",
+        "objekt": "dl_riesenschachtelhalm",
+        "layer": 1.62,
+        "at": {
+          "x": 8,
+          "y": 186,
+          "s": 0.1488
+        },
+        "lw": 3.33
+      },
+      {
+        "id": "dl_libelle-2",
+        "objekt": "dl_libelle",
+        "layer": 2,
+        "at": {
+          "x": 54,
+          "y": 176,
+          "s": 0.1524
+        },
+        "lw": 3.25
+      },
+      {
+        "id": "dl_libelle-3",
+        "objekt": "dl_libelle",
+        "layer": 2,
+        "at": {
+          "x": 88,
+          "y": 168,
+          "s": 0.1333
+        },
+        "lw": 3.71,
+        "flip": true
+      },
+      {
+        "id": "dl_fussspuren-1",
+        "objekt": "dl_fussspuren",
+        "layer": 1.33,
+        "at": {
+          "x": 44,
+          "y": 172,
+          "s": 0.4069
+        },
+        "lw": 1.6
+      },
+      {
+        "id": "dl_fussspuren-2",
+        "objekt": "dl_fussspuren",
+        "layer": 1.39,
+        "at": {
+          "x": 140,
+          "y": 196,
+          "s": 0.4524
+        },
+        "lw": 1.6,
+        "p": {
+          "v": 1
+        }
+      },
+      {
+        "id": "dl_eier-2",
+        "objekt": "dl_eier",
+        "layer": 1.59,
+        "at": {
+          "x": 20,
+          "y": 178,
+          "s": 0.2554
+        },
+        "lw": 1.94
+      },
+      {
+        "id": "dl_eier-3",
+        "objekt": "dl_eier",
+        "layer": 1.62,
+        "at": {
+          "x": 152,
+          "y": 186,
+          "s": 0.1985
+        },
+        "lw": 2.49,
+        "p": {
+          "v": 1
+        }
+      },
+      {
+        "id": "dino_knochen-1",
+        "objekt": "dino_knochen",
+        "layer": 1.6,
+        "at": {
+          "x": 204,
+          "y": 181,
+          "s": 0.1818
+        },
+        "lw": 2.72
+      },
+      {
+        "id": "dino_fussabdruck-1",
+        "objekt": "dino_fussabdruck",
+        "layer": 1,
+        "at": {
+          "x": 224,
+          "y": 176,
+          "s": 0.1613
+        },
+        "lw": 3.07
+      },
+      {
+        "id": "pilz-3",
+        "objekt": "pilz",
+        "layer": 1.59,
+        "at": {
+          "x": 104,
+          "y": 176,
+          "s": 0.1636
+        },
+        "lw": 3.03
+      },
+      {
+        "id": "pilz-4",
+        "objekt": "pilz",
+        "layer": 1.59,
+        "at": {
+          "x": 111,
+          "y": 178,
+          "s": 0.1091
+        },
+        "lw": 4.54
+      },
+      {
+        "id": "felsen-5",
+        "objekt": "felsen",
+        "layer": 1.57,
+        "at": {
+          "x": 146,
+          "y": 172,
+          "s": 0.169
+        },
+        "lw": 2.93
+      },
+      {
+        "id": "farn-3",
+        "objekt": "farn",
+        "layer": 1.58,
+        "at": {
+          "x": 112,
+          "y": 173,
+          "s": 0.1915
+        },
+        "lw": 2.59
+      },
+      {
+        "id": "farn-4",
+        "objekt": "farn",
+        "layer": 1.8,
+        "at": {
+          "x": 4,
+          "y": 208,
+          "s": 0.2128
+        },
+        "lw": 2.33
+      },
+      {
+        "id": "dl_baumfarn-2",
+        "objekt": "dl_baumfarn",
+        "layer": 1.66,
+        "at": {
+          "x": 146,
+          "y": 199,
+          "s": 0.2169
+        },
+        "lw": 2.28
+      },
+      {
+        "id": "farn-5",
+        "objekt": "farn",
+        "layer": 1.65,
+        "at": {
+          "x": 82,
+          "y": 196,
+          "s": 0.1596
+        },
+        "lw": 3.1
+      },
+      {
+        "id": "pilz-5",
+        "objekt": "pilz",
+        "layer": 1.6,
+        "at": {
+          "x": 214,
+          "y": 180,
+          "s": 0.1455
+        },
+        "lw": 3.4
+      },
+      {
+        "id": "pilz-6",
+        "objekt": "pilz",
+        "layer": 1.61,
+        "at": {
+          "x": 220,
+          "y": 182,
+          "s": 0.1091
+        },
+        "lw": 4.54
+      },
+      {
+        "id": "dino_schachtelhalm-2",
+        "objekt": "dino_schachtelhalm",
+        "layer": 1.59,
+        "at": {
+          "x": 250,
+          "y": 176,
+          "s": 0.2059
+        },
+        "lw": 2.4
+      },
+      {
+        "id": "dl_eier-4",
+        "objekt": "dl_eier",
+        "layer": 1.6,
+        "at": {
+          "x": 228,
+          "y": 180,
+          "s": 0.1449
+        },
+        "lw": 3.42
+      },
+      {
+        "id": "felsen-6",
+        "objekt": "felsen",
+        "layer": 1.6,
+        "at": {
+          "x": 96,
+          "y": 180,
+          "s": 0.1268
+        },
+        "lw": 3.91
+      }
+    ],
+    "texte": []
+  }
+}

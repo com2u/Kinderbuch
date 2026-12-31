@@ -1,0 +1,1274 @@
+{
+  "schema_version": 1,
+  "id": "erdinneres",
+  "titel": "Reise zum Mittelpunkt der Erde",
+  "genre": "abenteuer",
+  "steckbrief": {
+    "anlass": "Lernen: Erdschichten, Fossilien, Höhlen, Kristalle, Vulkan, Aufbau der Erde",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A), sitzt im Bullauge des Bohrwagens"
+    ],
+    "platzhalterText": [
+      "{kind.name} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar (im Bullauge)"
+    ],
+    "refrain": "Bohr, bohr, bohr – was steckt wohl tief im Boden vor?",
+    "erzaehlform": "Er/Sie-Form im Präsens; „Was wäre, wenn …?“-Gedankenspiel; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz).",
+    "musik": "tiefes Brummen, Bohrgeräusch, Tropfen, Knistern, am Ende Vogelzwitschern"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Der Bohrwagen startet",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e1",
+        "hintergrund": "bg_erdschichten",
+        "animation": "Der Bohrwagen rollt auf der Wiese nach rechts (Bohrer vorn = rechts, ohne Spiegelung); die Rundumleuchte blinkt, die Sonne steigt langsam nach rechts oben.",
+        "ton": "Motorbrummen, Vogelzwitschern, leises Piepen der Leuchte",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_erdschichten",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 0.5,
+            "start": {
+              "x": 236,
+              "y": 86,
+              "s": 0.8
+            },
+            "end": {
+              "x": 256,
+              "y": 72,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "wolke",
+            "objekt": "wolke",
+            "layer": 0.6,
+            "at": {
+              "x": 150,
+              "y": 96,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "baum",
+            "objekt": "baum",
+            "layer": 1,
+            "at": {
+              "x": 270,
+              "y": 120,
+              "s": 0.58
+            }
+          },
+          {
+            "id": "fels",
+            "objekt": "felsen",
+            "layer": 1,
+            "at": {
+              "x": 214,
+              "y": 121,
+              "s": 0.34
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 44,
+              "y": 121,
+              "s": 0.6,
+              "r": 0
+            },
+            "end": {
+              "x": 116,
+              "y": 121,
+              "s": 0.6,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 39.2,
+              "y": 110.2,
+              "s": 0.12,
+              "r": 0
+            },
+            "end": {
+              "x": 111.2,
+              "y": 110.2,
+              "s": 0.12,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 44,
+              "y": 121,
+              "s": 0.6,
+              "r": 0
+            },
+            "end": {
+              "x": 116,
+              "y": 121,
+              "s": 0.6,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "{kind.name} sitzt in einem Bohrwagen mit einem großen Bohrer. Heute geht es in die Erde hinein! Aber das ist nur ein Spiel: So tief kann niemand fahren.",
+              "6-8": "Was wäre, wenn man mitten in die Erde fahren könnte? {kind.name} sitzt in einem Bohrwagen mit Spiralbohrer, Raupenketten und Lampe. Von der Wiese aus geht es heute immer tiefer hinab. Das ist ein Gedankenspiel, denn in Wirklichkeit kann kein Mensch bis zum Mittelpunkt der Erde fahren. Bohr, bohr, bohr – was steckt wohl tief im Boden vor?"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Bis zum Mittelpunkt der Erde sind es etwa 6400 Kilometer – ungefähr so weit wie von Berlin nach New York."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Schicht für Schicht",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e2",
+        "hintergrund": "bg_erdschichten",
+        "animation": "Der Bohrwagen bohrt sich schräg nach rechts unten durch Erde, Lehm, Sand und Fels (Nase zeigt in Fahrtrichtung: im Uhrzeigersinn gedreht, ohne Spiegelung).",
+        "ton": "Bohren, Knirschen, Steine rieseln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_erdschichten",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 0.5,
+            "at": {
+              "x": 258,
+              "y": 80,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "baum",
+            "objekt": "baum",
+            "layer": 1,
+            "at": {
+              "x": 26,
+              "y": 120,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 70,
+              "y": 128,
+              "s": 0.7,
+              "r": 21
+            },
+            "end": {
+              "x": 186,
+              "y": 178,
+              "s": 0.7,
+              "r": 21
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 69.29,
+              "y": 114.23,
+              "s": 0.14,
+              "r": 21
+            },
+            "end": {
+              "x": 185.29,
+              "y": 164.23,
+              "s": 0.14,
+              "r": 21
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 70,
+              "y": 128,
+              "s": 0.7,
+              "r": 21
+            },
+            "end": {
+              "x": 186,
+              "y": 178,
+              "s": 0.7,
+              "r": 21
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Bohrer dreht sich und schiebt sich in den Boden. Oben ist die Erde weich und dunkel. Weiter unten kommen Sand, Lehm und harter Fels.",
+              "6-8": "Der Bohrer dreht sich und schiebt sich schräg nach unten. Ganz oben liegt dunkle, lockere Erde, in der Pflanzen wachsen. Darunter kommen Lehm und Sand, und noch tiefer liegt harter Fels. Die Schichten liegen übereinander wie bei einer Torte. Bohr, bohr, bohr!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Boden besteht aus Schichten: oben lockere Erde, darunter Sand und Lehm, ganz unten fester Fels."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Fossilien im Fels",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e3",
+        "hintergrund": "bg_felswand",
+        "animation": "Der Bohrwagen fährt im waagerechten Gang nach rechts an der Felswand vorbei; der Lichtkegel streift die Fossilien.",
+        "ton": "Brummen, leises Klirren, Staunen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_felswand",
+            "layer": 0
+          },
+          {
+            "id": "fisch",
+            "objekt": "fossil_im_fels",
+            "p": {
+              "art": "fisch"
+            },
+            "layer": 1,
+            "at": {
+              "x": 238,
+              "y": 100,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "ammonit",
+            "objekt": "fossil_im_fels",
+            "p": {
+              "art": "ammonit"
+            },
+            "layer": 1,
+            "at": {
+              "x": 142,
+              "y": 126,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "trilobit",
+            "objekt": "fossil_im_fels",
+            "p": {
+              "art": "trilobit"
+            },
+            "layer": 1,
+            "at": {
+              "x": 78,
+              "y": 140,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 28,
+              "y": 196,
+              "s": 0.7,
+              "r": 0
+            },
+            "end": {
+              "x": 118,
+              "y": 196,
+              "s": 0.7,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 22.4,
+              "y": 183.4,
+              "s": 0.14,
+              "r": 0
+            },
+            "end": {
+              "x": 112.4,
+              "y": 183.4,
+              "s": 0.14,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 28,
+              "y": 196,
+              "s": 0.7,
+              "r": 0
+            },
+            "end": {
+              "x": 118,
+              "y": 196,
+              "s": 0.7,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Im Fels stecken Abdrücke von Tieren, die vor langer, langer Zeit gelebt haben: ein Fisch, ein Ammonit und ein Trilobit. Man nennt sie Fossilien.",
+              "6-8": "Plötzlich glitzert etwas im Licht der Lampe: Im Fels stecken Abdrücke von Tieren! Ein Fisch, ein Ammonit mit seiner Spiralschale und ein Trilobit, ein Verwandter der Krebse. Alle drei sind vor sehr langer Zeit gestorben und im Lauf der Zeit zu Stein geworden. Solche Spuren heißen Fossilien. Die ältesten liegen ganz unten."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Fossilien sind versteinerte Spuren von Lebewesen. Je tiefer die Schicht, desto älter sind sie meist."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Die Tropfsteinhöhle",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e4",
+        "hintergrund": "bg_tropfsteinhoehle",
+        "animation": "Der Bohrwagen rollt nach rechts in die Höhle; von den Stalaktiten fallen Tropfen nach unten.",
+        "ton": "Plopp, plopp, Echo, leises Brummen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_tropfsteinhoehle",
+            "layer": 0
+          },
+          {
+            "id": "stalagmit1",
+            "objekt": "stalagmit",
+            "p": {
+              "h": 46
+            },
+            "layer": 0.8,
+            "at": {
+              "x": 120,
+              "y": 183,
+              "s": 1
+            }
+          },
+          {
+            "id": "stalagmit2",
+            "objekt": "stalagmit",
+            "p": {
+              "h": 58
+            },
+            "layer": 0.8,
+            "at": {
+              "x": 150,
+              "y": 185,
+              "s": 1
+            }
+          },
+          {
+            "id": "stalagmit3",
+            "objekt": "stalagmit",
+            "p": {
+              "h": 40
+            },
+            "layer": 0.8,
+            "at": {
+              "x": 287,
+              "y": 187,
+              "s": 1
+            }
+          },
+          {
+            "id": "saeule",
+            "objekt": "tropfsteinsaeule",
+            "p": {
+              "h": 196
+            },
+            "layer": 0.9,
+            "at": {
+              "x": 226,
+              "y": 186,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "stalaktit0",
+            "objekt": "stalaktit",
+            "p": {
+              "l": 84,
+              "tropfen": false
+            },
+            "layer": 0.7,
+            "at": {
+              "x": 44,
+              "y": 30,
+              "s": 1
+            }
+          },
+          {
+            "id": "stalaktit1",
+            "objekt": "stalaktit",
+            "p": {
+              "l": 70,
+              "tropfen": false
+            },
+            "layer": 0.7,
+            "at": {
+              "x": 104,
+              "y": 32,
+              "s": 1
+            }
+          },
+          {
+            "id": "stalaktit2",
+            "objekt": "stalaktit",
+            "p": {
+              "l": 64
+            },
+            "layer": 0.7,
+            "at": {
+              "x": 142,
+              "y": 34,
+              "s": 1
+            }
+          },
+          {
+            "id": "stalaktit3",
+            "objekt": "stalaktit",
+            "p": {
+              "n": 3,
+              "l": 50
+            },
+            "layer": 0.7,
+            "at": {
+              "x": 266,
+              "y": 36,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "fledermaus",
+            "objekt": "hoehlen_fledermaus",
+            "layer": 0.9,
+            "at": {
+              "x": 176,
+              "y": 55,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 30,
+              "y": 192,
+              "s": 0.68,
+              "r": 0
+            },
+            "end": {
+              "x": 86,
+              "y": 192,
+              "s": 0.68,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 24.56,
+              "y": 179.76,
+              "s": 0.136,
+              "r": 0
+            },
+            "end": {
+              "x": 80.56,
+              "y": 179.76,
+              "s": 0.136,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 30,
+              "y": 192,
+              "s": 0.68,
+              "r": 0
+            },
+            "end": {
+              "x": 86,
+              "y": 192,
+              "s": 0.68,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Plopp, plopp! In der Höhle tropft Wasser von der Decke. Von oben hängen Steinzapfen, von unten wachsen welche hoch. Eine Fledermaus schläft kopfüber.",
+              "6-8": "Der Bohrwagen rollt in eine riesige Höhle. Plopp, plopp, plopp – überall tropft Wasser. Von der Decke hängen Zapfen aus Stein: Stalaktiten. Vom Boden wachsen Stalagmiten nach oben. Treffen sich beide, entsteht eine Säule. Stalaktiten hängen, Stalagmiten stehen. Hoch oben schläft eine Fledermaus, den Kopf nach unten."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Tropfsteine wachsen sehr langsam: etwa 1 Zentimeter in 100 Jahren."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Kristalle und Edelsteine",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e5",
+        "hintergrund": "bg_kristallhoehle",
+        "animation": "Der Bohrwagen rollt langsam nach rechts; die drei geschliffenen Edelsteine auf dem Felsvorsprung blenden funkelnd ein.",
+        "ton": "Glitzern, helles Klingeln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_kristallhoehle",
+            "layer": 0
+          },
+          {
+            "id": "kristall_klar",
+            "objekt": "kristall",
+            "p": {
+              "gruppe": 5,
+              "farbe": "#cfe9f5"
+            },
+            "layer": 1,
+            "at": {
+              "x": 116,
+              "y": 184,
+              "s": 1
+            }
+          },
+          {
+            "id": "druse",
+            "objekt": "druse",
+            "layer": 1.1,
+            "at": {
+              "x": 172,
+              "y": 186,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "pyrit",
+            "objekt": "pyrit",
+            "layer": 1.2,
+            "at": {
+              "x": 224,
+              "y": 154,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "gem1",
+            "objekt": "edelstein",
+            "p": {
+              "farbe": "#e63946"
+            },
+            "layer": 1.3,
+            "start": {
+              "x": 248,
+              "y": 155,
+              "s": 0.8,
+              "o": 0
+            },
+            "end": {
+              "x": 248,
+              "y": 155,
+              "s": 1,
+              "o": 1
+            }
+          },
+          {
+            "id": "gem2",
+            "objekt": "edelstein",
+            "p": {
+              "farbe": "#2e86de"
+            },
+            "layer": 1.3,
+            "start": {
+              "x": 269,
+              "y": 155,
+              "s": 0.8,
+              "o": 0
+            },
+            "end": {
+              "x": 269,
+              "y": 155,
+              "s": 1,
+              "o": 1
+            }
+          },
+          {
+            "id": "gem3",
+            "objekt": "edelstein",
+            "p": {
+              "farbe": "#2fbf71"
+            },
+            "layer": 1.3,
+            "start": {
+              "x": 290,
+              "y": 155,
+              "s": 0.8,
+              "o": 0
+            },
+            "end": {
+              "x": 290,
+              "y": 155,
+              "s": 1,
+              "o": 1
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 26,
+              "y": 198,
+              "s": 0.7,
+              "r": 0
+            },
+            "end": {
+              "x": 50,
+              "y": 198,
+              "s": 0.7,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 20.4,
+              "y": 185.4,
+              "s": 0.14,
+              "r": 0
+            },
+            "end": {
+              "x": 44.4,
+              "y": 185.4,
+              "s": 0.14,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 26,
+              "y": 198,
+              "s": 0.7,
+              "r": 0
+            },
+            "end": {
+              "x": 50,
+              "y": 198,
+              "s": 0.7,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Wie das funkelt! Hier wachsen Kristalle in allen Farben. Menschen schleifen manche Steine glatt. Dann sind es Edelsteine.",
+              "6-8": "Die Höhle funkelt in allen Farben. Klare Bergkristalle ragen aus dem Fels, in einer Druse leuchtet lila Amethyst, und goldgelb schimmert Pyrit. Kristalle wachsen sehr langsam, wenn Wasser mit gelösten Mineralien oder heißes Gestein abkühlt. Manche besonders schöne Steine schleifen Menschen mit viel Geduld zu Edelsteinen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Kristalle haben glatte Flächen und gerade Kanten. Pyrit glänzt wie Gold, ist aber nur „Katzengold“."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Heiße Quelle und Geysir",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e6",
+        "hintergrund": "bg_geysirfeld",
+        "animation": "Der Bohrwagen fährt in sicherem Abstand nach rechts; Dampf steigt nach oben, das Wasser im Rohr unter dem Geysir drückt nach oben.",
+        "ton": "Blubbern, Zischen, Fontäne",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_geysirfeld",
+            "layer": 0
+          },
+          {
+            "id": "fels1",
+            "objekt": "felsen",
+            "layer": 1,
+            "at": {
+              "x": 116,
+              "y": 116,
+              "s": 0.34
+            }
+          },
+          {
+            "id": "fels2",
+            "objekt": "felsen",
+            "layer": 1,
+            "at": {
+              "x": 288,
+              "y": 116,
+              "s": 0.3
+            }
+          },
+          {
+            "id": "quelle",
+            "objekt": "heisse_quelle",
+            "layer": 1.2,
+            "at": {
+              "x": 246,
+              "y": 114,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "geysir",
+            "objekt": "geysir",
+            "layer": 1.1,
+            "at": {
+              "x": 166,
+              "y": 114,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 30,
+              "y": 116,
+              "s": 0.5,
+              "r": 0
+            },
+            "end": {
+              "x": 70,
+              "y": 116,
+              "s": 0.5,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 26,
+              "y": 107,
+              "s": 0.1,
+              "r": 0
+            },
+            "end": {
+              "x": 66,
+              "y": 107,
+              "s": 0.1,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 30,
+              "y": 116,
+              "s": 0.5,
+              "r": 0
+            },
+            "end": {
+              "x": 70,
+              "y": 116,
+              "s": 0.5,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 126,
+            "text": {
+              "4-5": "Hier unten wird es warm. Eine heiße Quelle blubbert und dampft. Der Geysir spritzt heißes Wasser hoch in die Luft!",
+              "6-8": "Je tiefer {kind.name} kommt, desto wärmer wird es. Unten liegt heißes Gestein, das Wasser in der Erde aufheizt. Eine heiße Quelle dampft ruhig vor sich hin. Beim Geysir staut sich das heiße Wasser, bis der Druck so groß ist, dass eine Fontäne aus Wasser und Dampf in die Höhe schießt. Das Wasser ist viel zu heiß zum Baden!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 200,
+            "y": 12,
+            "w": 88,
+            "text": "Je tiefer man in die Erde kommt, desto heißer wird es. Ein Geysir spritzt heißes Wasser und Dampf nach oben."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Der Vulkan von innen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e7",
+        "hintergrund": "bg_vulkanland",
+        "animation": "Der Bohrwagen hält in sicherem Abstand (fährt nach rechts, ohne Spiegelung); im Vulkan steigen Magma-Blasen im Schlot nach oben, Lava fließt den Hang hinab, Rauch steigt auf.",
+        "ton": "Grollen, Blubbern, Zischen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_vulkanland",
+            "layer": 0
+          },
+          {
+            "id": "vulkan",
+            "objekt": "vulkan_schnitt",
+            "layer": 1,
+            "at": {
+              "x": 214,
+              "y": 200,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "fels",
+            "objekt": "felsen",
+            "layer": 1,
+            "at": {
+              "x": 128,
+              "y": 186,
+              "s": 0.3
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 16,
+              "y": 196,
+              "s": 0.62,
+              "r": 0
+            },
+            "end": {
+              "x": 46,
+              "y": 196,
+              "s": 0.62,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 11.04,
+              "y": 184.84,
+              "s": 0.124,
+              "r": 0
+            },
+            "end": {
+              "x": 41.04,
+              "y": 184.84,
+              "s": 0.124,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 16,
+              "y": 196,
+              "s": 0.62,
+              "r": 0
+            },
+            "end": {
+              "x": 46,
+              "y": 196,
+              "s": 0.62,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Tief im Berg ist es glühend heiß. Dort sammelt sich flüssiges Gestein: Magma. Es steigt nach oben und kommt aus dem Vulkan heraus.",
+              "6-8": "Wie bei einem aufgeschnittenen Kuchen schaut {kind.name} in den Vulkan hinein. Tief unten sammelt sich geschmolzenes Gestein in der Magmakammer. Das Magma ist leichter als das feste Gestein um es herum und steigt durch den Schlot nach oben. Bricht der Vulkan aus, fließt es als Lava den Berg hinab. Der Bohrwagen hält zum Glück weit weg an."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Unter der Erde heißt das flüssige Gestein Magma, an der Oberfläche heißt es Lava."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Mantel und Kern",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e8",
+        "hintergrund": "bg_erdkern",
+        "animation": "Die aufgeschnittene Erdkugel wächst sanft ein; der Bohrwagen parkt (keine Fahrt).",
+        "ton": "Tiefes Summen, funkelndes Glöckchen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_erdkern",
+            "layer": 0
+          },
+          {
+            "id": "erde",
+            "objekt": "erdkugel_schnitt",
+            "p": {
+              "ausschnitt": "viertel"
+            },
+            "layer": 1,
+            "start": {
+              "x": 220,
+              "y": 196,
+              "s": 0.94
+            },
+            "end": {
+              "x": 220,
+              "y": 196,
+              "s": 1
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "at": {
+              "x": 66,
+              "y": 194,
+              "s": 0.62,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "slot": "Avatar · kind",
+            "at": {
+              "x": 61.04,
+              "y": 182.84,
+              "s": 0.124,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "at": {
+              "x": 66,
+              "y": 194,
+              "s": 0.62,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Erde ist innen wie ein Apfel: Schale, Fruchtfleisch und Kern. Der Kern ist so heiß wie die Oberfläche der Sonne. Dorthin kann niemand fahren.",
+              "6-8": "So sieht die Erde aufgeschnitten aus, ähnlich wie ein Apfel. Ganz außen liegt die Kruste, auf der wir leben: nur etwa 5 bis 70 Kilometer dick. Darunter kommt der dicke, heiße Mantel aus zähem Gestein. Dann folgt der äußere Kern aus flüssigem Eisen und Nickel, und ganz innen ruht der feste innere Kern, etwa 5000 bis 6000 Grad heiß. Das ist so heiß wie die Oberfläche der Sonne! Das tiefste Bohrloch der Welt ist nur etwa 12 Kilometer tief. Bis zum Kern kommt kein Bohrwagen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Erde hat vier Schichten: Kruste, Mantel, äußerer Kern und innerer Kern. Die Kruste ist im Vergleich so dünn wie die Schale eines Apfels."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Zurück an die Oberfläche",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e9",
+        "hintergrund": "bg_erdschichten",
+        "animation": "Der Bohrwagen bohrt sich schräg nach rechts oben durch die Schichten zurück zur Wiese (Nase nach oben: gegen den Uhrzeigersinn gedreht, ohne Spiegelung) und richtet sich am Ende waagerecht aus.",
+        "ton": "Bohren, Brummen, am Ende Vogelzwitschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_erdschichten",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 0.5,
+            "at": {
+              "x": 122,
+              "y": 92,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "baum",
+            "objekt": "baum",
+            "layer": 1,
+            "at": {
+              "x": 30,
+              "y": 120,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "w_innen",
+            "objekt": "bohrwagen_innen",
+            "layer": 1.5,
+            "start": {
+              "x": 62,
+              "y": 188,
+              "s": 0.7,
+              "r": -26
+            },
+            "end": {
+              "x": 206,
+              "y": 123,
+              "s": 0.7,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_kind",
+            "objekt": "kind",
+            "layer": 1.51,
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "slot": "Avatar · kind",
+            "start": {
+              "x": 51.44,
+              "y": 179.13,
+              "s": 0.14,
+              "r": -26
+            },
+            "end": {
+              "x": 200.4,
+              "y": 110.4,
+              "s": 0.14,
+              "r": 0
+            }
+          },
+          {
+            "id": "w_wagen",
+            "objekt": "bohrwagen",
+            "layer": 1.52,
+            "start": {
+              "x": 62,
+              "y": 188,
+              "s": 0.7,
+              "r": -26
+            },
+            "end": {
+              "x": 206,
+              "y": 123,
+              "s": 0.7,
+              "r": 0
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Bohrwagen fährt zurück nach oben. Da ist die Wiese und die Sonne! {kind.name} hat heute viel gesehen. Unter unseren Füßen steckt eine ganze Welt. Bohr, bohr, bohr – das war toll!",
+              "6-8": "Der Bohrwagen kehrt um und bohrt sich nach oben, vorbei an Fels, Höhlen und Quellen. Endlich scheint wieder die Sonne! {kind.name} weiß jetzt: Unter der Wiese steckt eine ganze Welt. Bis zum Mittelpunkt der Erde kann niemand fahren, aber Forscher können vieles herausfinden. Bohr, bohr, bohr – was steckt wohl tief im Boden vor? Jetzt weißt du es!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Forscher wissen vom Erdinneren durch Bohrungen, durch Vulkangestein und durch Erdbebenwellen, die durch die ganze Erde laufen."
+          }
+        ]
+      }
+    }
+  ]
+}

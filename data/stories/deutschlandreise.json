@@ -1,0 +1,1070 @@
+{
+  "schema_version": 1,
+  "id": "deutschlandreise",
+  "titel": "Reise durch Deutschland",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Neugier / Urlaub / Geschenk",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "abspielen",
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "haustier: Reisebegleiter, Standard Hund; austauschbar oder KI-Grafik"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname}, {kind.name_gen} + Pronomenformen",
+      "{wohnort}: Start und Ziel der Reise",
+      "{haustier.name}, {haustier.laut}"
+    ],
+    "platzhalterBild": [
+      "haustier.{art}",
+      "Wohnort-Markierung auf der Karte (Geo-Position aus Ortsliste)",
+      "Lieblingsfarbe: Rucksack, Haus-Markierung",
+      "Stempel: leuchtturm, schiff, dom, schloss (Sammelobjekte)"
+    ],
+    "refrain": "Tschu-tschu, und weiter geht’s!",
+    "erzaehlform": "Er/Sie-Form im Präsens; Refrain auf Titel, Karte und Heimfahrt; jede Station gleich aufgebaut (Ort – Staunen – Stempel)",
+    "musik": "Fröhliches Reiselied mit Zug-Rhythmus (vorproduziert); Seite 8–9 ruhige Nachtversion"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Titel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d1",
+        "hintergrund": "Landschaft am Tag (bg_land): Himmel, Hügel, Gleise",
+        "animation": "Der Zug fährt von links ins Bild bis hinter das Kind.",
+        "ton": "Zugpfeife, Musik-Intro",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 0.5,
+            "at": {
+              "x": 262,
+              "y": 36,
+              "s": 1
+            }
+          },
+          {
+            "id": "wolke",
+            "objekt": "wolke",
+            "layer": 0.5,
+            "start": {
+              "x": 60,
+              "y": 70,
+              "s": 0.8
+            },
+            "end": {
+              "x": 80,
+              "y": 70,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "zug",
+            "objekt": "zug",
+            "layer": 1,
+            "start": {
+              "x": -90,
+              "y": 179,
+              "s": 1.4
+            },
+            "end": {
+              "x": 196,
+              "y": 179,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 84,
+              "y": 200,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "at": {
+              "x": 118,
+              "y": 202,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "titel",
+            "x": 22,
+            "y": 20,
+            "w": 253,
+            "text": "{kind.name_gen} Reise durch Deutschland"
+          },
+          {
+            "typ": "untertitel",
+            "x": 58,
+            "y": 52,
+            "w": 181,
+            "text": "Tschu-tschu, und weiter geht’s!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Zuhause in {wohnort}",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d2",
+        "hintergrund": "Kinderzimmer am Morgen (bg_zimmer)",
+        "animation": "Die Landkarte wandert aus der Hand in den Rucksack. Das Haustier kommt angelaufen.",
+        "ton": "Reißverschluss, Hecheln oder Laut des Haustiers",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 104,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "rucksack",
+            "objekt": "rucksack",
+            "layer": 2,
+            "at": {
+              "x": 162,
+              "y": 203,
+              "s": 1.25
+            },
+            "slot": "Farbe · Rucksack ({farbe})"
+          },
+          {
+            "id": "karte",
+            "objekt": "kartenrolle",
+            "layer": 2.1,
+            "start": {
+              "x": 124,
+              "y": 150,
+              "s": 1.3,
+              "r": -20
+            },
+            "end": {
+              "x": 162,
+              "y": 170,
+              "s": 0.8,
+              "r": 60,
+              "o": 0
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "start": {
+              "x": 262,
+              "y": 204,
+              "s": 1
+            },
+            "end": {
+              "x": 212,
+              "y": 204,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 175,
+            "text": {
+              "4-5": "Das ist {kind.name}. {kind.Er_sie} wohnt in {wohnort}. Heute packt {kind.er_sie} {kind.seinen_ihren} Rucksack, denn es geht auf große Reise!",
+              "6-8": "Das ist {kind.name}, aber alle nennen {kind.ihn_sie} {kind.spitzname}. {kind.Er_sie} wohnt in {wohnort}. Heute packt {kind.er_sie} {kind.seinen_ihren} Rucksack: eine Brotdose, eine Taschenlampe und das Wichtigste von allem – die Landkarte!"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 10,
+            "y": 92,
+            "w": 80,
+            "h": 28,
+            "tail": [
+              96,
+              138
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Komm mit, {haustier.name}! Wir reisen durch ganz Deutschland!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Die Reiseroute",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d3",
+        "hintergrund": "Deutschlandkarte (bg_karte): Papier, Nord- und Ostsee, Umriss, Kompass",
+        "animation": "Der kleine Zug fährt vom Wohnort bis zur Nordsee. Im Video kann diese Karte vor jeder Station kurz wiederkommen und den Zug ein Stück weiterfahren lassen.",
+        "ton": "Zug-Rhythmus, Refrain gesungen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_karte",
+            "layer": 0
+          },
+          {
+            "id": "route",
+            "objekt": "route",
+            "layer": 1,
+            "slot": "Bild · Wohnort-Markierung"
+          },
+          {
+            "id": "icon_nordsee",
+            "objekt": "ortsicon",
+            "p": {
+              "icon": "leuchtturm"
+            },
+            "layer": 2,
+            "at": {
+              "geo": "nordsee",
+              "dx": -8,
+              "dy": -3
+            }
+          },
+          {
+            "id": "icon_hamburg",
+            "objekt": "ortsicon",
+            "p": {
+              "icon": "schiff"
+            },
+            "layer": 2,
+            "at": {
+              "geo": "hamburg",
+              "dx": 14,
+              "dy": -3
+            }
+          },
+          {
+            "id": "icon_koeln",
+            "objekt": "ortsicon",
+            "p": {
+              "icon": "dom"
+            },
+            "layer": 2,
+            "at": {
+              "geo": "koeln",
+              "dx": -10,
+              "dy": -3
+            }
+          },
+          {
+            "id": "icon_schloss",
+            "objekt": "ortsicon",
+            "p": {
+              "icon": "schloss"
+            },
+            "layer": 2,
+            "at": {
+              "geo": "schloss",
+              "dx": 12,
+              "dy": -3
+            }
+          },
+          {
+            "id": "minizug",
+            "objekt": "zug",
+            "layer": 3,
+            "start": {
+              "geo": "$wohnort",
+              "dy": -1,
+              "s": 0.32
+            },
+            "end": {
+              "geo": "nordsee",
+              "dy": -1,
+              "s": 0.32
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 10,
+            "y": 16,
+            "w": 82,
+            "text": {
+              "4-5": "Auf der Karte zeigt {kind.name} die Reise: erst ans Meer, dann in große Städte und zum Schluss in die Berge. Tschu-tschu, und weiter geht’s!",
+              "6-8": "{kind.name} breitet die Karte aus. Der rote Weg führt von {wohnort} hoch in den Norden ans Meer, dann nach Hamburg und Köln und ganz zum Schluss in die Berge im Süden. Tschu-tschu, und weiter geht’s!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Am Meer",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d4",
+        "hintergrund": "Nordseeküste (bg_kueste): Himmel, Meer mit Wellen, Strand, Dünengras",
+        "animation": "Das Haustier rennt am Strand entlang, das Boot treibt weiter, die Möwen fliegen. Am Ende erscheint der Stempel „Leuchtturm“.",
+        "ton": "Meeresrauschen, Möwen, Laut des Haustiers",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_kueste",
+            "layer": 0
+          },
+          {
+            "id": "boot",
+            "objekt": "boot",
+            "layer": 1,
+            "start": {
+              "x": 70,
+              "y": 122,
+              "s": 0.8
+            },
+            "end": {
+              "x": 110,
+              "y": 122,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "moewen",
+            "objekt": "moewen",
+            "layer": 1,
+            "start": {
+              "x": 130,
+              "y": 52
+            },
+            "end": {
+              "x": 168,
+              "y": 40
+            }
+          },
+          {
+            "id": "leuchtturm",
+            "objekt": "leuchtturm",
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 176,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 110,
+              "y": 200,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "start": {
+              "x": 28,
+              "y": 203,
+              "s": 1
+            },
+            "end": {
+              "x": 158,
+              "y": 203,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "stempel",
+            "objekt": "stempel",
+            "p": {
+              "icon": "leuchtturm"
+            },
+            "layer": 4,
+            "start": {
+              "x": 272,
+              "y": 26,
+              "s": 0.2,
+              "o": 0
+            },
+            "end": {
+              "x": 272,
+              "y": 26,
+              "s": 1.3,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Ganz oben im Norden rauscht das Meer. Der rot-weiße Leuchtturm ist so hoch, dass {kind.name} staunt.",
+              "6-8": "Ganz oben im Norden rauscht die Nordsee. Der Wind riecht nach Salz, und die Möwen kreischen. Der rot-weiße Leuchtturm ist so hoch, dass {kind.name} den Kopf ganz weit in den Nacken legen muss."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 150,
+            "y": 136,
+            "w": 46,
+            "h": 15,
+            "tail": [
+              172,
+              180
+            ],
+            "zeigen": "ende",
+            "sprecher": "haustier",
+            "text": "{haustier.laut}"
+          },
+          {
+            "typ": "wissen",
+            "x": 12,
+            "y": 66,
+            "w": 100,
+            "text": "Jeder Leuchtturm blinkt in seinem eigenen Rhythmus. So wissen Seeleute nachts genau, wo sie sind."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Im Hamburger Hafen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d5",
+        "hintergrund": "Hafen (bg_hafen): Kräne, Container, Wasser, Kai",
+        "animation": "Das Containerschiff fährt von rechts ins Bild. Am Ende: „Tuuut!“ und der Stempel „Schiff“.",
+        "ton": "Schiffshorn, Hafenlärm",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_hafen",
+            "layer": 0
+          },
+          {
+            "id": "schiff",
+            "objekt": "schiff",
+            "layer": 1,
+            "start": {
+              "x": 390,
+              "y": 152,
+              "s": 1.2
+            },
+            "end": {
+              "x": 190,
+              "y": 152,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 66,
+              "y": 200,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "at": {
+              "x": 102,
+              "y": 202,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "stempel",
+            "objekt": "stempel",
+            "p": {
+              "icon": "schiff"
+            },
+            "layer": 4,
+            "start": {
+              "x": 272,
+              "y": 26,
+              "s": 0.2,
+              "o": 0
+            },
+            "end": {
+              "x": 272,
+              "y": 26,
+              "s": 1.3,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "In Hamburg sind die Schiffe so groß wie Häuser. Das Schiff ruft: Tuuut! Und {kind.name} winkt dem Kapitän.",
+              "6-8": "Weiter geht es nach Hamburg. Im Hafen stapeln riesige Kräne bunte Container auf die Schiffe. Ein Schiff, so groß wie ein Hochhaus, fährt ganz langsam vorbei. {kind.name} winkt dem Kapitän, und das Schiff antwortet: Tuuut!"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 206,
+            "y": 56,
+            "w": 46,
+            "h": 15,
+            "tail": [
+              236,
+              100
+            ],
+            "zeigen": "ende",
+            "sprecher": "schiff",
+            "text": "Tuuut!"
+          },
+          {
+            "typ": "wissen",
+            "x": 12,
+            "y": 68,
+            "w": 100,
+            "text": "Die größten Containerschiffe sind fast so lang wie vier Fußballfelder hintereinander."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Der Dom in Köln",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d6",
+        "hintergrund": "Stadtplatz (bg_platz): bunte Häuser, Pflaster",
+        "animation": "Die Kamera neigt sich nach oben: Der Dom wird größer und rutscht nach unten. Das Kind staunt. Am Ende kommt der Stempel „Dom“.",
+        "ton": "Glockenläuten",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "dom",
+            "objekt": "dom",
+            "layer": 1,
+            "start": {
+              "x": 182,
+              "y": 188,
+              "s": 0.95
+            },
+            "end": {
+              "x": 182,
+              "y": 206,
+              "s": 1.08
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 76,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "at": {
+              "x": 110,
+              "y": 204,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "stempel",
+            "objekt": "stempel",
+            "p": {
+              "icon": "dom"
+            },
+            "layer": 4,
+            "start": {
+              "x": 272,
+              "y": 26,
+              "s": 0.2,
+              "o": 0
+            },
+            "end": {
+              "x": 272,
+              "y": 26,
+              "s": 1.3,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 124,
+            "text": {
+              "4-5": "In Köln steht ein riesiger Dom mit zwei spitzen Türmen. {kind.name} und {haustier.name} staunen.",
+              "6-8": "In Köln steht der Dom. Seine zwei Türme sind so hoch, dass sie fast die Wolken kitzeln. {kind.name} zählt die Fenster und kommt durcheinander – es sind einfach zu viele!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 222,
+            "y": 56,
+            "w": 68,
+            "text": "Am Kölner Dom wurde über 600 Jahre lang gebaut – mit einer sehr langen Pause dazwischen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Berge und Schloss",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d7",
+        "hintergrund": "Alpen (bg_alpen): Berge mit Schnee, Hügel, Blumenwiese",
+        "animation": "Kind und Haustier springen hoch. Am Ende kommt der Stempel „Schloss“.",
+        "ton": "Kuhglocken, Jodler-Motiv im Lied",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_alpen",
+            "layer": 0
+          },
+          {
+            "id": "schloss",
+            "objekt": "schloss",
+            "layer": 1,
+            "at": {
+              "x": 222,
+              "y": 136,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 92,
+              "y": 202,
+              "s": 0.44
+            },
+            "end": {
+              "x": 92,
+              "y": 184,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "start": {
+              "x": 132,
+              "y": 204,
+              "s": 1
+            },
+            "end": {
+              "x": 138,
+              "y": 190,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "stempel",
+            "objekt": "stempel",
+            "p": {
+              "icon": "schloss"
+            },
+            "layer": 4,
+            "start": {
+              "x": 272,
+              "y": 26,
+              "s": 0.2,
+              "o": 0
+            },
+            "end": {
+              "x": 272,
+              "y": 26,
+              "s": 1.3,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Im Süden warten hohe Berge. Oben auf dem Felsen steht ein Schloss wie im Märchen. {kind.name} hüpft vor Freude.",
+              "6-8": "Ganz im Süden ragen die Berge in den Himmel, auf ihren Spitzen liegt sogar im Sommer Schnee. Oben auf einem Felsen steht ein Schloss wie aus einem Märchen. {kind.name} hüpft vor Freude über die Blumenwiese."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 12,
+            "y": 70,
+            "w": 96,
+            "text": "Die Zugspitze ist der höchste Berg Deutschlands. Sie ist fast 3000 Meter hoch."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Heimfahrt in der Nacht",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d8",
+        "hintergrund": "Landschaft bei Nacht (bg_land, Nachtfarben), Sterne, Mond",
+        "animation": "Der Zug fährt von rechts nach links durch die Nacht (gespiegelt), die Sterne funkeln.",
+        "ton": "Gleichmäßiges Rattern, ruhige Musik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "p": {
+              "nacht": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 0.5
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 246,
+              "y": 42,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "zug",
+            "objekt": "zug",
+            "flip": true,
+            "layer": 1,
+            "start": {
+              "x": 360,
+              "y": 179,
+              "s": 1.3
+            },
+            "end": {
+              "x": 120,
+              "y": 179,
+              "s": 1.3
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 170,
+            "text": {
+              "4-5": "Tschu-tschu, jetzt geht es zurück nach {wohnort}. Draußen funkeln die Sterne. {haustier.name} schläft schon.",
+              "6-8": "Tschu-tschu – der Zug fährt durch die Nacht zurück nach {wohnort}. Draußen funkeln die Sterne über den dunklen Hügeln. {haustier.name} hat sich schon zusammengerollt und schnarcht leise."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Der Reisepass",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "d9",
+        "hintergrund": "Kinderzimmer bei Nacht (bg_zimmer + Nachtfilter), Reisepass als helle Einblendung",
+        "animation": "Die vier Stempel fliegen von oben in den Reisepass, nacheinander oder gleichzeitig.",
+        "ton": "„Klack“ pro Stempel, Spieluhr",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "bett",
+            "objekt": "bett",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "decke",
+            "objekt": "decke",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 3,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "p": {
+              "schlaf": true
+            },
+            "layer": 3,
+            "at": {
+              "x": 160,
+              "y": 204,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "nachtfilter",
+            "objekt": "nachtfilter",
+            "layer": 3.5
+          },
+          {
+            "id": "reisepass",
+            "objekt": "reisepass",
+            "layer": 4,
+            "at": {
+              "x": 226,
+              "y": 146,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "stempel_leuchtturm",
+            "objekt": "stempel",
+            "p": {
+              "icon": "leuchtturm"
+            },
+            "layer": 4.1,
+            "start": {
+              "x": 150,
+              "y": -20,
+              "s": 0.5,
+              "o": 0
+            },
+            "end": {
+              "x": 239.2,
+              "y": 131.6,
+              "s": 0.75,
+              "o": 1
+            }
+          },
+          {
+            "id": "stempel_schiff",
+            "objekt": "stempel",
+            "p": {
+              "icon": "schiff"
+            },
+            "layer": 4.1,
+            "start": {
+              "x": 170,
+              "y": -20,
+              "s": 0.5,
+              "o": 0
+            },
+            "end": {
+              "x": 263.2,
+              "y": 131.6,
+              "s": 0.75,
+              "o": 1
+            }
+          },
+          {
+            "id": "stempel_dom",
+            "objekt": "stempel",
+            "p": {
+              "icon": "dom"
+            },
+            "layer": 4.1,
+            "start": {
+              "x": 190,
+              "y": -20,
+              "s": 0.5,
+              "o": 0
+            },
+            "end": {
+              "x": 239.2,
+              "y": 160.4,
+              "s": 0.75,
+              "o": 1
+            }
+          },
+          {
+            "id": "stempel_schloss",
+            "objekt": "stempel",
+            "p": {
+              "icon": "schloss"
+            },
+            "layer": 4.1,
+            "start": {
+              "x": 210,
+              "y": -20,
+              "s": 0.5,
+              "o": 0
+            },
+            "end": {
+              "x": 263.2,
+              "y": 160.4,
+              "s": 0.75,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 160,
+            "text": {
+              "4-5": "Zu Hause klebt {kind.name} alle Stempel in {kind.seinen_ihren} Reisepass. Dann schläft {kind.er_sie} ein. Gute Nacht!",
+              "6-8": "Zu Hause klebt {kind.name} alle vier Stempel in {kind.seinen_ihren} Reisepass: Leuchtturm, Schiff, Dom und Schloss. Welcher Ort war am schönsten? Mit diesem Gedanken schläft {kind.er_sie} ein. Gute Nacht!"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

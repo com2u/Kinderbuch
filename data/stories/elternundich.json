@@ -1,0 +1,1279 @@
+{
+  "schema_version": 1,
+  "id": "elternundich",
+  "titel": "{eltern.wer} und ich",
+  "genre": "familie",
+  "steckbrief": {
+    "anlass": "Muttertag, Vatertag, einfach so",
+    "alter": "3–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "eltern: Mama, Papa oder beide (Avatar) – der Titel passt sich an („Mama und ich“, „Papa und ich“, „Mama und Papa und ich“)",
+      "haustier: optional, Standard Hund"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen",
+      "{eltern.wer} + Mehrzahl {eltern?lesen|liest} usw.",
+      "{haustier.name}"
+    ],
+    "platzhalterBild": [
+      "avatar.mama / avatar.papa (Bedingung je nach Auswahl)",
+      "Lieblingsfarbe: Kleidung, Regenschirm, Buch",
+      "haustier.{art}",
+      "💡 später: Aktivitäten-Auswahl (Pfannkuchen, Park, Höhle …) als austauschbare Seiten"
+    ],
+    "refrain": "Nur {eltern.wer} und ich!",
+    "erzaehlform": "Er/Sie-Form im Präsens; der Refrain ist wörtliche Rede des Kindes (Sprechblase) auf Seite 5 und 8; viel Nähe und Gefühl, wenig Spannung",
+    "musik": "Warmes, ruhiges Lied (vorproduziert); Seite 5 verspielt mit Regentropfen-Klängen"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Titel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m1",
+        "hintergrund": "Park am Tag (bg_park) mit Teich und Bäumen",
+        "animation": "Ein Herz wächst über den Köpfen von Kind und Eltern.",
+        "ton": "Musik-Intro",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "baum1",
+            "objekt": "baum",
+            "layer": 1,
+            "at": {
+              "x": 36,
+              "y": 168,
+              "s": 1.25
+            }
+          },
+          {
+            "id": "baum2",
+            "objekt": "baum",
+            "layer": 1,
+            "at": {
+              "x": 268,
+              "y": 160,
+              "s": 1.05
+            }
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "at": {
+              "x": 112,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "at": {
+              "x": 198,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 155,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "herz",
+            "objekt": "herz",
+            "layer": 4,
+            "start": {
+              "x": 155,
+              "y": 106,
+              "s": 0.3,
+              "o": 0
+            },
+            "end": {
+              "x": 155,
+              "y": 100,
+              "s": 1.4,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "titel",
+            "x": 28,
+            "y": 16,
+            "w": 241,
+            "text": "{eltern.wer} und ich"
+          },
+          {
+            "typ": "untertitel",
+            "x": 68,
+            "y": 44,
+            "w": 161,
+            "text": "Ein Tag nur für uns"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Guten Morgen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m2",
+        "hintergrund": "Kinderzimmer am Morgen (bg_zimmer), Fenster rechts",
+        "animation": "Mama und/oder Papa kommen von rechts ins Zimmer. Das Kind wird wach (Überblendung verschlafen → Arme hoch), die Sonne steigt.",
+        "ton": "Tür, fröhliches „Guten Morgen!“",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "layer": 1,
+            "at": {
+              "x": 262,
+              "y": 118,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 1.1,
+            "start": {
+              "x": 252,
+              "y": 106,
+              "s": 0.35
+            },
+            "end": {
+              "x": 268,
+              "y": 86,
+              "s": 0.35
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 262,
+              "y": 118,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "bett",
+            "objekt": "bett",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind_muede",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "kind_wach",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "decke",
+            "objekt": "decke",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 3,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            },
+            "slot": "Farbe · Bettdecke ({farbe})"
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "wave"
+            },
+            "cond": "mama",
+            "layer": 2.5,
+            "start": {
+              "x": 330,
+              "y": 200,
+              "s": 0.62
+            },
+            "end": {
+              "x": 196,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "wave"
+            },
+            "cond": "papa",
+            "layer": 2.4,
+            "start": {
+              "x": 360,
+              "y": 200,
+              "s": 0.62
+            },
+            "end": {
+              "x": 236,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Heute ist ein besonderer Tag. Heute haben {eltern.wer} und {kind.name} den ganzen Tag nur füreinander Zeit.",
+              "6-8": "Heute ist ein ganz besonderer Tag: Kein Kindergarten, keine Arbeit, keine Termine. Heute haben {eltern.wer} und {kind.name} den ganzen Tag nur füreinander Zeit."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 178,
+            "y": 20,
+            "w": 96,
+            "h": 22,
+            "tail": [
+              205,
+              86
+            ],
+            "zeigen": "ende",
+            "sprecher": "eltern",
+            "text": "Guten Morgen, {kind.spitzname}! Heute ist unser Tag!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Pfannkuchen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m3",
+        "hintergrund": "Küche (bg_kueche), Tisch als Arbeitsfläche",
+        "animation": "Ein Pfannkuchen fliegt aus der Pfanne hoch und dreht sich dabei einmal um.",
+        "ton": "Brutzeln, „Hui!“",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_kueche",
+            "layer": 0
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "up",
+              "expr": "happy"
+            },
+            "cond": "mama",
+            "layer": 1.5,
+            "at": {
+              "x": 128,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "cond": "papa",
+            "layer": 1.5,
+            "at": {
+              "x": 176,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "tisch",
+            "objekt": "tisch",
+            "layer": 2,
+            "at": {
+              "x": 150,
+              "y": 198,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "pfanne",
+            "objekt": "pfanne",
+            "layer": 3,
+            "at": {
+              "x": 118,
+              "y": 154,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "pfannkuchen",
+            "objekt": "pfannkuchen",
+            "layer": 3.1,
+            "start": {
+              "x": 118,
+              "y": 150,
+              "s": 1.3,
+              "r": 0
+            },
+            "end": {
+              "x": 122,
+              "y": 96,
+              "s": 1.3,
+              "r": 180
+            }
+          },
+          {
+            "id": "teller",
+            "objekt": "pfannkuchenteller",
+            "layer": 3,
+            "at": {
+              "x": 186,
+              "y": 154,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 3,
+            "at": {
+              "x": 50,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 3,
+            "at": {
+              "x": 262,
+              "y": 205,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Zuerst backen sie Pfannkuchen. {eltern.wer} {eltern?lassen|lässt} einen Pfannkuchen hoch in die Luft fliegen. Hui!",
+              "6-8": "Zum Frühstück backen sie Pfannkuchen. {kind.name} rührt den Teig, und {eltern.wer} {eltern?wenden|wendet} den Pfannkuchen mit Schwung in der Luft. Ob er wohl wieder in der Pfanne landet?"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 10,
+            "y": 78,
+            "w": 62,
+            "h": 16,
+            "tail": [
+              50,
+              116
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Hui, der fliegt!"
+          },
+          {
+            "typ": "wissen",
+            "x": 200,
+            "y": 14,
+            "w": 88,
+            "text": "Pfannkuchen haben viele Namen: In Berlin sagt man Eierkuchen, in Österreich Palatschinken."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Im Park",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m4",
+        "hintergrund": "Park am Tag (bg_park) mit Teich",
+        "animation": "Zwei Enten paddeln heran, die dritte schwimmt am Rand.",
+        "ton": "„Quak, quak!“, Vogelgezwitscher",
+        "interaktion": "Suchen & Antippen: „Finde 3 Enten“ (Symbol Ente × 3)",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "baum",
+            "objekt": "baum",
+            "layer": 1,
+            "at": {
+              "x": 36,
+              "y": 152,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "ente1",
+            "objekt": "ente",
+            "layer": 1.5,
+            "start": {
+              "x": 250,
+              "y": 178,
+              "s": 1.3
+            },
+            "end": {
+              "x": 196,
+              "y": 176,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "ente2",
+            "objekt": "ente",
+            "layer": 1.5,
+            "start": {
+              "x": 262,
+              "y": 186,
+              "s": 1.2
+            },
+            "end": {
+              "x": 220,
+              "y": 184,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "ente3",
+            "objekt": "ente",
+            "layer": 1.5,
+            "at": {
+              "x": 150,
+              "y": 172,
+              "s": 1
+            }
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "down"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "at": {
+              "x": 100,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "down"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "at": {
+              "x": 128,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 66,
+              "y": 203,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Im Park beobachten sie die Enten. Quak, quak! Eine, zwei, drei Enten paddeln heran.",
+              "6-8": "Danach geht es in den Park. Am Teich warten schon die Enten. {kind.name} zählt: eine, zwei, drei! Quak, quak – sie paddeln ganz nah heran, als wollten sie Hallo sagen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 200,
+            "y": 14,
+            "w": 88,
+            "text": "Enten haben wasserdichte Federn. Sie fetten sie mit einem Öl aus einer Drüse am Schwanz ein."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Plitsch, platsch!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m5",
+        "hintergrund": "Park (bg_park), der Himmel wird grau",
+        "animation": "Eine Regenwolke zieht auf, es wird grauer, Regen fällt. Das Kind springt in die Pfütze, das Wasser spritzt.",
+        "ton": "Regen, „Plitsch, platsch!“, Lachen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "grauschleier",
+            "objekt": "grauschleier",
+            "layer": 0.5,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "regenwolke",
+            "objekt": "regenwolke",
+            "layer": 0.6,
+            "start": {
+              "x": 150,
+              "y": -30
+            },
+            "end": {
+              "x": 150,
+              "y": 40
+            }
+          },
+          {
+            "id": "regen",
+            "objekt": "regen",
+            "layer": 3.5,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "pfuetze",
+            "objekt": "pfuetze",
+            "layer": 1.5,
+            "at": {
+              "x": 120,
+              "y": 200,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "spritzer",
+            "objekt": "pfuetze",
+            "p": {
+              "spritzer": true
+            },
+            "layer": 3,
+            "at": {
+              "x": 120,
+              "y": 200,
+              "s": 1.5
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 120,
+              "y": 201,
+              "s": 0.44
+            },
+            "end": {
+              "x": 120,
+              "y": 184,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "wave"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "at": {
+              "x": 200,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "wave"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "at": {
+              "x": 240,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "schirm",
+            "objekt": "schirm",
+            "layer": 3,
+            "at": {
+              "x": 218,
+              "y": 96,
+              "s": 1.2
+            },
+            "slot": "Farbe · Regenschirm ({farbe})"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Oh, es regnet! Aber das macht nichts. Plitsch, platsch – {kind.name} springt mitten in die Pfütze!",
+              "6-8": "Plötzlich ziehen dunkle Wolken auf, und es fängt an zu regnen. Aber das macht gar nichts! {kind.name} springt mit beiden Füßen in die größte Pfütze. Plitsch, platsch! Und {eltern.wer} {eltern?springen|springt} gleich hinterher."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 10,
+            "y": 84,
+            "w": 88,
+            "h": 16,
+            "tail": [
+              112,
+              124
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind (Refrain)",
+            "text": "Nur {eltern.wer} und ich!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Die Deckenhöhle",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m6",
+        "hintergrund": "Wohnzimmer (bg_wohnzimmer)",
+        "animation": "Es wird dunkel (Filter blendet ein), die Lichterkette und die Taschenlampe leuchten auf.",
+        "ton": "Kichern, Flüstern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wohnzimmer",
+            "layer": 0
+          },
+          {
+            "id": "hoehle",
+            "objekt": "hoehle",
+            "layer": 2,
+            "at": {
+              "x": 140,
+              "y": 200,
+              "s": 1.6
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.5,
+            "at": {
+              "x": 140,
+              "y": 206,
+              "s": 0.34
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "mama",
+            "layer": 2.5,
+            "at": {
+              "x": 236,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "papa",
+            "layer": 2.4,
+            "at": {
+              "x": 268,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "p": {
+              "schlaf": true
+            },
+            "layer": 2.5,
+            "at": {
+              "x": 56,
+              "y": 204,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "nacht",
+            "objekt": "nachtfilter",
+            "layer": 3.5,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 0.9
+            }
+          },
+          {
+            "id": "lichterkette",
+            "objekt": "lichterkette",
+            "layer": 3.6,
+            "at": {
+              "x": 140,
+              "y": 200,
+              "s": 1.6
+            },
+            "start": {
+              "o": 0.3
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "lichtkegel",
+            "objekt": "lichtkegel",
+            "layer": 3.6,
+            "at": {
+              "x": 156,
+              "y": 176,
+              "s": 1
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 160,
+            "text": {
+              "4-5": "Am Nachmittag bauen sie eine Höhle aus Decken und Kissen. Drinnen ist es gemütlich und ein bisschen geheimnisvoll.",
+              "6-8": "Am Nachmittag bauen {eltern.wer} und {kind.name} die größte Deckenhöhle der Welt. Drinnen leuchtet die Taschenlampe, und sie erzählen sich Geheimnisse, die niemand sonst erfahren darf."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Vorlesen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m7",
+        "hintergrund": "Kinderzimmer am Abend (bg_zimmer + Nachtfilter)",
+        "animation": "Der Mond geht auf, das Zimmer wird dunkler. Am Ende erscheinen die beiden Sprechblasen.",
+        "ton": "Leise Musik, Umblättern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "p": {
+              "nacht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 262,
+              "y": 118,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 262,
+              "y": 118,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "bett",
+            "objekt": "bett",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "decke",
+            "objekt": "decke",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 3,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "at": {
+              "x": 186,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "at": {
+              "x": 220,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "buch",
+            "objekt": "buch",
+            "layer": 3,
+            "at": {
+              "x": 172,
+              "y": 150,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "nacht",
+            "objekt": "nachtfilter",
+            "layer": 3.5,
+            "start": {
+              "o": 0.3
+            },
+            "end": {
+              "o": 0.85
+            }
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 3.6,
+            "start": {
+              "x": 252,
+              "y": 106,
+              "s": 0.5
+            },
+            "end": {
+              "x": 270,
+              "y": 84,
+              "s": 0.5
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Am Abend {eltern?lesen|liest} {eltern.wer} noch eine Geschichte vor. {kind.name} kuschelt sich ganz tief in die Decke.",
+              "6-8": "Am Abend {eltern?lesen|liest} {eltern.wer} noch eine Geschichte vor, und {kind.name} kuschelt sich tief in die Decke. Draußen geht der Mond auf. Es war ein Tag voller kleiner Abenteuer."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 178,
+            "y": 22,
+            "w": 92,
+            "h": 20,
+            "tail": [
+              196,
+              92
+            ],
+            "zeigen": "ende",
+            "sprecher": "eltern",
+            "text": "Ich hab dich lieb, {kind.spitzname}."
+          },
+          {
+            "typ": "blase",
+            "x": 10,
+            "y": 80,
+            "w": 58,
+            "h": 15,
+            "tail": [
+              80,
+              120
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Ich dich auch!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Die Sternschnuppe",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "m8",
+        "hintergrund": "Hügel bei Nacht (bg_land, Nachtfarben), Sterne, Mond",
+        "animation": "Eine Sternschnuppe saust von links oben nach rechts.",
+        "ton": "Funkel-Klang, Schlussakkord",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "p": {
+              "nacht": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 0.5
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 252,
+              "y": 40,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "sternschnuppe",
+            "objekt": "sternschnuppe",
+            "layer": 0.7,
+            "start": {
+              "x": 70,
+              "y": 30,
+              "o": 0
+            },
+            "end": {
+              "x": 200,
+              "y": 72,
+              "o": 1
+            }
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "at": {
+              "x": 100,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "at": {
+              "x": 176,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 138,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Da! Eine Sternschnuppe! {kind.name} wünscht sich ganz viele solche Tage.",
+              "6-8": "Zum Schluss schauen sie noch einmal in den Himmel. Da saust eine Sternschnuppe vorbei! {kind.name} schließt die Augen und wünscht sich ganz viele solche Tage."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 112,
+            "y": 54,
+            "w": 76,
+            "h": 16,
+            "tail": [
+              136,
+              116
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind (Refrain)",
+            "text": "Nur {eltern.wer} und ich!"
+          }
+        ]
+      }
+    }
+  ]
+}

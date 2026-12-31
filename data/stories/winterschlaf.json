@@ -1,0 +1,1386 @@
+{
+  "schema_version": 1,
+  "id": "winterschlaf",
+  "titel": "Wie überwintern Tiere?",
+  "genre": "alltag",
+  "steckbrief": {
+    "anlass": "Lernen: Wie Tiere durch den Winter kommen (Zugvögel, Winterschlaf, Winterruhe, Kältestarre, Anpassung)",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Jedes Tier hat seinen eigenen Weg durch den Winter.",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz).",
+    "musik": "Ruhige Herbst- und Winterklänge (Flöte, Harfe), leises Rascheln; im Frühling hell und fröhlich"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Herbst im Wald",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w1",
+        "hintergrund": "Herbstwald (bg_herbstwald), bunte Blätter fallen",
+        "animation": "Bunte Blätter segeln langsam nach unten und drehen sich dabei; Eichhörnchen und Igel sind im Wald unterwegs.",
+        "ton": "Rascheln, Wind, ferner Vogelruf",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_herbstwald",
+            "layer": 0
+          },
+          {
+            "id": "eichhoernchen",
+            "objekt": "eichhoernchen",
+            "layer": 1.6,
+            "at": {
+              "x": 252,
+              "y": 200,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "igel",
+            "objekt": "igel",
+            "layer": 1.7,
+            "at": {
+              "x": 178,
+              "y": 205,
+              "s": 1.25
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 74,
+              "y": 205,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "blatt1",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#d9731f",
+              "art": "ahorn"
+            },
+            "layer": 3,
+            "start": {
+              "x": 24,
+              "y": -14,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 38,
+              "y": 168,
+              "s": 1.2,
+              "r": 200
+            }
+          },
+          {
+            "id": "blatt2",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#c8452b",
+              "art": "eiche"
+            },
+            "layer": 3,
+            "start": {
+              "x": 96,
+              "y": -44,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 110,
+              "y": 196,
+              "s": 1.2,
+              "r": -160
+            }
+          },
+          {
+            "id": "blatt3",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#e0a830",
+              "art": "birke"
+            },
+            "layer": 3,
+            "start": {
+              "x": 150,
+              "y": -26,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 164,
+              "y": 176,
+              "s": 1.2,
+              "r": 180
+            }
+          },
+          {
+            "id": "blatt4",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#b5521d",
+              "art": "ahorn"
+            },
+            "layer": 3,
+            "start": {
+              "x": 206,
+              "y": -62,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 220,
+              "y": 190,
+              "s": 1.2,
+              "r": -200
+            }
+          },
+          {
+            "id": "blatt5",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#e6b83a",
+              "art": "eiche"
+            },
+            "layer": 3,
+            "start": {
+              "x": 268,
+              "y": -18,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 282,
+              "y": 150,
+              "s": 1.2,
+              "r": 160
+            }
+          },
+          {
+            "id": "blatt6",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#c8452b",
+              "art": "birke"
+            },
+            "layer": 3,
+            "start": {
+              "x": 120,
+              "y": -74,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 134,
+              "y": 184,
+              "s": 1.2,
+              "r": 220
+            }
+          },
+          {
+            "id": "blatt7",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#d9731f",
+              "art": "ahorn"
+            },
+            "layer": 3,
+            "start": {
+              "x": 238,
+              "y": -36,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 252,
+              "y": 204,
+              "s": 1.2,
+              "r": -170
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Es ist Herbst. Die Blätter werden bunt und fallen herunter. Es wird kalt, und die Tiere finden weniger Futter. Wie kommen sie durch den Winter?",
+              "6-8": "Es ist Herbst im Wald. Die Blätter färben sich gelb, orange und rot und segeln zu Boden. {kind.name} spürt: Die Tage werden kürzer und kälter. Im Winter gibt es kaum noch Futter. Was machen die Tiere dann? {kind.name} will es herausfinden."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Im Winter ist es kalt und es gibt wenig zu fressen. Die Tiere haben ganz verschiedene Wege, damit umzugehen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Die Kraniche ziehen weg",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w2",
+        "hintergrund": "Herbstland (bg_herbstland), Kraniche in V-Formation",
+        "animation": "Sieben Kraniche fliegen in V-Formation von links nach rechts über das Land (Kopf und Hals voran, Beine nach hinten); der Anführer fliegt vorn.",
+        "ton": "Trompetenruf der Kraniche, Wind",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_herbstland",
+            "layer": 0
+          },
+          {
+            "id": "kranich1",
+            "objekt": "kranich",
+            "p": {
+              "fl": "auf"
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 30,
+              "y": 100,
+              "s": 0.36
+            },
+            "end": {
+              "x": 246,
+              "y": 100,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich2",
+            "objekt": "kranich",
+            "p": {
+              "fl": "ab"
+            },
+            "layer": 1.61,
+            "start": {
+              "x": -6,
+              "y": 85.6,
+              "s": 0.36
+            },
+            "end": {
+              "x": 210,
+              "y": 85.6,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich3",
+            "objekt": "kranich",
+            "p": {
+              "fl": "mitte"
+            },
+            "layer": 1.62,
+            "start": {
+              "x": -6,
+              "y": 114.4,
+              "s": 0.36
+            },
+            "end": {
+              "x": 210,
+              "y": 114.4,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich4",
+            "objekt": "kranich",
+            "p": {
+              "fl": "auf"
+            },
+            "layer": 1.6300000000000001,
+            "start": {
+              "x": -42,
+              "y": 71.19999999999999,
+              "s": 0.36
+            },
+            "end": {
+              "x": 174,
+              "y": 71.19999999999999,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich5",
+            "objekt": "kranich",
+            "p": {
+              "fl": "ab"
+            },
+            "layer": 1.6400000000000001,
+            "start": {
+              "x": -42,
+              "y": 128.8,
+              "s": 0.36
+            },
+            "end": {
+              "x": 174,
+              "y": 128.8,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich6",
+            "objekt": "kranich",
+            "p": {
+              "fl": "mitte"
+            },
+            "layer": 1.6500000000000001,
+            "start": {
+              "x": -78,
+              "y": 56.800000000000004,
+              "s": 0.36
+            },
+            "end": {
+              "x": 138,
+              "y": 56.800000000000004,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich7",
+            "objekt": "kranich",
+            "p": {
+              "fl": "auf"
+            },
+            "layer": 1.6600000000000001,
+            "start": {
+              "x": -78,
+              "y": 143.2,
+              "s": 0.36
+            },
+            "end": {
+              "x": 138,
+              "y": 143.2,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 48,
+              "y": 205,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Hoch am Himmel fliegen Kraniche. Sie fliegen in einem V. Im Süden ist es im Winter warm, und sie finden dort Futter.",
+              "6-8": "Hoch am Himmel rufen Kraniche. Sie fliegen in einem V, und die Vögel wechseln sich vorn ab. Im Windschatten der anderen fliegt es sich leichter. Im Herbst ziehen sie weit nach Süden, wo der Winter milder ist und es genug Futter gibt. {kind.name} winkt ihnen nach."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Zugvögel wie Kraniche, Störche und viele Stare fliegen im Herbst in wärmere Länder. Im Frühling kommen sie zurück."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Der Igel im Laubhaufen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w3",
+        "hintergrund": "Herbstwald (bg_herbstwald), Laubhaufen",
+        "animation": "Der Igel läuft nach rechts zum Laubhaufen und verschwindet darin; im Haufen liegt er danach zusammengerollt.",
+        "ton": "Rascheln von Laub, leises Schnaufen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_herbstwald",
+            "layer": 0
+          },
+          {
+            "id": "laub",
+            "objekt": "laubhaufen",
+            "layer": 1.5,
+            "at": {
+              "x": 205,
+              "y": 204,
+              "s": 1.35
+            }
+          },
+          {
+            "id": "laub_igel",
+            "objekt": "laubhaufen",
+            "p": {
+              "igel": true
+            },
+            "layer": 1.55,
+            "at": {
+              "x": 205,
+              "y": 204,
+              "s": 1.35
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "igel_lauf",
+            "objekt": "igel",
+            "layer": 1.7,
+            "start": {
+              "x": 34,
+              "y": 205,
+              "s": 1.4,
+              "o": 1
+            },
+            "end": {
+              "x": 150,
+              "y": 205,
+              "s": 1.4,
+              "o": 0
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 270,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "blatt1",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#d9731f",
+              "art": "ahorn"
+            },
+            "layer": 3,
+            "start": {
+              "x": 60,
+              "y": -20,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 74,
+              "y": 150,
+              "s": 1.2,
+              "r": 140
+            }
+          },
+          {
+            "id": "blatt2",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#c8452b",
+              "art": "eiche"
+            },
+            "layer": 3,
+            "start": {
+              "x": 180,
+              "y": -50,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 194,
+              "y": 170,
+              "s": 1.2,
+              "r": -150
+            }
+          },
+          {
+            "id": "blatt3",
+            "objekt": "herbstblatt",
+            "p": {
+              "f": "#e0a830",
+              "art": "birke"
+            },
+            "layer": 3,
+            "start": {
+              "x": 250,
+              "y": -10,
+              "s": 1.2,
+              "r": 0
+            },
+            "end": {
+              "x": 264,
+              "y": 120,
+              "s": 1.2,
+              "r": 170
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Igel hat sich dick gefressen. Jetzt baut er ein warmes Nest aus Laub. Er rollt sich ein und schläft. Das nennt man Winterschlaf.",
+              "6-8": "Der Igel hat sich im Herbst dick gefressen. Jetzt kriecht er in einen Haufen aus Laub und rollt sich zur Kugel. Das ist sein Winterschlaf. Sein Herz schlägt dann ganz langsam, und sein Körper wird kühl. {kind.name} schleicht leise vorbei, um ihn nicht zu wecken."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Im Winterschlaf sinken Herzschlag und Körpertemperatur stark. Das Tier lebt von seinem Fett."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Das Eichhörnchen sammelt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w4",
+        "hintergrund": "Herbstwald (bg_herbstwald), Baum mit Vorrats-Höhle",
+        "animation": "Das Eichhörnchen rennt mit einer Nuss im Maul nach rechts zum Baum; am Boden wächst aus einer vergessenen Nuss ein kleiner Baum.",
+        "ton": "Trippeln, Knacken von Nüssen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_herbstwald",
+            "layer": 0
+          },
+          {
+            "id": "baum",
+            "objekt": "vorratsversteck",
+            "layer": 1.4,
+            "at": {
+              "x": 226,
+              "y": 201,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "vergessene_nuss",
+            "objekt": "nuss",
+            "layer": 1.5,
+            "at": {
+              "x": 118,
+              "y": 209,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "setzling",
+            "objekt": "setzling",
+            "layer": 1.55,
+            "start": {
+              "x": 118,
+              "y": 210,
+              "s": 0.4,
+              "o": 0
+            },
+            "end": {
+              "x": 118,
+              "y": 210,
+              "s": 1.7,
+              "o": 1
+            }
+          },
+          {
+            "id": "eichhoernchen",
+            "objekt": "eichhoernchen",
+            "p": {
+              "pose": "lauf",
+              "nuss": true
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 22,
+              "y": 202,
+              "s": 1.2
+            },
+            "end": {
+              "x": 166,
+              "y": 202,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 274,
+              "y": 207,
+              "s": 0.38
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Das Eichhörnchen sammelt Nüsse und versteckt sie. Im Winter schläft es viel. Aber es wacht oft auf und frisst. Das nennt man Winterruhe.",
+              "6-8": "Das Eichhörnchen schläft nicht den ganzen Winter. Im Herbst sammelt es Nüsse und versteckt sie in der Erde und in Baumhöhlen. Im Winter ruht es lange in seinem Nest, wacht aber immer wieder auf und frisst von seinem Vorrat. Manche Nüsse findet es nie wieder. Aus ihnen wachsen neue Bäume!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Bei der Winterruhe schläft das Tier viel, wacht aber zwischendurch auf und frisst. Vergessene Verstecke lassen neue Bäume wachsen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Murmeltiere im Bau",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w5",
+        "hintergrund": "Querschnitt durch den Bau (bg_bau_schnitt), Schnee darüber",
+        "animation": "{kind.name} geht über den Schnee nach rechts; unten im Bau liegen drei Murmeltiere zusammengerollt im Heu.",
+        "ton": "Wind, tiefes ruhiges Atmen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_bau_schnitt",
+            "layer": 0
+          },
+          {
+            "id": "murmel1",
+            "objekt": "murmeltier_schlaf",
+            "layer": 1.6,
+            "at": {
+              "x": 122,
+              "y": 190,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "murmel2",
+            "objekt": "murmeltier_schlaf",
+            "flip": true,
+            "layer": 1.7,
+            "at": {
+              "x": 174,
+              "y": 193,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "murmel3",
+            "objekt": "murmeltier_schlaf",
+            "layer": 1.6,
+            "at": {
+              "x": 222,
+              "y": 190,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": -16,
+              "y": 64,
+              "s": 0.3
+            },
+            "end": {
+              "x": 50,
+              "y": 64,
+              "s": 0.3
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 84,
+            "y": 8,
+            "w": 130,
+            "text": {
+              "4-5": "Tief unter der Erde liegen die Murmeltiere im Bau. Sie schlafen dicht zusammen im warmen Heu. Draußen liegt Schnee.",
+              "6-8": "Hoch in den Bergen liegt Schnee. Tief unter der Erde, im Bau, schlafen die Murmeltiere dicht beieinander in einem Nest aus Heu. Den Eingang haben sie mit Erde verschlossen. Fast ein halbes Jahr schlafen sie, ohne zu fressen. Ihr Herz schlägt nur noch sehr langsam."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 8,
+            "y": 92,
+            "w": 78,
+            "text": "Murmeltiere sind echte Winterschläfer. Ihre Körpertemperatur sinkt stark. Im Bau ist es nicht so kalt wie draußen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Der Frosch im Teich",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w6",
+        "hintergrund": "Teich im Querschnitt (bg_teich_schnitt), Eis oben, Frosch im Schlamm",
+        "animation": "Unter dem Eis schwimmen zwei Fische langsam durchs Wasser (einer nach rechts, einer nach links, jeweils mit dem Kopf voran); der Frosch am Grund bewegt sich nicht.",
+        "ton": "Stille, leises Knacken des Eises",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_teich_schnitt",
+            "layer": 0
+          },
+          {
+            "id": "fisch1",
+            "objekt": "fisch_teich",
+            "layer": 1.5,
+            "start": {
+              "x": 92,
+              "y": 112,
+              "s": 0.55
+            },
+            "end": {
+              "x": 176,
+              "y": 122,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "fisch2",
+            "objekt": "fisch_teich",
+            "flip": true,
+            "layer": 1.5,
+            "start": {
+              "x": 206,
+              "y": 140,
+              "s": 0.45
+            },
+            "end": {
+              "x": 150,
+              "y": 134,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "frosch",
+            "objekt": "frosch_starre",
+            "layer": 1.6,
+            "at": {
+              "x": 150,
+              "y": 184,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 24,
+              "y": 56,
+              "s": 0.33
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 56,
+            "y": 6,
+            "w": 134,
+            "text": {
+              "4-5": "Der Teich ist zugefroren. Unten im Schlamm sitzt ein Frosch. Er ist ganz still und starr. Das nennt man Kältestarre.",
+              "6-8": "Oben auf dem Teich liegt eine Eisschicht. Darunter ist das Wasser nicht gefroren. Am Grund sitzt ein Frosch im Schlamm, ganz still und steif. Sein Körper ist so kalt wie das Wasser, und er braucht kaum Luft und Kraft. So wartet er auf den Frühling."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 6,
+            "w": 92,
+            "text": "Frösche, Kröten und Eidechsen sind wechselwarm: Ihr Körper hat die Temperatur ihrer Umgebung. Im Winter erstarren sie und warten auf die Wärme."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Fledermäuse in der Höhle",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w7",
+        "hintergrund": "Höhle von innen (bg_hoehle_innen), Fledermäuse hängen kopfüber",
+        "animation": "Eine Fledermaus fliegt von links aus dem Höhleneingang nach rechts hinein und hängt sich dann kopfüber an die Decke; die anderen hängen schon.",
+        "ton": "Tropfen, ganz leises Zirpen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_hoehle_innen",
+            "layer": 0
+          },
+          {
+            "id": "fm1",
+            "objekt": "fledermaus_haengend",
+            "layer": 1.6,
+            "at": {
+              "x": 112,
+              "y": 93,
+              "s": 1.05
+            }
+          },
+          {
+            "id": "fm2",
+            "objekt": "fledermaus_haengend",
+            "layer": 1.6,
+            "at": {
+              "x": 190,
+              "y": 97,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "fm3",
+            "objekt": "fledermaus_haengend",
+            "layer": 1.6,
+            "at": {
+              "x": 228,
+              "y": 92,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "fm4",
+            "objekt": "fledermaus_haengend",
+            "layer": 1.6,
+            "at": {
+              "x": 266,
+              "y": 95,
+              "s": 1.05
+            }
+          },
+          {
+            "id": "fm5",
+            "objekt": "fledermaus_haengend",
+            "layer": 1.6,
+            "at": {
+              "x": 150,
+              "y": 98,
+              "s": 1.15
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "fm_flug",
+            "objekt": "fledermaus_seite",
+            "layer": 1.7,
+            "start": {
+              "x": 20,
+              "y": 104,
+              "s": 0.8,
+              "o": 1
+            },
+            "end": {
+              "x": 150,
+              "y": 98,
+              "s": 0.8,
+              "o": 0
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 40,
+              "y": 178,
+              "s": 0.34
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 86,
+            "y": 112,
+            "w": 128,
+            "text": {
+              "4-5": "In der dunklen Höhle hängen Fledermäuse kopfüber. Sie haben sich in ihre Flügel gewickelt und schlafen. Pst, nicht wecken!",
+              "6-8": "Im Sommer jagen Fledermäuse nachts Insekten. Im Winter gibt es keine, darum suchen sie eine ruhige, kühle Höhle. Dort hängen sie kopfüber, in ihre Flügel gewickelt, und halten Winterschlaf. {kind.name} flüstert nur, denn wer gestört wird, verbraucht wertvolles Fett."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 220,
+            "y": 112,
+            "w": 72,
+            "text": "Fledermäuse fressen Insekten. Im Winter finden sie keine, darum halten sie Winterschlaf. Man darf sie nicht stören."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Hase, Fuchs und Meisen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w8",
+        "hintergrund": "Winterwald (bg_winterwald), Futterhäuschen",
+        "animation": "Der Hase wechselt sein Fell von braun zu weiß; der Fuchs trottet im dicken Winterpelz nach links davon (Kopf voran); es schneit leicht.",
+        "ton": "Knirschender Schnee, Meisenzwitschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_winterwald",
+            "layer": 0
+          },
+          {
+            "id": "futterhaus",
+            "objekt": "futterhaus",
+            "layer": 1.5,
+            "at": {
+              "x": 48,
+              "y": 200,
+              "s": 1.45
+            }
+          },
+          {
+            "id": "meise1",
+            "objekt": "meise",
+            "layer": 1.6,
+            "at": {
+              "x": 34,
+              "y": 136,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "meise2",
+            "objekt": "meise",
+            "p": {
+              "plustern": true
+            },
+            "flip": true,
+            "layer": 1.6,
+            "at": {
+              "x": 62,
+              "y": 136,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "hase_sommer",
+            "objekt": "schneehase",
+            "p": {
+              "sommer": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 162,
+              "y": 202,
+              "s": 1.25
+            },
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "hase_winter",
+            "objekt": "schneehase",
+            "layer": 1.6,
+            "at": {
+              "x": 162,
+              "y": 202,
+              "s": 1.25
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "fuchs",
+            "objekt": "fuchs",
+            "flip": true,
+            "layer": 1.6,
+            "start": {
+              "x": 345,
+              "y": 203,
+              "s": 0.62
+            },
+            "end": {
+              "x": 262,
+              "y": 203,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 106,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "schnee",
+            "objekt": "schnee",
+            "layer": 3,
+            "start": {
+              "x": 0,
+              "y": -10,
+              "o": 0.85
+            },
+            "end": {
+              "x": 0,
+              "y": 10,
+              "o": 0.85
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Hase bekommt ein weißes Fell. Im Schnee sieht man ihn kaum. Der Fuchs hat ein dickes Fell. Die Meisen plustern sich auf, damit sie warm bleiben.",
+              "6-8": "Manche Tiere bleiben im Winter wach und passen sich an. Der Schneehase wechselt sein Fell: Im Winter ist es weiß und im Schnee kaum zu sehen. Der Fuchs bekommt einen dichten, warmen Pelz. Die Meisen plustern ihre Federn auf, damit Luft sie warm hält. Am Futterhäuschen finden sie Körner. {kind.name} hilft ihnen dabei."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Manche Tiere passen sich an: Sie bekommen ein dickeres oder weißes Winterfell oder plustern ihr Gefieder auf. Das hält warm und tarnt."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Der Frühling kommt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w9",
+        "hintergrund": "Frühling (bg_fruehling), Teich, Blumen",
+        "animation": "Die Kraniche fliegen von rechts nach links zurück (Kopf voran, nach links gedreht); der Igel läuft nach rechts durchs Gras.",
+        "ton": "Vogelgezwitscher, Quaken, Bienensummen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_fruehling",
+            "layer": 0
+          },
+          {
+            "id": "murmeltier",
+            "objekt": "murmeltier",
+            "layer": 1.6,
+            "at": {
+              "x": 30,
+              "y": 158,
+              "s": 1
+            }
+          },
+          {
+            "id": "frosch",
+            "objekt": "frosch",
+            "layer": 1.6,
+            "at": {
+              "x": 226,
+              "y": 190,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "igel",
+            "objekt": "igel",
+            "layer": 1.7,
+            "start": {
+              "x": 112,
+              "y": 206,
+              "s": 1.2
+            },
+            "end": {
+              "x": 184,
+              "y": 206,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 68,
+              "y": 204,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "kranich1",
+            "objekt": "kranich",
+            "p": {
+              "fl": "auf"
+            },
+            "flip": true,
+            "layer": 1.6,
+            "start": {
+              "x": 345,
+              "y": 102,
+              "s": 0.36
+            },
+            "end": {
+              "x": 160,
+              "y": 102,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich2",
+            "objekt": "kranich",
+            "p": {
+              "fl": "ab"
+            },
+            "flip": true,
+            "layer": 1.61,
+            "start": {
+              "x": 381,
+              "y": 87.6,
+              "s": 0.36
+            },
+            "end": {
+              "x": 196,
+              "y": 87.6,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich3",
+            "objekt": "kranich",
+            "p": {
+              "fl": "mitte"
+            },
+            "flip": true,
+            "layer": 1.62,
+            "start": {
+              "x": 381,
+              "y": 116.4,
+              "s": 0.36
+            },
+            "end": {
+              "x": 196,
+              "y": 116.4,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich4",
+            "objekt": "kranich",
+            "p": {
+              "fl": "auf"
+            },
+            "flip": true,
+            "layer": 1.6300000000000001,
+            "start": {
+              "x": 417,
+              "y": 73.19999999999999,
+              "s": 0.36
+            },
+            "end": {
+              "x": 232,
+              "y": 73.19999999999999,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich5",
+            "objekt": "kranich",
+            "p": {
+              "fl": "ab"
+            },
+            "flip": true,
+            "layer": 1.6400000000000001,
+            "start": {
+              "x": 417,
+              "y": 130.8,
+              "s": 0.36
+            },
+            "end": {
+              "x": 232,
+              "y": 130.8,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich6",
+            "objekt": "kranich",
+            "p": {
+              "fl": "mitte"
+            },
+            "flip": true,
+            "layer": 1.6500000000000001,
+            "start": {
+              "x": 453,
+              "y": 58.800000000000004,
+              "s": 0.36
+            },
+            "end": {
+              "x": 268,
+              "y": 58.800000000000004,
+              "s": 0.36
+            }
+          },
+          {
+            "id": "kranich7",
+            "objekt": "kranich",
+            "p": {
+              "fl": "auf"
+            },
+            "flip": true,
+            "layer": 1.6600000000000001,
+            "start": {
+              "x": 453,
+              "y": 145.2,
+              "s": 0.36
+            },
+            "end": {
+              "x": 268,
+              "y": 145.2,
+              "s": 0.36
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Frühling ist da! Die Sonne wärmt. Der Igel, der Frosch und das Murmeltier wachen auf. Die Kraniche kommen zurück.",
+              "6-8": "Endlich Frühling! Die Sonne wärmt die Erde, und der Schnee schmilzt. Der Igel kriecht aus dem Laub, der Frosch quakt im Teich, und das Murmeltier steckt die Nase aus dem Bau. Hoch oben kehren die Kraniche zurück. Jedes Tier hat auf seine Weise durch den Winter gefunden, und {kind.name} hat viel gelernt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Im Frühling wird es wärmer, und es gibt wieder Futter. Die Tiere wachen auf oder kehren zurück."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "schema_version": 1,
+  "id": "afrika",
+  "titel": "Eine Safari in Afrika",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Lernen: Tiere und Landschaft Afrikas",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Leise sein und gut schauen!",
+    "erzaehlform": "Er/Sie-Form im Präsens; jede Seite endet mit einer Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz)",
+    "musik": "Trommeln und Rasseln, Savannen-Geräusche (Grillen, Vögel)"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Ankunft in der Savanne",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f1",
+        "hintergrund": "Savanne (bg_savanne), Jeep kommt an",
+        "animation": "Der Jeep fährt von links ins Bild und hält an, das Kind winkt.",
+        "ton": "Motorbrummen, Grillen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "jeep",
+            "objekt": "jeep",
+            "layer": 1.6,
+            "start": {
+              "x": -40,
+              "y": 196,
+              "s": 1.2
+            },
+            "end": {
+              "x": 150,
+              "y": 196,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": -20,
+              "y": 204,
+              "s": 0.38
+            },
+            "end": {
+              "x": 226,
+              "y": 204,
+              "s": 0.38
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Willkommen in Afrika! Im Jeep geht es in die Savanne. Dort wächst hohes Gras und nur wenige Bäume.",
+              "6-8": "Willkommen in Afrika! Im Jeep fährt {kind.name} in die Savanne. Das ist eine weite Graslandschaft mit nur wenigen Bäumen. Es ist heiß, und weit hinten ragt ein hoher Berg in den Himmel."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 100,
+            "w": 92,
+            "text": "Afrika ist der zweitgrößte Kontinent der Erde. Die Savanne ist eine weite Graslandschaft."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Die Elefanten",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f2",
+        "hintergrund": "Savanne (bg_savanne), Elefantenmutter mit Kalb",
+        "animation": "Die Elefanten stapfen von rechts herein, das Kalb folgt der Mutter.",
+        "ton": "Trompeten, dumpfe Schritte",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "akazie",
+            "objekt": "akazie",
+            "layer": 1,
+            "at": {
+              "x": 250,
+              "y": 150,
+              "s": 1
+            }
+          },
+          {
+            "id": "elefant",
+            "objekt": "elefant",
+            "layer": 1.6,
+            "start": {
+              "x": 290,
+              "y": 198,
+              "s": 1.7
+            },
+            "end": {
+              "x": 200,
+              "y": 198,
+              "s": 1.7
+            },
+            "flip": true
+          },
+          {
+            "id": "kalb",
+            "objekt": "elefant",
+            "layer": 1.7,
+            "start": {
+              "x": 360,
+              "y": 206,
+              "s": 0.8
+            },
+            "end": {
+              "x": 130,
+              "y": 206,
+              "s": 0.8
+            },
+            "flip": true
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 52,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Ein Elefant mit seinem Kleinen! Der Rüssel ist Nase und Hand zugleich. Damit duscht er sich sogar.",
+              "6-8": "Eine Elefantenmutter kommt mit ihrem Kalb. {kind.name} staunt. Mit dem Rüssel kann sie riechen, trinken, Gras greifen und sich sogar mit Wasser abduschen. Das Kalb bleibt immer dicht bei ihr."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Elefanten sind die größten Landtiere. Ihr Rüssel ist Nase, Hand und Trinkschlauch in einem."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Die Giraffen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f3",
+        "hintergrund": "Savanne (bg_savanne), Giraffen fressen von der Akazie",
+        "animation": "Die Giraffe streckt ihren Hals zur Akazie, das Junge steht daneben.",
+        "ton": "leises Kauen, Vogelzwitschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "akazie",
+            "objekt": "akazie",
+            "layer": 1,
+            "at": {
+              "x": 236,
+              "y": 176,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "giraffe",
+            "objekt": "giraffe",
+            "layer": 1.6,
+            "start": {
+              "x": 150,
+              "y": 200,
+              "s": 1.2
+            },
+            "end": {
+              "x": 176,
+              "y": 200,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "junges",
+            "objekt": "giraffe",
+            "layer": 1.7,
+            "at": {
+              "x": 112,
+              "y": 206,
+              "s": 0.66
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 48,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Eine Giraffe! Sie ist riesig. Mit ihrem langen Hals kommt sie an die Blätter ganz oben im Baum.",
+              "6-8": "Eine Giraffe streckt ihren langen Hals zur Akazie und knabbert die Blätter ganz oben ab. Dort kommen andere Tiere nicht hin. Das Junge steht dicht neben ihr und schaut zu."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Giraffen haben den längsten Hals aller Tiere. Trotzdem haben sie, wie wir Menschen, nur sieben Halswirbel."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Streifen über Streifen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f4",
+        "hintergrund": "Savanne (bg_savanne), Zebraherde",
+        "animation": "Die Zebras traben von rechts nach links durchs Bild.",
+        "ton": "Hufgetrappel, Wiehern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "zebra1",
+            "objekt": "zebra",
+            "layer": 1.6,
+            "start": {
+              "x": 330,
+              "y": 192,
+              "s": 1.3
+            },
+            "end": {
+              "x": 230,
+              "y": 192,
+              "s": 1.3
+            },
+            "flip": true
+          },
+          {
+            "id": "zebra2",
+            "objekt": "zebra",
+            "layer": 1.7,
+            "start": {
+              "x": 370,
+              "y": 200,
+              "s": 1.5
+            },
+            "end": {
+              "x": 170,
+              "y": 200,
+              "s": 1.5
+            },
+            "flip": true
+          },
+          {
+            "id": "zebra3",
+            "objekt": "zebra",
+            "layer": 1.8,
+            "start": {
+              "x": 420,
+              "y": 206,
+              "s": 1.1
+            },
+            "end": {
+              "x": 100,
+              "y": 206,
+              "s": 1.1
+            },
+            "flip": true
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 262,
+              "y": 204,
+              "s": 0.38
+            },
+            "flip": true,
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Schau, die Zebras! Viele Streifen, aber kein Zebra sieht aus wie das andere.",
+              "6-8": "Eine ganze Zebraherde galoppiert vorbei. Weißt du, was das Besondere ist? Jedes Zebra hat ein anderes Streifenmuster. Es gibt keine zwei, die gleich aussehen. Zusammen in der Herde sind sie sicherer vor Raubtieren."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Das Streifenmuster ist bei jedem Zebra einzigartig – wie bei uns der Fingerabdruck."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Das Löwenrudel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f5",
+        "hintergrund": "Savanne (bg_savanne), Löwen im Schatten der Akazie",
+        "animation": "Die Löwen ruhen im Schatten, die kleinen Löwen tapsen herum.",
+        "ton": "tiefes Brüllen in der Ferne, Fliegen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "akazie",
+            "objekt": "akazie",
+            "layer": 1,
+            "at": {
+              "x": 206,
+              "y": 162,
+              "s": 1.7
+            }
+          },
+          {
+            "id": "loewe",
+            "objekt": "loewe",
+            "layer": 1.6,
+            "at": {
+              "x": 158,
+              "y": 194,
+              "s": 1.25
+            }
+          },
+          {
+            "id": "loewin",
+            "objekt": "loewe",
+            "p": {
+              "maehne": false
+            },
+            "layer": 1.7,
+            "at": {
+              "x": 272,
+              "y": 204,
+              "s": 1
+            },
+            "flip": true
+          },
+          {
+            "id": "junges",
+            "objekt": "loewe",
+            "p": {
+              "maehne": false
+            },
+            "layer": 1.8,
+            "start": {
+              "x": 140,
+              "y": 206,
+              "s": 0.6
+            },
+            "end": {
+              "x": 122,
+              "y": 206,
+              "s": 0.6
+            },
+            "flip": true
+          },
+          {
+            "id": "jeep",
+            "objekt": "jeep",
+            "layer": 1.5,
+            "at": {
+              "x": 46,
+              "y": 194,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 78,
+              "y": 200,
+              "s": 0.36
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Löwen! Sie ruhen im Schatten. {kind.name} bleibt ganz leise im Jeep.",
+              "6-8": "Im Schatten der Akazie ruht ein Löwenrudel. {kind.name} beobachtet es leise vom Jeep aus. Die Löwen dösen fast den ganzen Tag, aber am Abend werden sie wach."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Löwen leben als Familie im Rudel. Meistens jagen die Löwinnen, und der Löwe beschützt das Revier."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Das Nashorn",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f6",
+        "hintergrund": "Savanne (bg_savanne), Nashorn, Jeep hält Abstand",
+        "animation": "Das Nashorn trottet gemächlich durchs Bild.",
+        "ton": "Schnauben, Stapfen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "nashorn",
+            "objekt": "nashorn",
+            "layer": 1.6,
+            "start": {
+              "x": 250,
+              "y": 198,
+              "s": 1.6
+            },
+            "end": {
+              "x": 190,
+              "y": 198,
+              "s": 1.6
+            },
+            "flip": true
+          },
+          {
+            "id": "jeep",
+            "objekt": "jeep",
+            "layer": 1.5,
+            "at": {
+              "x": 46,
+              "y": 196,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 92,
+              "y": 202,
+              "s": 0.36
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Ein Nashorn! Es hat ein dickes Fell und ein Horn auf der Nase. Es sieht nicht gut, aber es riecht und hört sehr gut.",
+              "6-8": "Ein Nashorn trottet durchs Gras. Es hat ein dickes Fell und zwei Hörner auf der Nase. Es sieht nicht besonders gut, aber es hört und riecht dafür umso besser. Deshalb bleibt {kind.name} ganz still."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Nashörner sind selten und werden beschützt. Ihr Horn besteht aus demselben Stoff wie unsere Fingernägel."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Am Wasserloch",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f7",
+        "hintergrund": "Savanne (bg_savanne), Wasserloch mit vielen Tieren",
+        "animation": "Tiere kommen zum Wasserloch und trinken friedlich nebeneinander.",
+        "ton": "Plätschern, leise Tiergeräusche",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "wasser",
+            "objekt": "wasserloch",
+            "layer": 1,
+            "at": {
+              "x": 160,
+              "y": 188,
+              "s": 2
+            }
+          },
+          {
+            "id": "flusspferd",
+            "objekt": "flusspferd",
+            "layer": 1.5,
+            "at": {
+              "x": 164,
+              "y": 190,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "elefant",
+            "objekt": "elefant",
+            "layer": 1.4,
+            "at": {
+              "x": 244,
+              "y": 180,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "giraffe",
+            "objekt": "giraffe",
+            "layer": 1.4,
+            "at": {
+              "x": 70,
+              "y": 178,
+              "s": 1
+            }
+          },
+          {
+            "id": "zebra",
+            "objekt": "zebra",
+            "layer": 1.6,
+            "start": {
+              "x": 20,
+              "y": 206,
+              "s": 0.9
+            },
+            "end": {
+              "x": 112,
+              "y": 206,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 276,
+              "y": 204,
+              "s": 0.34
+            },
+            "flip": true,
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Am Wasserloch trinken alle Tiere zusammen. Hier gibt es keinen Streit. Wasser ist kostbar.",
+              "6-8": "Es ist heiß und trocken. Am Wasserloch treffen sich viele Tiere zum Trinken: Elefant, Giraffe, Zebra und Flusspferd. Hier gibt es keinen Streit, denn das Wasser ist für alle da."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "In der Savanne gibt es monatelang kaum Regen. Wasserlöcher sind lebenswichtig für alle Tiere."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Abend in der Savanne",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "f8",
+        "hintergrund": "Savanne (bg_savanne) im Abendlicht, Jeep fährt heim",
+        "animation": "Der Jeep fährt dem Sonnenuntergang entgegen, Tiere stehen als Silhouetten am Horizont.",
+        "ton": "Grillen, ruhige Musik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_savanne",
+            "layer": 0
+          },
+          {
+            "id": "abend",
+            "objekt": "abendlicht",
+            "layer": 0.5
+          },
+          {
+            "id": "giraffe",
+            "objekt": "giraffe",
+            "layer": 1,
+            "at": {
+              "x": 226,
+              "y": 150,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "elefant",
+            "objekt": "elefant",
+            "layer": 1,
+            "at": {
+              "x": 262,
+              "y": 156,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "jeep",
+            "objekt": "jeep",
+            "layer": 1.6,
+            "start": {
+              "x": 60,
+              "y": 200,
+              "s": 1.2
+            },
+            "end": {
+              "x": 132,
+              "y": 200,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 60,
+              "y": 200,
+              "s": 0.36
+            },
+            "end": {
+              "x": 132,
+              "y": 200,
+              "s": 0.36
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Die Sonne geht unter. Was für ein Tag! In Afrika leben Tiere frei, und wir müssen sie schützen.",
+              "6-8": "Die Sonne wird rot und sinkt hinter die Berge. {kind.name} fährt zurück zur Lodge und hat so viel gesehen, wie noch nie. Die Tiere leben hier frei, und deshalb gibt es große Nationalparks, die sie beschützen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Nationalparks schützen die wilden Tiere und ihr Zuhause. Ranger passen dort auf sie auf."
+          }
+        ]
+      }
+    }
+  ]
+}

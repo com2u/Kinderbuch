@@ -1,0 +1,1602 @@
+{
+  "id": "wimmeljahrmarkt",
+  "titel": "Der große Jahrmarkt",
+  "typ": "wimmelbild",
+  "thema": null,
+  "interaktionen": [],
+  "daten": {
+    "schema_version": 1,
+    "id": "wimmeljahrmarkt",
+    "hintergrund": "Jahrmarkt am Abend (bg_jm_jahrmarkt)",
+    "objekte": [
+      {
+        "id": "hintergrund",
+        "objekt": "bg_jm_jahrmarkt",
+        "layer": 0
+      },
+      {
+        "id": "jm_heissluftballon-1",
+        "objekt": "jm_heissluftballon",
+        "layer": 0.35,
+        "at": {
+          "x": 150,
+          "y": 74,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "jm_feuerwerk-1",
+        "objekt": "jm_feuerwerk",
+        "layer": 0.3,
+        "at": {
+          "x": 48,
+          "y": 62,
+          "s": 0.8
+        },
+        "lw": 1.8,
+        "p": {
+          "f": "#ff7b54",
+          "g": "#ffd23f"
+        }
+      },
+      {
+        "id": "jm_feuerwerk-2",
+        "objekt": "jm_feuerwerk",
+        "layer": 0.3,
+        "at": {
+          "x": 108,
+          "y": 46,
+          "s": 0.6
+        },
+        "lw": 2.04,
+        "p": {
+          "f": "#4cc9f0",
+          "g": "#ffffff"
+        }
+      },
+      {
+        "id": "jm_feuerwerk-3",
+        "objekt": "jm_feuerwerk",
+        "layer": 0.3,
+        "at": {
+          "x": 190,
+          "y": 24,
+          "s": 0.5
+        },
+        "lw": 2.27,
+        "p": {
+          "f": "#f78fb3",
+          "g": "#ffd23f"
+        }
+      },
+      {
+        "id": "jm_feuerwerk-4",
+        "objekt": "jm_feuerwerk",
+        "layer": 0.3,
+        "at": {
+          "x": 74,
+          "y": 24,
+          "s": 0.4
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#5cb85c",
+          "g": "#ffffff"
+        }
+      },
+      {
+        "id": "jm_feuerwerk-5",
+        "objekt": "jm_feuerwerk",
+        "layer": 0.3,
+        "at": {
+          "x": 16,
+          "y": 34,
+          "s": 0.45
+        },
+        "lw": 2.42,
+        "p": {
+          "f": "#9b5de5",
+          "g": "#ffd23f"
+        }
+      },
+      {
+        "id": "jm_feuerwerk-6",
+        "objekt": "jm_feuerwerk",
+        "layer": 0.3,
+        "at": {
+          "x": 286,
+          "y": 20,
+          "s": 0.4
+        },
+        "lw": 2.6,
+        "p": {
+          "f": "#ffd23f",
+          "g": "#ff7b54"
+        }
+      },
+      {
+        "id": "jm_feuerwerk-7",
+        "objekt": "jm_feuerwerk",
+        "layer": 0.3,
+        "at": {
+          "x": 232,
+          "y": 20,
+          "s": 0.35
+        },
+        "lw": 2.82,
+        "p": {
+          "f": "#4cc9f0",
+          "g": "#ffffff"
+        }
+      },
+      {
+        "id": "drachen-1",
+        "objekt": "drachen",
+        "layer": 0.4,
+        "at": {
+          "x": 66,
+          "y": 92,
+          "s": 0.34
+        },
+        "lw": 2.87
+      },
+      {
+        "id": "moewen-1",
+        "objekt": "moewen",
+        "layer": 0.4,
+        "at": {
+          "x": 214,
+          "y": 30,
+          "s": 0.35
+        },
+        "lw": 2.82
+      },
+      {
+        "id": "baum-1",
+        "objekt": "baum",
+        "layer": 0.6,
+        "at": {
+          "x": 4,
+          "y": 108,
+          "s": 0.32
+        },
+        "lw": 2.97
+      },
+      {
+        "id": "baum-2",
+        "objekt": "baum",
+        "layer": 0.6,
+        "at": {
+          "x": 293,
+          "y": 106,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "baum-3",
+        "objekt": "baum",
+        "layer": 0.6,
+        "at": {
+          "x": 102,
+          "y": 100,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "baum-4",
+        "objekt": "baum",
+        "layer": 0.6,
+        "at": {
+          "x": 152,
+          "y": 100,
+          "s": 0.18
+        },
+        "lw": 4.2
+      },
+      {
+        "id": "baum-5",
+        "objekt": "baum",
+        "layer": 0.6,
+        "at": {
+          "x": 188,
+          "y": 100,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "baum-6",
+        "objekt": "baum",
+        "layer": 0.6,
+        "at": {
+          "x": 292,
+          "y": 130,
+          "s": 0.32
+        },
+        "lw": 2.97
+      },
+      {
+        "id": "jm_zirkuszelt-1",
+        "objekt": "jm_zirkuszelt",
+        "layer": 1.35,
+        "at": {
+          "x": 24,
+          "y": 106,
+          "s": 0.52
+        },
+        "lw": 2.22
+      },
+      {
+        "id": "jm_zirkuswagen-1",
+        "objekt": "jm_zirkuswagen",
+        "layer": 1.4,
+        "at": {
+          "x": 80,
+          "y": 119,
+          "s": 0.36
+        },
+        "lw": 2.77
+      },
+      {
+        "id": "katze-1",
+        "objekt": "katze",
+        "layer": 1.4,
+        "at": {
+          "x": 64,
+          "y": 122,
+          "s": 0.09
+        },
+        "lw": 6.36,
+        "flip": true
+      },
+      {
+        "id": "jm_wohnwagen-1",
+        "objekt": "jm_wohnwagen",
+        "layer": 1.43,
+        "at": {
+          "x": 10,
+          "y": 128,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "jm_achterbahn-1",
+        "objekt": "jm_achterbahn",
+        "layer": 1.35,
+        "at": {
+          "x": 124,
+          "y": 104,
+          "s": 0.52
+        },
+        "lw": 2.22
+      },
+      {
+        "id": "jm_fallturm-1",
+        "objekt": "jm_fallturm",
+        "layer": 1.33,
+        "at": {
+          "x": 172,
+          "y": 99,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "jm_kettenkarussell-1",
+        "objekt": "jm_kettenkarussell",
+        "layer": 1.36,
+        "at": {
+          "x": 205,
+          "y": 108,
+          "s": 0.5
+        },
+        "lw": 2.27
+      },
+      {
+        "id": "jm_riesenrad-1",
+        "objekt": "jm_riesenrad",
+        "layer": 1.37,
+        "at": {
+          "x": 255,
+          "y": 111,
+          "s": 0.58
+        },
+        "lw": 2.08
+      },
+      {
+        "id": "kind-1",
+        "objekt": "kind",
+        "layer": 1.41,
+        "at": {
+          "x": 252,
+          "y": 118,
+          "s": 0.1
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#d9d9d9",
+          "skin": "#8d5524",
+          "coat": "#2e86de"
+        }
+      },
+      {
+        "id": "girlande-1",
+        "objekt": "girlande",
+        "layer": 1.9,
+        "at": {
+          "x": 66,
+          "y": 112,
+          "s": 0.5
+        },
+        "lw": 2.27
+      },
+      {
+        "id": "girlande-2",
+        "objekt": "girlande",
+        "layer": 1.9,
+        "at": {
+          "x": 230,
+          "y": 128,
+          "s": 0.5
+        },
+        "lw": 2.27
+      },
+      {
+        "id": "jm_pferdekarussell-1",
+        "objekt": "jm_pferdekarussell",
+        "layer": 1.47,
+        "at": {
+          "x": 56,
+          "y": 142,
+          "s": 0.46
+        },
+        "lw": 2.39
+      },
+      {
+        "id": "jm_spiegelkabinett-1",
+        "objekt": "jm_spiegelkabinett",
+        "layer": 1.45,
+        "at": {
+          "x": 122,
+          "y": 136,
+          "s": 0.48
+        },
+        "lw": 2.33
+      },
+      {
+        "id": "jm_geisterbahn-1",
+        "objekt": "jm_geisterbahn",
+        "layer": 1.43,
+        "at": {
+          "x": 224,
+          "y": 128,
+          "s": 0.46
+        },
+        "lw": 2.39
+      },
+      {
+        "id": "jm_autoscooter-1",
+        "objekt": "jm_autoscooter",
+        "layer": 1.44,
+        "at": {
+          "x": 274,
+          "y": 132,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "jm_laterne-1",
+        "objekt": "jm_laterne",
+        "layer": 1.51,
+        "at": {
+          "x": 112,
+          "y": 152,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "jm_laterne-2",
+        "objekt": "jm_laterne",
+        "layer": 1.5,
+        "at": {
+          "x": 200,
+          "y": 150,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "jm_laterne-3",
+        "objekt": "jm_laterne",
+        "layer": 1.37,
+        "at": {
+          "x": 154,
+          "y": 112,
+          "s": 0.36
+        },
+        "lw": 2.77
+      },
+      {
+        "id": "jm_gluehbirnenkette-1",
+        "objekt": "jm_gluehbirnenkette",
+        "layer": 1.95,
+        "at": {
+          "x": 156,
+          "y": 160,
+          "s": 0.8
+        },
+        "lw": 1.8
+      },
+      {
+        "id": "jm_zuckerwatte-1",
+        "objekt": "jm_zuckerwatte",
+        "layer": 1.53,
+        "at": {
+          "x": 22,
+          "y": 160,
+          "s": 0.45
+        },
+        "lw": 2.42
+      },
+      {
+        "id": "kind-2",
+        "objekt": "kind",
+        "layer": 1.57,
+        "at": {
+          "x": 44,
+          "y": 166,
+          "s": 0.12
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#6b3e26",
+          "skin": "#e0a96d",
+          "coat": "#2a9d8f"
+        }
+      },
+      {
+        "id": "jm_wuerstchenbude-1",
+        "objekt": "jm_wuerstchenbude",
+        "layer": 1.53,
+        "at": {
+          "x": 72,
+          "y": 160,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "hund-1",
+        "objekt": "hund",
+        "layer": 1.56,
+        "at": {
+          "x": 50,
+          "y": 168,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "jm_bratwurst-1",
+        "objekt": "jm_bratwurst",
+        "layer": 1.62,
+        "at": {
+          "x": 80,
+          "y": 141,
+          "s": 0.26
+        },
+        "lw": 3.37
+      },
+      {
+        "id": "jm_mandelstand-1",
+        "objekt": "jm_mandelstand",
+        "layer": 1.62,
+        "at": {
+          "x": 24,
+          "y": 186,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "jm_lebkuchenherz-1",
+        "objekt": "jm_lebkuchenherz",
+        "layer": 1.63,
+        "at": {
+          "x": 6,
+          "y": 190,
+          "s": 0.28
+        },
+        "lw": 3.22,
+        "p": {
+          "f": "#ffffff"
+        }
+      },
+      {
+        "id": "jm_lebkuchenherz-2",
+        "objekt": "jm_lebkuchenherz",
+        "layer": 1.63,
+        "at": {
+          "x": 46,
+          "y": 189,
+          "s": 0.26
+        },
+        "lw": 3.37,
+        "p": {
+          "f": "#ffd23f"
+        },
+        "flip": true
+      },
+      {
+        "id": "jm_limostand-1",
+        "objekt": "jm_limostand",
+        "layer": 1.62,
+        "at": {
+          "x": 62,
+          "y": 186,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "jm_popcornwagen-1",
+        "objekt": "jm_popcornwagen",
+        "layer": 1.69,
+        "at": {
+          "x": 92,
+          "y": 207,
+          "s": 0.58
+        },
+        "lw": 2.08
+      },
+      {
+        "id": "jm_popcorn-1",
+        "objekt": "jm_popcorn",
+        "layer": 1.69,
+        "at": {
+          "x": 114,
+          "y": 207,
+          "s": 0.35
+        },
+        "lw": 2.82
+      },
+      {
+        "id": "jm_popcorntuete-1",
+        "objekt": "jm_popcorntuete",
+        "layer": 1.67,
+        "at": {
+          "x": 118,
+          "y": 201,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "elternteil-1",
+        "objekt": "elternteil",
+        "layer": 1.71,
+        "at": {
+          "x": 70,
+          "y": 208,
+          "s": 0.14
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "down",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#8a5a2b",
+          "skin": "#f8d0b0",
+          "coat": "#ff7b54",
+          "rolle": "papa"
+        }
+      },
+      {
+        "id": "jm_eiswagen-1",
+        "objekt": "jm_eiswagen",
+        "layer": 1.69,
+        "at": {
+          "x": 24,
+          "y": 208,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "eis-1",
+        "objekt": "eis",
+        "layer": 1.69,
+        "at": {
+          "x": 50,
+          "y": 206,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "jm_liebesapfel-1",
+        "objekt": "jm_liebesapfel",
+        "layer": 1.62,
+        "at": {
+          "x": 30,
+          "y": 150,
+          "s": 0.3
+        },
+        "lw": 3.09,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "jm_liebesapfel-2",
+        "objekt": "jm_liebesapfel",
+        "layer": 1.62,
+        "at": {
+          "x": 35,
+          "y": 150,
+          "s": 0.3
+        },
+        "lw": 3.09,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "jm_lampion-1",
+        "objekt": "jm_lampion",
+        "layer": 1.9,
+        "at": {
+          "x": 8,
+          "y": 160,
+          "s": 0.5
+        },
+        "lw": 2.27,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "jm_lampion-2",
+        "objekt": "jm_lampion",
+        "layer": 1.9,
+        "at": {
+          "x": 48,
+          "y": 150,
+          "s": 0.5
+        },
+        "lw": 2.27,
+        "p": {
+          "f": "#ffd23f"
+        }
+      },
+      {
+        "id": "jm_lampion-3",
+        "objekt": "jm_lampion",
+        "layer": 1.9,
+        "at": {
+          "x": 96,
+          "y": 150,
+          "s": 0.5
+        },
+        "lw": 2.27,
+        "p": {
+          "f": "#2e86de"
+        }
+      },
+      {
+        "id": "blume-1",
+        "objekt": "blume",
+        "layer": 1.55,
+        "at": {
+          "x": 112,
+          "y": 166,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "blume-2",
+        "objekt": "blume",
+        "layer": 1.57,
+        "at": {
+          "x": 118,
+          "y": 170,
+          "s": 0.18
+        },
+        "lw": 4.2
+      },
+      {
+        "id": "jm_eingangstor-1",
+        "objekt": "jm_eingangstor",
+        "layer": 1.69,
+        "at": {
+          "x": 145,
+          "y": 208,
+          "s": 0.52
+        },
+        "lw": 2.22
+      },
+      {
+        "id": "jm_kassenhaeuschen-1",
+        "objekt": "jm_kassenhaeuschen",
+        "layer": 1.56,
+        "at": {
+          "x": 118,
+          "y": 168,
+          "s": 0.46
+        },
+        "lw": 2.39
+      },
+      {
+        "id": "jm_muelleimer-1",
+        "objekt": "jm_muelleimer",
+        "layer": 1.63,
+        "at": {
+          "x": 106,
+          "y": 190,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "jm_ballonwagen-1",
+        "objekt": "jm_ballonwagen",
+        "layer": 1.57,
+        "at": {
+          "x": 170,
+          "y": 170,
+          "s": 0.5
+        },
+        "lw": 2.27
+      },
+      {
+        "id": "freund-1",
+        "objekt": "freund",
+        "layer": 1.63,
+        "at": {
+          "x": 190,
+          "y": 182,
+          "s": 0.12
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#2b2b2b",
+          "skin": "#a9703f",
+          "coat": "#9b5de5"
+        }
+      },
+      {
+        "id": "ballon-1",
+        "objekt": "ballon",
+        "layer": 1.75,
+        "at": {
+          "x": 193,
+          "y": 160,
+          "s": 0.26
+        },
+        "lw": 3.37,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "ballon-2",
+        "objekt": "ballon",
+        "layer": 1.75,
+        "at": {
+          "x": 187,
+          "y": 130,
+          "s": 0.22
+        },
+        "lw": 3.72,
+        "p": {
+          "f": "#ffc300"
+        }
+      },
+      {
+        "id": "ballon-3",
+        "objekt": "ballon",
+        "layer": 1.75,
+        "at": {
+          "x": 181,
+          "y": 102,
+          "s": 0.17
+        },
+        "lw": 4.34,
+        "p": {
+          "f": "#2e86de"
+        }
+      },
+      {
+        "id": "ballon-4",
+        "objekt": "ballon",
+        "layer": 1.75,
+        "at": {
+          "x": 176,
+          "y": 78,
+          "s": 0.13
+        },
+        "lw": 5.1,
+        "p": {
+          "f": "#9b5de5"
+        }
+      },
+      {
+        "id": "jm_drehorgel-1",
+        "objekt": "jm_drehorgel",
+        "layer": 1.46,
+        "at": {
+          "x": 180,
+          "y": 138,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "jm_bank-1",
+        "objekt": "jm_bank",
+        "layer": 1.67,
+        "at": {
+          "x": 190,
+          "y": 202,
+          "s": 0.3
+        },
+        "lw": 3.09,
+        "flip": true
+      },
+      {
+        "id": "wegweiser-1",
+        "objekt": "wegweiser",
+        "layer": 1.53,
+        "at": {
+          "x": 152,
+          "y": 158,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "kind-3",
+        "objekt": "kind",
+        "layer": 1.65,
+        "at": {
+          "x": 150,
+          "y": 190,
+          "s": 0.12
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#b5541c",
+          "skin": "#ffdbac",
+          "coat": "#5cb85c"
+        }
+      },
+      {
+        "id": "elternteil-2",
+        "objekt": "elternteil",
+        "layer": 1.61,
+        "at": {
+          "x": 138,
+          "y": 176,
+          "s": 0.13
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "down",
+          "expr": "happy",
+          "v": 2,
+          "hair": "kurz",
+          "hairC": "#3b2a20",
+          "skin": "#c68642",
+          "coat": "#e63946",
+          "rolle": "mama"
+        },
+        "flip": true
+      },
+      {
+        "id": "jm_greifautomat-1",
+        "objekt": "jm_greifautomat",
+        "layer": 1.57,
+        "at": {
+          "x": 208,
+          "y": 170,
+          "s": 0.38
+        },
+        "lw": 2.68
+      },
+      {
+        "id": "jm_dosenwerfen-1",
+        "objekt": "jm_dosenwerfen",
+        "layer": 1.55,
+        "at": {
+          "x": 243,
+          "y": 166,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "jm_dosen-1",
+        "objekt": "jm_dosen",
+        "layer": 1.58,
+        "at": {
+          "x": 230,
+          "y": 175,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "jm_wurfbude-1",
+        "objekt": "jm_wurfbude",
+        "layer": 1.55,
+        "at": {
+          "x": 281,
+          "y": 166,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "jm_losbude-1",
+        "objekt": "jm_losbude",
+        "layer": 1.61,
+        "at": {
+          "x": 220,
+          "y": 182,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "teddy-1",
+        "objekt": "teddy",
+        "layer": 1.63,
+        "at": {
+          "x": 200,
+          "y": 190,
+          "s": 0.55
+        },
+        "lw": 2.15
+      },
+      {
+        "id": "jm_ringwurf-1",
+        "objekt": "jm_ringwurf",
+        "layer": 1.61,
+        "at": {
+          "x": 252,
+          "y": 182,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "jm_entenangeln-1",
+        "objekt": "jm_entenangeln",
+        "layer": 1.62,
+        "at": {
+          "x": 286,
+          "y": 186,
+          "s": 0.42
+        },
+        "lw": 2.52
+      },
+      {
+        "id": "kind-4",
+        "objekt": "kind",
+        "layer": 1.66,
+        "at": {
+          "x": 268,
+          "y": 192,
+          "s": 0.12
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "v": 1,
+          "hair": "lang",
+          "hairC": "#f2d16b",
+          "skin": "#8d5524",
+          "coat": "#4cc9f0"
+        },
+        "flip": true
+      },
+      {
+        "id": "jm_angelrute-1",
+        "objekt": "jm_angelrute",
+        "layer": 1.7,
+        "at": {
+          "x": 273,
+          "y": 193,
+          "s": 0.28
+        },
+        "lw": 3.22,
+        "p": {
+          "duck": 1
+        },
+        "flip": true
+      },
+      {
+        "id": "jm_plueschhase-1",
+        "objekt": "jm_plueschhase",
+        "layer": 1.63,
+        "at": {
+          "x": 232,
+          "y": 189,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "jm_plueschenhorn-1",
+        "objekt": "jm_plueschenhorn",
+        "layer": 1.64,
+        "at": {
+          "x": 240,
+          "y": 191,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "zaun-1",
+        "objekt": "zaun",
+        "layer": 1.69,
+        "at": {
+          "x": 236,
+          "y": 206,
+          "s": 0.38
+        },
+        "lw": 2.68,
+        "p": {
+          "n": 4
+        }
+      },
+      {
+        "id": "zaun-2",
+        "objekt": "zaun",
+        "layer": 1.69,
+        "at": {
+          "x": 278,
+          "y": 207,
+          "s": 0.38
+        },
+        "lw": 2.68,
+        "p": {
+          "n": 4
+        }
+      },
+      {
+        "id": "jm_pony-1",
+        "objekt": "jm_pony",
+        "layer": 1.7,
+        "at": {
+          "x": 246,
+          "y": 209,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "freund-2",
+        "objekt": "freund",
+        "layer": 1.71,
+        "at": {
+          "x": 226,
+          "y": 206,
+          "s": 0.11
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "v": 2,
+          "hair": "locken",
+          "hairC": "#d9d9d9",
+          "skin": "#e0a96d",
+          "coat": "#f78fb3"
+        }
+      },
+      {
+        "id": "apfel-1",
+        "objekt": "apfel",
+        "layer": 1.68,
+        "at": {
+          "x": 232,
+          "y": 204,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "ziege-1",
+        "objekt": "ziege",
+        "layer": 1.69,
+        "at": {
+          "x": 266,
+          "y": 207,
+          "s": 0.2
+        },
+        "lw": 3.94,
+        "flip": true
+      },
+      {
+        "id": "schaf-1",
+        "objekt": "schaf",
+        "layer": 1.69,
+        "at": {
+          "x": 290,
+          "y": 206,
+          "s": 0.28
+        },
+        "lw": 3.22,
+        "flip": true
+      },
+      {
+        "id": "huhn-1",
+        "objekt": "huhn",
+        "layer": 1.7,
+        "at": {
+          "x": 214,
+          "y": 209,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "kueken-1",
+        "objekt": "kueken",
+        "layer": 1.7,
+        "at": {
+          "x": 220,
+          "y": 210,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "heuballen-1",
+        "objekt": "heuballen",
+        "layer": 1.65,
+        "at": {
+          "x": 295,
+          "y": 196,
+          "s": 0.28
+        },
+        "lw": 3.22
+      },
+      {
+        "id": "jm_lampion-4",
+        "objekt": "jm_lampion",
+        "layer": 1.9,
+        "at": {
+          "x": 214,
+          "y": 150,
+          "s": 0.5
+        },
+        "lw": 2.27,
+        "p": {
+          "f": "#9b5de5"
+        }
+      },
+      {
+        "id": "jm_lampion-5",
+        "objekt": "jm_lampion",
+        "layer": 1.9,
+        "at": {
+          "x": 262,
+          "y": 152,
+          "s": 0.5
+        },
+        "lw": 2.27,
+        "p": {
+          "f": "#f78fb3"
+        }
+      },
+      {
+        "id": "jm_muelleimer-2",
+        "objekt": "jm_muelleimer",
+        "layer": 1.69,
+        "at": {
+          "x": 206,
+          "y": 208,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "jm_popcorntuete-2",
+        "objekt": "jm_popcorntuete",
+        "layer": 1.59,
+        "at": {
+          "x": 56,
+          "y": 176,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "jm_popcorntuete-3",
+        "objekt": "jm_popcorntuete",
+        "layer": 1.65,
+        "at": {
+          "x": 160,
+          "y": 196,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "jm_liebesapfel-3",
+        "objekt": "jm_liebesapfel",
+        "layer": 1.63,
+        "at": {
+          "x": 40,
+          "y": 190,
+          "s": 0.28
+        },
+        "lw": 3.22,
+        "p": {
+          "f": "#e63946"
+        }
+      },
+      {
+        "id": "jm_liebesapfel-4",
+        "objekt": "jm_liebesapfel",
+        "layer": 1.64,
+        "at": {
+          "x": 44,
+          "y": 192,
+          "s": 0.28
+        },
+        "lw": 3.22,
+        "p": {
+          "f": "#9b5de5"
+        }
+      },
+      {
+        "id": "jm_gummiente-1",
+        "objekt": "jm_gummiente",
+        "layer": 1.59,
+        "at": {
+          "x": 258,
+          "y": 178,
+          "s": 0.28
+        },
+        "lw": 3.22
+      },
+      {
+        "id": "blume-3",
+        "objekt": "blume",
+        "layer": 1.47,
+        "at": {
+          "x": 6,
+          "y": 140,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "blume-4",
+        "objekt": "blume",
+        "layer": 1.49,
+        "at": {
+          "x": 14,
+          "y": 146,
+          "s": 0.18
+        },
+        "lw": 4.2
+      },
+      {
+        "id": "blume-5",
+        "objekt": "blume",
+        "layer": 1.47,
+        "at": {
+          "x": 100,
+          "y": 142,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "blume-6",
+        "objekt": "blume",
+        "layer": 1.39,
+        "at": {
+          "x": 292,
+          "y": 118,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "blume-7",
+        "objekt": "blume",
+        "layer": 1.41,
+        "at": {
+          "x": 284,
+          "y": 124,
+          "s": 0.18
+        },
+        "lw": 4.2
+      },
+      {
+        "id": "blume-8",
+        "objekt": "blume",
+        "layer": 1.36,
+        "at": {
+          "x": 196,
+          "y": 108,
+          "s": 0.16
+        },
+        "lw": 4.5
+      },
+      {
+        "id": "blume-9",
+        "objekt": "blume",
+        "layer": 1.4,
+        "at": {
+          "x": 140,
+          "y": 120,
+          "s": 0.16
+        },
+        "lw": 4.5
+      },
+      {
+        "id": "blume-10",
+        "objekt": "blume",
+        "layer": 1.69,
+        "at": {
+          "x": 4,
+          "y": 208,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "blume-11",
+        "objekt": "blume",
+        "layer": 1.65,
+        "at": {
+          "x": 132,
+          "y": 196,
+          "s": 0.18
+        },
+        "lw": 4.2
+      },
+      {
+        "id": "schmetterling-1",
+        "objekt": "schmetterling",
+        "layer": 1.9,
+        "at": {
+          "x": 120,
+          "y": 150,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "schmetterling-2",
+        "objekt": "schmetterling",
+        "layer": 1.9,
+        "at": {
+          "x": 276,
+          "y": 120,
+          "s": 0.2
+        },
+        "lw": 3.94,
+        "flip": true
+      },
+      {
+        "id": "schmetterling-3",
+        "objekt": "schmetterling",
+        "layer": 1.9,
+        "at": {
+          "x": 10,
+          "y": 120,
+          "s": 0.18
+        },
+        "lw": 4.2
+      },
+      {
+        "id": "jm_waffelstand-1",
+        "objekt": "jm_waffelstand",
+        "layer": 1.53,
+        "at": {
+          "x": 100,
+          "y": 160,
+          "s": 0.38
+        },
+        "lw": 2.68
+      },
+      {
+        "id": "baum-7",
+        "objekt": "baum",
+        "layer": 1.56,
+        "at": {
+          "x": 296,
+          "y": 168,
+          "s": 0.3
+        },
+        "lw": 3.09
+      },
+      {
+        "id": "jm_bank-2",
+        "objekt": "jm_bank",
+        "layer": 1.5,
+        "at": {
+          "x": 292,
+          "y": 150,
+          "s": 0.28
+        },
+        "lw": 3.22,
+        "flip": true
+      },
+      {
+        "id": "jm_laterne-4",
+        "objekt": "jm_laterne",
+        "layer": 1.65,
+        "at": {
+          "x": 126,
+          "y": 196,
+          "s": 0.38
+        },
+        "lw": 2.68
+      },
+      {
+        "id": "jm_laterne-5",
+        "objekt": "jm_laterne",
+        "layer": 1.47,
+        "at": {
+          "x": 296,
+          "y": 142,
+          "s": 0.34
+        },
+        "lw": 2.87
+      },
+      {
+        "id": "girlande-3",
+        "objekt": "girlande",
+        "layer": 1.9,
+        "at": {
+          "x": 120,
+          "y": 142,
+          "s": 0.45
+        },
+        "lw": 2.42
+      },
+      {
+        "id": "girlande-4",
+        "objekt": "girlande",
+        "layer": 1.9,
+        "at": {
+          "x": 40,
+          "y": 130,
+          "s": 0.4
+        },
+        "lw": 2.6
+      },
+      {
+        "id": "freund-3",
+        "objekt": "freund",
+        "layer": 1.45,
+        "at": {
+          "x": 98,
+          "y": 128,
+          "s": 0.1
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "kurz",
+          "hairC": "#6b3e26",
+          "skin": "#f8d0b0",
+          "coat": "#ffc300"
+        },
+        "flip": true
+      },
+      {
+        "id": "kind-5",
+        "objekt": "kind",
+        "layer": 1.44,
+        "at": {
+          "x": 150,
+          "y": 126,
+          "s": 0.1
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "up",
+          "expr": "happy",
+          "v": 2,
+          "hair": "lang",
+          "hairC": "#8a5a2b",
+          "skin": "#a9703f",
+          "coat": "#2e86de"
+        }
+      },
+      {
+        "id": "kind-6",
+        "objekt": "kind",
+        "layer": 1.43,
+        "at": {
+          "x": 204,
+          "y": 122,
+          "s": 0.1
+        },
+        "lw": 6.5,
+        "p": {
+          "arms": "wave",
+          "expr": "happy",
+          "v": 1,
+          "hair": "locken",
+          "hairC": "#2b2b2b",
+          "skin": "#ffdbac",
+          "coat": "#2a9d8f"
+        },
+        "flip": true
+      },
+      {
+        "id": "hase-1",
+        "objekt": "hase",
+        "layer": 1.69,
+        "at": {
+          "x": 252,
+          "y": 207,
+          "s": 0.2
+        },
+        "lw": 3.94
+      },
+      {
+        "id": "meerschweinchen-1",
+        "objekt": "meerschweinchen",
+        "layer": 1.69,
+        "at": {
+          "x": 258,
+          "y": 208,
+          "s": 0.25
+        },
+        "lw": 3.45,
+        "flip": true
+      },
+      {
+        "id": "ball-1",
+        "objekt": "ball",
+        "layer": 1.67,
+        "at": {
+          "x": 140,
+          "y": 200,
+          "s": 0.2
+        },
+        "lw": 3.94
+      }
+    ],
+    "texte": []
+  }
+}

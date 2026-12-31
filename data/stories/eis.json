@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "id": "eis",
+  "titel": "Eine Reise ins ewige Eis",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Lernen: Pole, Eis, Polartag und Polarnacht, Tiere",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "Forscher: Nebenfigur"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Brrr, ist das kalt!",
+    "erzaehlform": "Er/Sie-Form im Präsens; die Reise geht zum Südpol (Antarktis); jede Seite endet mit einer Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz)",
+    "musik": "Wind und knirschender Schnee, am Ende Glöckchen für die Polarlichter"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Ganz unten auf der Erde",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i1",
+        "hintergrund": "Erdkugel (erde), das Kind zeigt auf den Südpol",
+        "animation": "Die Erdkugel dreht sich ein Stück, ein Pfeil zeigt nach unten.",
+        "ton": "Windpfeifen, Anfangsmusik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_weltraum",
+            "layer": 0
+          },
+          {
+            "id": "erde",
+            "objekt": "erde",
+            "layer": 1,
+            "start": {
+              "x": 200,
+              "y": 112,
+              "s": 2.6,
+              "r": -12
+            },
+            "end": {
+              "x": 200,
+              "y": 112,
+              "s": 2.6,
+              "r": 0
+            }
+          },
+          {
+            "id": "pinguin",
+            "objekt": "pinguin",
+            "layer": 2,
+            "at": {
+              "x": 200,
+              "y": 184,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "start": {
+              "x": 60,
+              "y": 204,
+              "s": 0.42
+            },
+            "end": {
+              "x": 90,
+              "y": 204,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "{kind.name} reist ganz weit weg, bis ans untere Ende der Erde. Dort ist es eiskalt, und überall liegt Schnee.",
+              "6-8": "{kind.name} reist heute ans untere Ende der Erde, zum Südpol. Dort gibt es keine Städte und keine Bäume, nur Eis, Schnee und Wind. Brrr, ist das kalt!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Pole sind die kältesten Orte der Erde. Am Südpol wird es bis zu minus 80 Grad kalt."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Mit dem Eisbrecher",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i2",
+        "hintergrund": "Polarmeer (bg_eis), Eisbrecher bricht durch das Eis",
+        "animation": "Der Eisbrecher schiebt sich langsam vorwärts, Eisschollen brechen auf.",
+        "ton": "Krachendes Eis, Schiffsmotor",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_eis",
+            "layer": 0
+          },
+          {
+            "id": "scholle1",
+            "objekt": "eisscholle",
+            "layer": 1.5,
+            "start": {
+              "x": 60,
+              "y": 138,
+              "s": 1.2
+            },
+            "end": {
+              "x": 44,
+              "y": 142,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "schiff",
+            "objekt": "eisbrecher",
+            "layer": 1.6,
+            "start": {
+              "x": 80,
+              "y": 134,
+              "s": 1.1
+            },
+            "end": {
+              "x": 150,
+              "y": 134,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "scholle2",
+            "objekt": "eisscholle",
+            "layer": 1.7,
+            "start": {
+              "x": 240,
+              "y": 140,
+              "s": 1
+            },
+            "end": {
+              "x": 268,
+              "y": 144,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 60,
+              "y": 112,
+              "s": 0.2
+            },
+            "end": {
+              "x": 130,
+              "y": 112,
+              "s": 0.2
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Das Meer ist zugefroren. Der Eisbrecher bricht das Eis, damit das Schiff durchkommt. Kracks!",
+              "6-8": "Das Meer vor dem Pol ist zugefroren. Ein starker Eisbrecher schiebt sich langsam durch das Eis. Kracks! Mit seinem harten Bug bricht er das Eis auf, und dahinter kann {kind.name} schon die Küste sehen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Ein Eisbrecher hat einen besonders dicken Rumpf. Er bricht das Eis, damit auch andere Schiffe fahren können."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Eisberge",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i3",
+        "hintergrund": "Polarmeer (bg_eis), großer Eisberg",
+        "animation": "Der Eisberg treibt langsam durchs Bild.",
+        "ton": "Knacken und Knarzen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_eis",
+            "layer": 0
+          },
+          {
+            "id": "berg",
+            "objekt": "eisberg",
+            "layer": 1.6,
+            "start": {
+              "x": 130,
+              "y": 132,
+              "s": 1.6
+            },
+            "end": {
+              "x": 150,
+              "y": 132,
+              "s": 1.6
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 48,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Ein riesiger Eisberg treibt vorbei! Wir sehen nur die Spitze. Der meiste Teil ist unter Wasser.",
+              "6-8": "Ein riesiger Eisberg treibt langsam vorbei. {kind.name} sieht nur die weiße Spitze. Unter dem Wasser versteckt sich noch viel mehr Eis – darum müssen Schiffe aufpassen!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Von einem Eisberg sieht man nur die Spitze. Der größte Teil liegt unter dem Wasser."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Die Pinguine",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i4",
+        "hintergrund": "Eislandschaft (bg_eis), Pinguinkolonie",
+        "animation": "Ein Pinguin rutscht auf dem Bauch heran, die Küken wackeln.",
+        "ton": "Pinguin-Rufe, Wind",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_eis",
+            "layer": 0
+          },
+          {
+            "id": "pinguin1",
+            "objekt": "pinguin",
+            "layer": 1.6,
+            "at": {
+              "x": 120,
+              "y": 190,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "pinguin2",
+            "objekt": "pinguin",
+            "layer": 1.7,
+            "at": {
+              "x": 178,
+              "y": 196,
+              "s": 1.2
+            },
+            "flip": true
+          },
+          {
+            "id": "pinguin3",
+            "objekt": "pinguin",
+            "layer": 1.5,
+            "at": {
+              "x": 236,
+              "y": 178,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kueken1",
+            "objekt": "pinguin",
+            "p": {
+              "kueken": true
+            },
+            "layer": 1.8,
+            "start": {
+              "x": 150,
+              "y": 204,
+              "s": 0.9
+            },
+            "end": {
+              "x": 146,
+              "y": 204,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kueken2",
+            "objekt": "pinguin",
+            "p": {
+              "kueken": true
+            },
+            "layer": 1.8,
+            "at": {
+              "x": 206,
+              "y": 206,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "pinguin4",
+            "objekt": "pinguin",
+            "layer": 1.4,
+            "at": {
+              "x": 270,
+              "y": 170,
+              "s": 0.7
+            },
+            "flip": true
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 50,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Pinguine! Sie watscheln und rutschen auf dem Bauch. Fliegen können sie nicht, dafür schwimmen sie toll.",
+              "6-8": "Eine ganze Pinguinkolonie steht dicht beieinander. Pinguine können nicht fliegen, aber im Wasser sind sie schnell wie Torpedos. An Land watscheln sie oder rutschen auf dem Bauch. Die Küken wärmen sich zwischen den Füßen der Eltern."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Pinguine können nicht fliegen, aber sehr gut schwimmen. Sie leben nur auf der Südhalbkugel der Erde."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Die Forschungsstation",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i5",
+        "hintergrund": "Eislandschaft (bg_eis), Station mit Forscher",
+        "animation": "Der Forscher winkt, Rauch steigt aus dem Schornstein.",
+        "ton": "Funkgeräusch, Schnee knirscht",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_eis",
+            "layer": 0
+          },
+          {
+            "id": "station",
+            "objekt": "forschungsstation",
+            "layer": 1.5,
+            "at": {
+              "x": 206,
+              "y": 170,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "forscher",
+            "objekt": "forscher",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 130,
+              "y": 200,
+              "s": 0.4
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 30,
+              "y": 204,
+              "s": 0.4
+            },
+            "end": {
+              "x": 76,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "schnee",
+            "objekt": "schnee",
+            "layer": 4,
+            "start": {
+              "o": 0.2
+            },
+            "end": {
+              "o": 0.8
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Hier wohnen nur ein paar Forscher, und das nur für kurze Zeit. Sie messen das Wetter und beobachten die Tiere.",
+              "6-8": "In der Forschungsstation wohnen ein paar Forscher. Sie messen das Wetter, beobachten die Tiere und bohren tief ins Eis. Nur wenige Menschen leben hier, und auch nur für einige Monate. Dann lösen sie andere ab."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Am Südpol leben keine Menschen dauerhaft. Es gibt nur Forscher, die für einige Monate bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Die Sonne geht nicht unter",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i6",
+        "hintergrund": "Eislandschaft (bg_eis), Sonne zieht flache Bahn",
+        "animation": "Die Sonne wandert flach am Horizont entlang und geht nicht unter.",
+        "ton": "Ruhiger Wind, tickende Uhr",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_eis",
+            "layer": 0
+          },
+          {
+            "id": "sonne1",
+            "objekt": "sonne",
+            "layer": 0.4,
+            "start": {
+              "x": 30,
+              "y": 96,
+              "s": 0.6,
+              "o": 0.5
+            },
+            "end": {
+              "x": 60,
+              "y": 76,
+              "s": 0.7,
+              "o": 0.5
+            }
+          },
+          {
+            "id": "sonne2",
+            "objekt": "sonne",
+            "layer": 0.4,
+            "start": {
+              "x": 110,
+              "y": 70,
+              "s": 0.7,
+              "o": 0.7
+            },
+            "end": {
+              "x": 170,
+              "y": 66,
+              "s": 0.7,
+              "o": 0.7
+            }
+          },
+          {
+            "id": "sonne3",
+            "objekt": "sonne",
+            "layer": 0.4,
+            "start": {
+              "x": 230,
+              "y": 78,
+              "s": 0.7,
+              "o": 0.7
+            },
+            "end": {
+              "x": 270,
+              "y": 96,
+              "s": 0.6,
+              "o": 0.5
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 112,
+              "y": 204,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "forscher",
+            "objekt": "forscher",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 162,
+              "y": 204,
+              "s": 0.42
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Es ist mitten in der Nacht, aber die Sonne scheint noch. Im Sommer geht sie am Pol gar nicht unter!",
+              "6-8": "Es ist Mitternacht, und die Sonne scheint noch immer. Sie wandert nur im Kreis am Himmel entlang und geht nicht unter. {kind.name} wundert sich. Im Sommer ist es am Pol monatelang hell, im Winter monatelang dunkel."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 110,
+            "w": 92,
+            "text": "Am Pol dauert ein Tag im Sommer ein halbes Jahr. Im Winter gibt es dafür ein halbes Jahr lang Nacht."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Polarlichter",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i7",
+        "hintergrund": "Polarnacht (bg_polarnacht) mit Lichterspiel",
+        "animation": "Grüne Lichter tanzen über den Himmel.",
+        "ton": "Zarte Glockentöne",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_polarnacht",
+            "layer": 0
+          },
+          {
+            "id": "station",
+            "objekt": "forschungsstation",
+            "layer": 1.5,
+            "at": {
+              "x": 226,
+              "y": 176,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 90,
+              "y": 204,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "forscher",
+            "objekt": "forscher",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 140,
+              "y": 204,
+              "s": 0.42
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Nachts leuchtet der Himmel grün und lila. Das sind Polarlichter. Sie tanzen wie ein Vorhang.",
+              "6-8": "Im Winter, wenn es dunkel ist, passiert etwas Magisches: Grüne und lila Lichter tanzen wie Vorhänge über den Himmel. Das sind Polarlichter. {kind.name} steht mit offenem Mund da und staunt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 112,
+            "w": 92,
+            "text": "Polarlichter entstehen, wenn winzige Teilchen von der Sonne weit oben auf die Luft der Erde treffen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Die Robbe",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i8",
+        "hintergrund": "Eislandschaft (bg_eis), Robbe auf einer Scholle",
+        "animation": "Die Robbe räkelt sich, ein Pinguin watschelt vorbei.",
+        "ton": "Robbengrunzen, leises Plätschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_eis",
+            "layer": 0
+          },
+          {
+            "id": "scholle",
+            "objekt": "eisscholle",
+            "p": {
+              "w": 46
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 200,
+              "y": 150,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "robbe",
+            "objekt": "robbe",
+            "layer": 1.6,
+            "start": {
+              "x": 196,
+              "y": 150,
+              "s": 1.2
+            },
+            "end": {
+              "x": 200,
+              "y": 148,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "pinguin",
+            "objekt": "pinguin",
+            "layer": 1.7,
+            "start": {
+              "x": 20,
+              "y": 204,
+              "s": 0.9
+            },
+            "end": {
+              "x": 90,
+              "y": 204,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 130,
+              "y": 204,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Eine Robbe sonnt sich auf dem Eis. Unter ihrer Haut hat sie eine dicke Fettschicht. Die hält sie schön warm.",
+              "6-8": "Eine Robbe räkelt sich auf einer Eisscholle. Obwohl es eiskalt ist, friert sie nicht. Unter ihrer Haut hat sie eine dicke Speckschicht wie eine warme Jacke. Mit der taucht sie auch ins eisige Wasser."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Eine dicke Fettschicht schützt Robben und Pinguine vor der Kälte."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Auf der anderen Seite",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i9",
+        "hintergrund": "Erdkugel (erde) mit Eisbär oben und Pinguin unten",
+        "animation": "Der Eisbär schaut oben von der Erde, der Pinguin unten.",
+        "ton": "Leise Musik, Wind",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_weltraum",
+            "layer": 0
+          },
+          {
+            "id": "erde",
+            "objekt": "erde",
+            "layer": 1,
+            "at": {
+              "x": 150,
+              "y": 112,
+              "s": 2.6
+            }
+          },
+          {
+            "id": "eisbaer",
+            "objekt": "eisbaer",
+            "layer": 2,
+            "at": {
+              "x": 150,
+              "y": 46,
+              "s": 0.7
+            },
+            "flip": true
+          },
+          {
+            "id": "pinguin",
+            "objekt": "pinguin",
+            "layer": 2,
+            "at": {
+              "x": 150,
+              "y": 196,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 60,
+              "y": 204,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 196,
+            "y": 70,
+            "w": 92,
+            "text": {
+              "4-5": "Und Eisbären? Die wohnen ganz oben auf der Erde, am Nordpol. Pinguine und Eisbären begegnen sich nie.",
+              "6-8": "Und die Eisbären? Die wohnen am Nordpol, ganz oben auf der Erde, also auf der anderen Seite. Pinguine wohnen unten am Südpol. Obwohl man sie oft zusammen malt, begegnen sich die beiden nie."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 150,
+            "w": 92,
+            "text": "Eisbären leben am Nordpol (Arktis), Pinguine am Südpol (Antarktis). Zusammen trifft man sie nie."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 10,
+      "name": "Das Eis schmilzt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "i10",
+        "hintergrund": "Polarmeer (bg_eis), kleine Scholle mit Pinguin, Sonne",
+        "animation": "Die Scholle wird kleiner, der Pinguin wartet geduldig.",
+        "ton": "Tropfen, sanfte Musik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_eis",
+            "layer": 0
+          },
+          {
+            "id": "scholle",
+            "objekt": "eisscholle",
+            "layer": 1.4,
+            "start": {
+              "x": 170,
+              "y": 150,
+              "s": 2.2
+            },
+            "end": {
+              "x": 170,
+              "y": 150,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "pinguin",
+            "objekt": "pinguin",
+            "layer": 1.6,
+            "at": {
+              "x": 170,
+              "y": 148,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2,
+            "at": {
+              "x": 70,
+              "y": 204,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Das Eis wird weniger, weil die Erde wärmer wird. Jeder kann helfen: Licht ausmachen und Strom sparen.",
+              "6-8": "Das Eis wird weniger, weil die Erde immer wärmer wird. Die Eisschollen schmelzen und werden kleiner. {kind.name} nimmt sich vor, zu Hause Strom zu sparen und das Licht auszumachen. Auch kleine Dinge helfen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Wenn die Erde wärmer wird, schmilzt das Eis an den Polen. Energie sparen schützt das Eis."
+          }
+        ]
+      }
+    }
+  ]
+}

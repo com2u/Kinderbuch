@@ -1,0 +1,1047 @@
+{
+  "schema_version": 1,
+  "id": "stadt",
+  "titel": "Wie funktioniert eine Stadt?",
+  "genre": "abenteuer",
+  "steckbrief": {
+    "anlass": "Lernen: Stadt, Versorgung, Verkehr",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Alle arbeiten zusammen.",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Einrichtung der Stadt mit Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz)",
+    "musik": "Lebhafte Stadtmusik, am Ende ruhiger Park"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Willkommen in der Stadt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s1",
+        "hintergrund": "bg_platz",
+        "animation": "Der Bus fährt durch die Stadt.",
+        "ton": "Stadtgeräusche, Hupen, Stimmen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "h1",
+            "objekt": "hochhaus",
+            "p": {
+              "h": 120,
+              "w": 36
+            },
+            "layer": 1,
+            "at": {
+              "x": 196,
+              "y": 178,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "h2",
+            "objekt": "hochhaus",
+            "p": {
+              "h": 90,
+              "w": 30,
+              "f": "#c0846a"
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 236,
+              "y": 178,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "h3",
+            "objekt": "hochhaus",
+            "p": {
+              "h": 140,
+              "w": 30,
+              "f": "#6f9a8c"
+            },
+            "layer": 1,
+            "at": {
+              "x": 272,
+              "y": 178,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "bus",
+            "objekt": "bus",
+            "layer": 1.6,
+            "start": {
+              "x": -50,
+              "y": 196,
+              "s": 0.9
+            },
+            "end": {
+              "x": 130,
+              "y": 196,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Das ist die Stadt! Hier wohnen ganz viele Menschen nah beieinander. Alles, was sie brauchen, ist in der Nähe.",
+              "6-8": "Heute besucht {kind.name} die Stadt. Hier wohnen viele tausend Menschen eng zusammen, in Häusern und Hochhäusern. Damit alle Wasser, Strom, Ärzte, Schulen und Busse haben, arbeiten viele Menschen zusammen. {kind.name} schaut hinter die Kulissen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "In einer Stadt leben viele Menschen auf engem Raum. Darum braucht sie viele gemeinsame Einrichtungen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Das Rathaus",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s2",
+        "hintergrund": "bg_platz",
+        "animation": "Der Bürgermeister geht zum Rathaus.",
+        "ton": "Glockenschlag",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "rathaus",
+            "objekt": "rathaus",
+            "layer": 1.4,
+            "at": {
+              "x": 186,
+              "y": 184,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "bm",
+            "objekt": "beruf",
+            "p": {
+              "art": "buergermeister"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 300,
+              "y": 206,
+              "s": 0.45
+            },
+            "end": {
+              "x": 268,
+              "y": 206,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Im Rathaus arbeiten die Menschen, die die Stadt leiten. Der Bürgermeister ist der Chef der Stadt.",
+              "6-8": "Das Rathaus ist das Haus der Stadt. Hier arbeiten die Bürgermeisterin und viele andere, die entscheiden, wo eine neue Straße oder ein neuer Spielplatz gebaut wird. Hier bekommt man auch den Ausweis und meldet sich an, wenn man umzieht."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Bürgermeisterin und der Stadtrat entscheiden gemeinsam, was in der Stadt passiert. Gewählt werden sie von den Bürgern."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Am Bahnhof",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s3",
+        "hintergrund": "bg_platz",
+        "animation": "Der Zug fährt in den Bahnhof.",
+        "ton": "Bahnhofsdurchsage, Zugpfeife",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "bahnhof",
+            "objekt": "bahnhof",
+            "layer": 1.2,
+            "at": {
+              "x": 166,
+              "y": 180,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "zug",
+            "objekt": "zug",
+            "layer": 1.6,
+            "start": {
+              "x": 420,
+              "y": 206,
+              "s": 1.5
+            },
+            "end": {
+              "x": 196,
+              "y": 206,
+              "s": 1.5
+            },
+            "flip": true
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.3
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Am Bahnhof fahren die Züge ab. Sie bringen Menschen in andere Städte. Das geht viel schneller als zu Fuß.",
+              "6-8": "Am Bahnhof halten die Züge. Viele Menschen kommen hier an oder fahren weiter in andere Städte. {kind.name} wartet am Gleis. Weil viele Menschen im Zug sitzen, fahren weniger Autos, und das ist gut für die Luft."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Bahnen bringen viele Menschen auf einmal ans Ziel und verbrauchen weniger Energie als viele Autos."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Das Krankenhaus",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s4",
+        "hintergrund": "bg_platz",
+        "animation": "Der Arzt winkt.",
+        "ton": "Piepsen, Martinshorn von fern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "kh",
+            "objekt": "krankenhaus",
+            "layer": 1.2,
+            "at": {
+              "x": 196,
+              "y": 182,
+              "s": 1.25
+            }
+          },
+          {
+            "id": "rw",
+            "objekt": "krankenwagen",
+            "layer": 1.6,
+            "start": {
+              "x": -50,
+              "y": 204,
+              "s": 0.9
+            },
+            "end": {
+              "x": 122,
+              "y": 204,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "arzt",
+            "objekt": "beruf",
+            "p": {
+              "art": "arzt"
+            },
+            "layer": 1.7,
+            "start": {
+              "x": 270,
+              "y": 206,
+              "s": 0.45
+            },
+            "end": {
+              "x": 250,
+              "y": 206,
+              "s": 0.45
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Das Krankenhaus ist für Menschen, die sehr krank sind. Hier arbeiten Ärzte und Schwestern, auch nachts.",
+              "6-8": "Das Krankenhaus hat rund um die Uhr geöffnet. Wer sich schwer verletzt oder operiert werden muss, wird hier behandelt. Ärzte, Pflegerinnen und Pfleger arbeiten Tag und Nacht, auch am Sonntag. Das rote Kreuz zeigt von Weitem: Hier gibt es Hilfe."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Im Krankenhaus ist rund um die Uhr jemand da. Auch am Sonntag und mitten in der Nacht."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Wasser für jedes Haus",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s5",
+        "hintergrund": "bg_untergrund",
+        "animation": "Wasser fließt durch die Rohre.",
+        "ton": "Leises Gluckern, Plätschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_untergrund",
+            "layer": 0
+          },
+          {
+            "id": "turm",
+            "objekt": "windrad",
+            "p": {
+              "dreht": true
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 176,
+              "y": 60,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "haus",
+            "objekt": "haus",
+            "p": {
+              "h": 46,
+              "licht": true
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 262,
+              "y": 60,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 218,
+              "y": 64,
+              "s": 0.28
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Unter der Straße liegen Rohre. Pumpen schicken das saubere Wasser durch die Rohre bis in alle Häuser. Sie laufen mit Strom, zum Beispiel vom Windrad.",
+              "6-8": "Unter der Straße liegen viele Rohre. Im Wasserwerk wird das Wasser sauber gemacht, und Pumpen drücken es durch die blauen Rohre zu jedem Haus, bis in die Küche und ins Bad. Die Pumpen brauchen Strom, den heute oft Windräder liefern. Wenn {kind.name} den Hahn aufdreht, kommt das Wasser also von weit her."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 168,
+            "w": 92,
+            "text": "Das Wasser kommt aus dem Wasserwerk durch Rohre unter der Straße in jedes Haus."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Wohin fließt das Abwasser?",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s6",
+        "hintergrund": "bg_untergrund",
+        "animation": "Das Abwasser fließt nach links.",
+        "ton": "Gluckern in der Röhre",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_untergrund",
+            "layer": 0
+          },
+          {
+            "id": "haus",
+            "objekt": "haus",
+            "p": {
+              "h": 46,
+              "licht": true
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 262,
+              "y": 60,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "tropfen",
+            "objekt": "blasen",
+            "p": {
+              "n": 6
+            },
+            "layer": 1.6,
+            "start": {
+              "x": 230,
+              "y": 150,
+              "s": 1.2
+            },
+            "end": {
+              "x": 90,
+              "y": 132,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 218,
+              "y": 64,
+              "s": 0.28
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Gebrauchtes Wasser läuft durch dicke Rohre unter der Straße ins Klärwerk. Dort wird es wieder sauber.",
+              "6-8": "Wenn wir Wasser benutzen, wird es schmutzig. Es fließt durch das große braune Rohr, den Kanal, bis zum Klärwerk am Stadtrand. Dort wird es sauber gemacht, bevor es zurück in den Fluss darf. So bleiben Flüsse und Seen sauber."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 168,
+            "w": 92,
+            "text": "Schmutzwasser fließt im Kanal ins Klärwerk und wird dort gereinigt. Nur Wasser darf in den Abfluss, nichts anderes."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Strom und Telefon für alle",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s7",
+        "hintergrund": "bg_platz",
+        "animation": "Die Leitungen schwingen leicht im Wind.",
+        "ton": "Brummen der Leitungen, Wind",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "kw",
+            "objekt": "kraftwerk",
+            "layer": 1.2,
+            "at": {
+              "x": 104,
+              "y": 184,
+              "s": 1
+            }
+          },
+          {
+            "id": "mast1",
+            "objekt": "strommast",
+            "layer": 1.3,
+            "at": {
+              "x": 196,
+              "y": 182,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "mast2",
+            "objekt": "strommast",
+            "layer": 1.3,
+            "at": {
+              "x": 250,
+              "y": 182,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "l1",
+            "objekt": "leitung",
+            "p": {
+              "l": 54,
+              "durchhang": 6
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 196,
+              "y": 76
+            }
+          },
+          {
+            "id": "l2",
+            "objekt": "leitung",
+            "p": {
+              "l": 54,
+              "durchhang": 6
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 196,
+              "y": 92,
+              "s": 1
+            }
+          },
+          {
+            "id": "haus",
+            "objekt": "haus",
+            "p": {
+              "h": 46,
+              "licht": true
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 284,
+              "y": 182,
+              "s": 0.75
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Windräder und Solarzellen machen Strom. Der kommt durch Leitungen in jedes Haus. So gehen Licht und Telefon.",
+              "6-8": "Strom wird zum Beispiel von Windrädern und Solarzellen erzeugt, und über Masten und Leitungen läuft er in die Stadt. In jedem Haus kommt er an der Steckdose heraus. Telefon und Internet kommen durch Kabel – dünne in der Erde oder in der Luft – zu jedem Haus. Ohne Strom gehen Licht, Kühlschrank und Computer nicht."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Strom und Telefon kommen durch Kabel zu jedem Haus. Sparen wir Strom, schützen wir die Umwelt."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Die Müllabfuhr kommt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s8",
+        "hintergrund": "bg_platz",
+        "animation": "Der Müllwagen fährt vorbei.",
+        "ton": "Motor, Tonnenscheppern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "wagen",
+            "objekt": "muellwagen",
+            "layer": 1.5,
+            "start": {
+              "x": -50,
+              "y": 196,
+              "s": 1.2
+            },
+            "end": {
+              "x": 170,
+              "y": 196,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "t1",
+            "objekt": "muelltonne",
+            "layer": 1.4,
+            "at": {
+              "x": 240,
+              "y": 204,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "t2",
+            "objekt": "muelltonne",
+            "p": {
+              "f": "#f4c430"
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 262,
+              "y": 204,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "t3",
+            "objekt": "muelltonne",
+            "p": {
+              "f": "#6e6e76"
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 284,
+              "y": 204,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Jede Woche fährt die Müllabfuhr durch die Straßen und leert die Tonnen. Altes Papier und Flaschen werden wiederverwertet.",
+              "6-8": "Damit die Stadt sauber bleibt, fährt die Müllabfuhr jede Woche durch die Straßen und leert die Tonnen. Es gibt verschiedene Tonnen: blau für Papier, gelb für Verpackungen, grau für Restmüll. Aus altem Papier und Plastik wird Neues gemacht."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Mülltrennung spart Rohstoffe: Aus altem Papier, Glas und Plastik kann man Neues machen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Verkehr in der Stadt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s9",
+        "hintergrund": "bg_platz",
+        "animation": "Die Ampel schaltet, die Autos fahren los.",
+        "ton": "Hupen, Ampelknacken",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "ampel",
+            "objekt": "ampel",
+            "p": {
+              "wechsel": true
+            },
+            "layer": 1.3,
+            "at": {
+              "x": 150,
+              "y": 190,
+              "s": 1.6
+            }
+          },
+          {
+            "id": "auto",
+            "objekt": "auto",
+            "layer": 1.5,
+            "start": {
+              "x": -40,
+              "y": 200,
+              "s": 1.05
+            },
+            "end": {
+              "x": 106,
+              "y": 200,
+              "s": 1.05
+            }
+          },
+          {
+            "id": "bus",
+            "objekt": "bus",
+            "layer": 1.4,
+            "start": {
+              "x": 420,
+              "y": 198,
+              "s": 1.25
+            },
+            "end": {
+              "x": 250,
+              "y": 198,
+              "s": 1.25
+            },
+            "flip": true
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Rot heißt stehen, Grün heißt gehen. Die Ampel regelt, wer wann fahren darf. So passiert nichts.",
+              "6-8": "In der Stadt fahren Autos, Busse, Straßenbahnen und Radfahrer. Damit es keinen Unfall gibt, gibt es Regeln und Ampeln. Rot heißt: stehen bleiben. Grün heißt: gehen oder fahren. Busse fahren nach Fahrplan, und mit einem Bus kommen viele Menschen auf einmal ans Ziel."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Verkehrsregeln und Ampeln schützen alle. Bei Rot bleiben wir stehen, bei Grün dürfen wir gehen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 10,
+      "name": "Der Flughafen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s10",
+        "hintergrund": "bg_platz",
+        "animation": "Das Flugzeug hebt ab.",
+        "ton": "Düsenlärm, Durchsage",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_platz",
+            "layer": 0
+          },
+          {
+            "id": "tower",
+            "objekt": "tower",
+            "layer": 1.2,
+            "at": {
+              "x": 236,
+              "y": 180,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "flug",
+            "objekt": "flugzeug",
+            "layer": 1.5,
+            "start": {
+              "x": -30,
+              "y": 90,
+              "s": 1
+            },
+            "end": {
+              "x": 210,
+              "y": 60,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Am Flughafen starten Flugzeuge. Sie bringen Menschen und Koffer in andere Länder. Der Tower passt auf, dass nichts passiert.",
+              "6-8": "Am Rand der Stadt liegt der Flughafen. Von hier fliegen Flugzeuge in andere Länder und bringen Menschen und Koffer ans Ziel. Der hohe Tower ist der Kontrollturm. Dort sprechen die Fluglotsen mit den Piloten und sagen ihnen, wann sie starten und landen dürfen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Der Tower ist das Auge des Flughafens: Die Fluglotsen sorgen dafür, dass alle Flugzeuge sicher fliegen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 11,
+      "name": "Der Park gehört uns allen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "s11",
+        "hintergrund": "bg_park",
+        "animation": "Der Ball rollt über die Wiese.",
+        "ton": "Vogelgezwitscher, spielende Kinder",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "blume",
+            "objekt": "blume",
+            "layer": 1.6,
+            "at": {
+              "x": 96,
+              "y": 200,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "ball",
+            "objekt": "ball",
+            "layer": 1.6,
+            "start": {
+              "x": 130,
+              "y": 206,
+              "s": 1
+            },
+            "end": {
+              "x": 210,
+              "y": 196,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Zum Schluss geht es in den Park. Hier können alle spielen, ausruhen und Blumen riechen. Der Park gehört allen.",
+              "6-8": "Zum Schluss geht {kind.name} in den Park. Hier können alle spielen, picknicken und sich ausruhen. Der Park gehört der ganzen Stadt, und alle sollen sich wohlfühlen. Darum sind alle verantwortlich, dass er sauber und schön bleibt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Eine Stadt funktioniert, weil viele Menschen zusammenarbeiten und aufeinander achten."
+          }
+        ]
+      }
+    }
+  ]
+}

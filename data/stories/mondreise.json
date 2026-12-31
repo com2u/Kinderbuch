@@ -1,0 +1,791 @@
+{
+  "schema_version": 1,
+  "id": "mondreise",
+  "titel": "Die Reise zum Mond",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Fantasie, Einschlafen und Träumen",
+    "alter": "3–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "haustier: optional, begleitet am Anfang",
+      "Alien: Nebenfigur"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen",
+      "{haustier.name}"
+    ],
+    "platzhalterBild": [
+      "Lieblingsfarbe: Fähnchen auf dem Mond"
+    ],
+    "refrain": "Drei, zwei, eins – los!",
+    "erzaehlform": "Er/Sie-Form im Präsens; Traumreise, am Ende im eigenen Bett",
+    "musik": "Sphärische Klänge, Countdown-Stimme, Schlaflied zum Schluss"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Eine Rakete im Garten",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x1",
+        "hintergrund": "Park bei Nacht (bg_park, Nachtfarben), Rakete landet",
+        "animation": "Die Rakete sinkt vom Himmel und landet im Park.",
+        "ton": "Zischen, sanftes Aufsetzen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "p": {
+              "nacht": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "boden": true
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 200,
+              "y": -30,
+              "s": 0.9
+            },
+            "end": {
+              "x": 200,
+              "y": 200,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 90,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Mitten in der Nacht landet eine Rakete im Park. Wow! Wohin die wohl fliegt?",
+              "6-8": "Mitten in der Nacht hört {kind.name} ein leises Zischen. Eine echte Rakete landet im Park! Die Luke geht auf, und eine Stimme ruft: „Wir fliegen zum Mond. Kommst du mit?“"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Einsteigen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x2",
+        "hintergrund": "Park bei Nacht (bg_park, Nachtfarben), Kind mit Helm",
+        "animation": "Das Kind setzt den Helm auf und winkt.",
+        "ton": "Klicken, Countdown",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "p": {
+              "nacht": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "boden": true
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 200,
+              "y": 200,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "at": {
+              "x": 60,
+              "y": 201,
+              "s": 1
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 120,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.2,
+            "start": {
+              "x": 120,
+              "y": 190,
+              "s": 0.46,
+              "o": 0
+            },
+            "end": {
+              "x": 120,
+              "y": 203,
+              "s": 0.46,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "{kind.name} setzt den Helm auf und winkt {haustier.name} zu. Gleich geht es los!",
+              "6-8": "{kind.name} setzt den Raumhelm auf und winkt {haustier.name} noch einmal zu. Dann steigt {kind.er_sie} in die Rakete. Der Countdown läuft: Drei, zwei, eins!"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 160,
+            "y": 16,
+            "w": 110,
+            "h": 18,
+            "tail": [
+              196,
+              70
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Drei, zwei, eins – los!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Start!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x3",
+        "hintergrund": "Himmel (bg_himmel), Rakete mit Feuer",
+        "animation": "Die Rakete startet und steigt schräg nach oben.",
+        "ton": "Donnern, Rumpeln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_himmel",
+            "layer": 0
+          },
+          {
+            "id": "wolke",
+            "objekt": "wolke",
+            "layer": 0.5,
+            "at": {
+              "x": 70,
+              "y": 150,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": true
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 130,
+              "y": 200,
+              "s": 0.9
+            },
+            "end": {
+              "x": 200,
+              "y": 60,
+              "s": 0.9
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Wumm! Die Rakete startet. Immer höher geht es, über die Wolken hinaus.",
+              "6-8": "Wumm! Die Triebwerke donnern, und die Rakete hebt ab. Immer höher steigt sie, an den Wolken vorbei, bis der Himmel dunkel wird und die ersten Sterne funkeln."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Im Weltall",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x4",
+        "hintergrund": "Weltraum (bg_weltraum) mit Erde",
+        "animation": "Die Rakete gleitet durchs All, die Erde wird kleiner.",
+        "ton": "Weite, leise Klänge",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_weltraum",
+            "layer": 0
+          },
+          {
+            "id": "erde",
+            "objekt": "erde",
+            "layer": 1,
+            "at": {
+              "x": 60,
+              "y": 170,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": true
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 130,
+              "y": 150,
+              "s": 0.7
+            },
+            "end": {
+              "x": 220,
+              "y": 80,
+              "s": 0.7
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Es wird ganz still im Weltall. Unten leuchtet die Erde blau und weiß.",
+              "6-8": "Im Weltall wird es ganz still. Weit unten leuchtet die Erde, blau und weiß wie eine Murmel. {kind.name} drückt die Nase an die Scheibe und staunt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 198,
+            "y": 130,
+            "w": 92,
+            "text": "Im Weltall gibt es keine Luft. Darum hört man dort keine Geräusche."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Bunte Planeten",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x5",
+        "hintergrund": "Weltraum (bg_weltraum) mit zwei Planeten",
+        "animation": "Die Rakete fliegt zwischen den Planeten hindurch.",
+        "ton": "Glitzernde Töne",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_weltraum",
+            "layer": 0
+          },
+          {
+            "id": "planet1",
+            "objekt": "planet",
+            "p": {
+              "f": "#9b5de5",
+              "ring": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 70,
+              "y": 170,
+              "s": 2.2
+            }
+          },
+          {
+            "id": "planet2",
+            "objekt": "planet",
+            "p": {
+              "f": "#f4a261",
+              "streifen": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 250,
+              "y": 110,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": true
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 100,
+              "y": 190,
+              "s": 0.7
+            },
+            "end": {
+              "x": 196,
+              "y": 100,
+              "s": 0.7
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "Da vorne ist ein lila Planet mit Ring und dort ein oranger mit Streifen. Wie bunt!",
+              "6-8": "Die Rakete fliegt an einem lila Planeten mit Ring vorbei, dann an einem orangen mit Streifen. „Hier wohnt bestimmt jemand!“, ruft {kind.name}. „Aber heute fliegen wir zum Mond.“"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Sternschnuppe",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x6",
+        "hintergrund": "Weltraum (bg_weltraum), Sternschnuppe",
+        "animation": "Eine Sternschnuppe zieht über das Bild.",
+        "ton": "Zarter Glöckchenton",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_weltraum",
+            "layer": 0
+          },
+          {
+            "id": "stern",
+            "objekt": "sternschnuppe",
+            "layer": 1,
+            "start": {
+              "x": 290,
+              "y": 20,
+              "s": 2
+            },
+            "end": {
+              "x": 90,
+              "y": 110,
+              "s": 2
+            }
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": true
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 200,
+              "y": 160,
+              "s": 0.7
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "Eine Sternschnuppe flitzt vorbei! {kind.name} darf sich etwas wünschen.",
+              "6-8": "Eine Sternschnuppe zischt am Fenster vorbei. {kind.name} schließt die Augen und wünscht sich etwas ganz Besonderes. Was das ist, verrät {kind.er_sie} nicht."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Landung",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x7",
+        "hintergrund": "Mond (bg_mond), Rakete setzt auf",
+        "animation": "Die Rakete setzt behutsam auf dem Mond auf.",
+        "ton": "Sanftes Aufsetzen, Staub",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_mond",
+            "layer": 0
+          },
+          {
+            "id": "rakete",
+            "objekt": "rakete",
+            "p": {
+              "feuer": true,
+              "boden": true
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 130,
+              "y": 60,
+              "s": 0.8
+            },
+            "end": {
+              "x": 130,
+              "y": 186,
+              "s": 0.8
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Ganz sanft setzt die Rakete auf dem Mond auf. Geschafft!",
+              "6-8": "Ganz sanft setzt die Rakete auf dem Mond auf. Der Staub wirbelt kurz auf und legt sich wieder. Es ist grau, still und überall gibt es Krater. Geschafft!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Spaziergang auf dem Mond",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x8",
+        "hintergrund": "Mond (bg_mond), Flagge und Erde am Himmel",
+        "animation": "Das Kind hüpft in großen Sprüngen und pflanzt die Flagge.",
+        "ton": "Weiche, dumpfe Schritte",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_mond",
+            "layer": 0
+          },
+          {
+            "id": "flagge",
+            "objekt": "flagge",
+            "layer": 1.5,
+            "at": {
+              "x": 200,
+              "y": 190,
+              "s": 1.2
+            },
+            "slot": "Farbe · Fähnchen ({farbe})"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 60,
+              "y": 200,
+              "s": 0.46
+            },
+            "end": {
+              "x": 130,
+              "y": 176,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.2,
+            "start": {
+              "x": 60,
+              "y": 200,
+              "s": 0.46
+            },
+            "end": {
+              "x": 130,
+              "y": 176,
+              "s": 0.46
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Auf dem Mond kann {kind.name} riesige Sprünge machen! Hoppla – und dann steckt {kind.er_sie} die Flagge in den Boden.",
+              "6-8": "Auf dem Mond ist alles viel leichter. {kind.name} macht riesige Sprünge und steckt zum Schluss eine Flagge in den Boden. „Das ist mein Mond!“, ruft {kind.er_sie}. Aber natürlich gehört er allen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 190,
+            "y": 100,
+            "w": 98,
+            "text": "Auf dem Mond ist alles sechsmal leichter als auf der Erde. Darum kann man dort so hoch springen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Ein neuer Freund",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x9",
+        "hintergrund": "Mond (bg_mond), Alien kommt vorbei",
+        "animation": "Ein kleiner Alien kommt hinter einem Krater hervor und winkt.",
+        "ton": "Piepsiges „Hallo!“",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_mond",
+            "layer": 0
+          },
+          {
+            "id": "alien",
+            "objekt": "alien",
+            "layer": 2,
+            "start": {
+              "x": 300,
+              "y": 190,
+              "s": 1
+            },
+            "end": {
+              "x": 210,
+              "y": 190,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 120,
+              "y": 190,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "helm",
+            "objekt": "helm",
+            "layer": 2.2,
+            "at": {
+              "x": 120,
+              "y": 190,
+              "s": 0.46
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Plötzlich winkt ein kleiner grüner Alien! Er sagt: „Piep, hallo!“",
+              "6-8": "Plötzlich kommt hinter einem Krater ein kleiner grüner Alien hervor. Er winkt mit allen Armen und piepst: „Hallo! Wir haben dich schon erwartet.“ Die beiden werden sofort Freunde."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 196,
+            "y": 112,
+            "w": 66,
+            "h": 16,
+            "tail": [
+              212,
+              160
+            ],
+            "zeigen": "ende",
+            "sprecher": "alien",
+            "text": "Piep, hallo!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 10,
+      "name": "Im eigenen Bett",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "x10",
+        "hintergrund": "Zimmer bei Nacht (bg_zimmer), Kind schläft",
+        "animation": "Das Kind schläft, der Mond scheint durchs Fenster.",
+        "ton": "Schlaflied, leises Atmen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "p": {
+              "nacht": true
+            },
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 228,
+              "y": 118,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "bett",
+            "objekt": "bett",
+            "layer": 1,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2,
+            "at": {
+              "x": 86,
+              "y": 174,
+              "s": 0.42
+            },
+            "slot": "Avatar · kind (verschlafen)"
+          },
+          {
+            "id": "decke",
+            "objekt": "decke",
+            "p": {
+              "f": "$farbe"
+            },
+            "layer": 3,
+            "at": {
+              "x": 110,
+              "y": 192,
+              "s": 1.15
+            },
+            "slot": "Farbe · Bettdecke ({farbe})"
+          },
+          {
+            "id": "nachtfilter",
+            "objekt": "nachtfilter",
+            "layer": 3.5,
+            "start": {
+              "o": 0.5
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Als {kind.name} die Augen aufmacht, liegt {kind.er_sie} im eigenen Bett. War das alles nur ein Traum? Gute Nacht, Mond!",
+              "6-8": "Als {kind.name} die Augen öffnet, liegt {kind.er_sie} in {kind.sein_ihr} warmen Bett. Draußen scheint der Mond. Ob das alles nur ein Traum war? {kind.Er_sie} lächelt, kuschelt sich ein und sagt leise: „Gute Nacht, Mond.“"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

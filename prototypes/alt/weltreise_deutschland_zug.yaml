@@ -1,0 +1,80 @@
+# Geschichten-Vorlage: erste vollständige Geschichte (vertikaler Durchstich, Schritt 2).
+# Platzhalter: {rolle.feld}, z. B. {held.name}, {held.spitzname}, {held.name_gen},
+#   {held.er_sie}, {held.ihn_sie}, {held.ihm_ihr}, {held.sein_ihr}, {held.seine_ihre}, {held.seinen_ihren}
+#   Großgeschrieben ({held.Er_sie}) → Ergebnis beginnt mit Großbuchstaben.
+#   Am Satzanfang wird ohnehin automatisch großgeschrieben.
+
+id: weltreise.deutschland.zug
+theme: weltreise.deutschland
+titel:
+  de: "{held.name_gen} Reise durch Deutschland"
+altersstufen: ["4-5", "6-8"]
+rollen:
+  held:
+    pflicht: true
+    standard: { name: Mia, spitzname: Mimi, pronomen: sie }
+  begleiter:
+    pflicht: false
+    standard: { name: Funke, pronomen: er, art: fuchs }
+palette_standard: tag
+
+seiten:
+  - id: s01
+    szene: kinderzimmer.morgen
+    slots:
+      held: { slot: mitte, pose: winken, ausdruck: froehlich, blick: rechts }
+      begleiter: { slot: bett, pose: sitzen, ausdruck: staunend }
+    text:
+      "4-5": "Das ist {held.name}. Alle nennen {held.ihn_sie} {held.spitzname}. Und das ist {begleiter.name}, der kleine Fuchs."
+      "6-8": "Das ist {held.name}, aber alle nennen {held.ihn_sie} nur {held.spitzname}. Neben {held.ihm_ihr} sitzt {begleiter.name}, ein kleiner Fuchs mit sehr großen Ohren. Heute ist ein besonderer Tag: Die beiden gehen auf große Reise!"
+    animation: { kamera: { von: { zoom: 1.0 }, nach: { zoom: 1.1, x: 0.05 }, dauer: 5 } }
+
+  - id: s02
+    szene: de.sh.leuchtturm
+    slots:
+      held: { slot: strand_links, pose: zeigen, ausdruck: staunend }
+      begleiter: { slot: strand_rechts, pose: springen }
+    text:
+      "4-5": "Ganz oben im Norden steht ein Leuchtturm. Die Möwen rufen: Kriii!"
+      "6-8": "Die erste Station liegt ganz im Norden, am Meer. {held.name} klettert auf den rot-weißen Leuchtturm und sieht bis zum Horizont. Die Möwen rufen: Kriii!"
+    stempel: de.sh.leuchtturm
+
+  - id: s03
+    szene: de.hh.hafen
+    slots:
+      held: { slot: kai, pose: winken, ausdruck: froehlich }
+      begleiter: { slot: kai_rechts, pose: sitzen }
+    text:
+      "4-5": "In Hamburg sind die Schiffe riesig. {held.spitzname} winkt dem Kapitän. Tuuut!"
+      "6-8": "Weiter geht es nach Hamburg. Im Hafen liegen Schiffe, so groß wie Häuser. {held.spitzname} winkt dem Kapitän, und das Schiff antwortet mit einem lauten Tuuut!"
+    stempel: de.hh.schiff
+
+  - id: s04
+    szene: de.nw.dom
+    slots:
+      held: { slot: platz, pose: staunen, ausdruck: staunend }
+      begleiter: { slot: platz_rechts, pose: sitzen, ausdruck: staunend }
+    text:
+      "4-5": "In Köln steht ein Dom mit zwei hohen Türmen. {begleiter.name} legt den Kopf ganz weit in den Nacken."
+      "6-8": "In Köln steht der Dom. Seine zwei Türme sind so hoch, dass {begleiter.name} den Kopf ganz weit in den Nacken legen muss. Fast wäre er umgefallen!"
+    stempel: de.nw.dom
+
+  - id: s05
+    szene: de.by.schloss
+    slots:
+      held: { slot: wiese, pose: springen, ausdruck: froehlich }
+      begleiter: { slot: wiese_rechts, pose: springen }
+    text:
+      "4-5": "Im Süden sind hohe Berge und ein Schloss wie im Märchen. {held.name} hüpft vor Freude."
+      "6-8": "Ganz im Süden liegen die Berge. Auf einem Felsen steht ein Schloss wie aus einem Märchen. {held.name} hüpft vor Freude über die Blumenwiese, und {begleiter.name} hüpft hinterher."
+    stempel: de.by.schloss
+
+  - id: s06
+    szene: kinderzimmer.nacht
+    palette: gute_nacht
+    slots:
+      held: { slot: bett, pose: liegen, ausdruck: muede }
+      begleiter: { slot: bett_fuss, pose: schlafen }
+    text:
+      "4-5": "Zu Hause schaut {held.name} die Stempel an. Dann schläft {held.er_sie} ein. Gute Nacht!"
+      "6-8": "Zurück zu Hause klebt {held.name} alle Stempel in {held.seinen_ihren} Reisepass. Welcher Ort war am schönsten? Mit diesem Gedanken schläft {held.er_sie} ein, und {begleiter.name} schnarcht schon leise. Gute Nacht!"

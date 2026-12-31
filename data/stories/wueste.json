@@ -1,0 +1,893 @@
+{
+  "schema_version": 1,
+  "id": "wueste",
+  "titel": "Durch die Wüste",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Lernen: Wüste, Kamel, Oase und Tiere der Sahara",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "Figur Kameltreiber (feste Figur der Geschichte)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Schritt für Schritt durch den Sand.",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz).",
+    "musik": "Ruhige Flöten und Trommeln, Wind, Kamelglocken; nachts Grillen und Knistern"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Dünenmeer",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w1",
+        "hintergrund": "Wüste mit Dünen (bg_wueste_duenen)",
+        "animation": "Das Kind geht nach rechts durch den Sand und staunt; von der Düne weht Sand nach rechts (Wind).",
+        "ton": "Wind, leises Rieseln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wueste_duenen",
+            "layer": 0
+          },
+          {
+            "id": "duene",
+            "objekt": "duenenkamm",
+            "layer": 1,
+            "at": {
+              "x": 222,
+              "y": 180,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "sandrose",
+            "objekt": "sandrose",
+            "layer": 1.5,
+            "at": {
+              "x": 150,
+              "y": 196,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 34,
+              "y": 202,
+              "s": 0.44
+            },
+            "end": {
+              "x": 92,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Wie ein Meer aus Sand! {kind.name} steht in der Sahara. Hier regnet es fast nie.",
+              "6-8": "{kind.name} steht mitten in der Sahara. Soweit {kind.er_sie} schauen kann, wellen sich goldene Dünen wie ein Meer aus Sand. Der Wind schiebt die Sandkörner Stück für Stück den Hang hinauf, und so wandern die Dünen ganz langsam weiter. Regen fällt hier fast nie."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 70,
+            "w": 92,
+            "text": "Eine Wüste ist ein Gebiet mit sehr wenig Regen. Dünen entstehen, weil der Wind den Sand aufhäuft. Nicht jede Wüste besteht nur aus Sand."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Die Karawane",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w2",
+        "hintergrund": "Wüste mit Dünen (bg_wueste_duenen)",
+        "animation": "Die ganze Karawane zieht nach rechts: vorn (rechts) der Kameltreiber, dahinter drei Kamele hintereinander; das Kind geht davor mit.",
+        "ton": "Kamelglocken, leise Schritte im Sand",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wueste_duenen",
+            "layer": 0
+          },
+          {
+            "id": "kamel3",
+            "objekt": "karawane_kamel",
+            "layer": 1.5,
+            "start": {
+              "x": -30,
+              "y": 170,
+              "s": 0.8
+            },
+            "end": {
+              "x": 28,
+              "y": 170,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kamel2",
+            "objekt": "karawane_kamel",
+            "layer": 1.55,
+            "start": {
+              "x": 52,
+              "y": 171,
+              "s": 0.8
+            },
+            "end": {
+              "x": 110,
+              "y": 171,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kamel1",
+            "objekt": "karawane_kamel",
+            "layer": 1.6,
+            "start": {
+              "x": 134,
+              "y": 172,
+              "s": 0.8
+            },
+            "end": {
+              "x": 192,
+              "y": 172,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "treiber",
+            "objekt": "kameltreiber",
+            "layer": 1.7,
+            "start": {
+              "x": 214,
+              "y": 173,
+              "s": 0.46
+            },
+            "end": {
+              "x": 268,
+              "y": 173,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "start": {
+              "x": 110,
+              "y": 205,
+              "s": 0.44
+            },
+            "end": {
+              "x": 164,
+              "y": 205,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Da kommt eine Karawane! Die Kamele tragen schwere Lasten. Vorn geht der Kameltreiber.",
+              "6-8": "Eine Karawane zieht durch den Sand: Viele Kamele laufen hintereinander, vorn geht der Kameltreiber und kennt den Weg. Die Tiere tragen Säcke, Teppiche und Wasserschläuche. {kind.name} geht mit und winkt."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Eine Karawane ist eine Reisegruppe mit Lasttieren. Früher brachten Karawanen Salz, Gewürze und Stoffe durch die Wüste."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Das Kamel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w3",
+        "hintergrund": "Wüste mit Dünen (bg_wueste_duenen)",
+        "animation": "Das Kamel geht langsam nach rechts; die Lupe zeigt das Auge mit den langen Wimpern, im Sand liegen breite Fußspuren.",
+        "ton": "Schnauben, weiche Schritte",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wueste_duenen",
+            "layer": 0
+          },
+          {
+            "id": "spur",
+            "objekt": "kamelspur",
+            "layer": 1.2,
+            "at": {
+              "x": 100,
+              "y": 200,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kamel",
+            "objekt": "dromedar",
+            "layer": 1.6,
+            "start": {
+              "x": 128,
+              "y": 194,
+              "s": 1.2
+            },
+            "end": {
+              "x": 154,
+              "y": 194,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "auge",
+            "objekt": "kamel_auge",
+            "layer": 2.4,
+            "at": {
+              "x": 264,
+              "y": 94,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 32,
+              "y": 204,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 128,
+            "text": {
+              "4-5": "Das ist ein Kamel. Im Höcker hat es einen Vorrat aus Fett. Lange Wimpern schützen die Augen vor Sand.",
+              "6-8": "Das Kamel mit einem Höcker heißt Dromedar. Im Höcker steckt Fett als Vorrat, kein Wasser. Lange Wimpern und Nasenlöcher, die sich schließen lassen, halten den Sand fern. Mit den breiten Füßen sinkt es kaum ein."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 126,
+            "w": 92,
+            "text": "Im Höcker speichert das Kamel Fett, kein Wasser. Davon kann es lange zehren, wenn es wenig zu fressen gibt."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Fennek und Skorpion",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w4",
+        "hintergrund": "Wüste im Abendlicht (bg_wueste_duenen, abend)",
+        "animation": "Der Fennek trabt nach rechts, der Skorpion krabbelt langsam nach rechts; die Echse sonnt sich auf dem Stein.",
+        "ton": "Grillen, leises Rascheln",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wueste_duenen",
+            "p": {
+              "abend": true
+            },
+            "layer": 0
+          },
+          {
+            "id": "stein",
+            "objekt": "felsen",
+            "layer": 1.4,
+            "at": {
+              "x": 214,
+              "y": 188,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "echse",
+            "objekt": "dornschwanzechse",
+            "layer": 1.5,
+            "at": {
+              "x": 216,
+              "y": 159,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "fennek",
+            "objekt": "fennek",
+            "layer": 1.6,
+            "start": {
+              "x": 40,
+              "y": 198,
+              "s": 0.9
+            },
+            "end": {
+              "x": 104,
+              "y": 198,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "skorpion",
+            "objekt": "skorpion",
+            "layer": 1.6,
+            "start": {
+              "x": 150,
+              "y": 204,
+              "s": 0.85
+            },
+            "end": {
+              "x": 176,
+              "y": 204,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 266,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Am Abend wird es lebendig. Der Fennek hat riesige Ohren. Daneben krabbelt ein kleiner Skorpion.",
+              "6-8": "Wenn die Hitze nachlässt, kommen die Wüstentiere aus ihren Verstecken. Der Fennek ist ein kleiner Wüstenfuchs. Über seine riesigen Ohren gibt er Wärme ab und kühlt sich. Der Skorpion ist ein Spinnentier mit acht Beinen und zwei Scheren, kein Insekt. Er ist scheu, und {kind.name} schaut nur aus der Ferne zu."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Viele Wüstentiere sind nachtaktiv: Tagsüber schlafen sie im Schatten oder im Bau und kommen erst abends heraus."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Der Sandsturm",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w5",
+        "hintergrund": "Wüste mit Dünen (bg_wueste_duenen) unter gelbem Schleier",
+        "animation": "Der Sandschleier wirbelt nach rechts über das Bild; die Karawane steht und wartet, das Kind hält sich das Tuch vors Gesicht.",
+        "ton": "Pfeifender Wind, Sandrauschen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wueste_duenen",
+            "layer": 0
+          },
+          {
+            "id": "kamel2",
+            "objekt": "karawane_kamel",
+            "layer": 1.55,
+            "at": {
+              "x": 118,
+              "y": 172,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kamel1",
+            "objekt": "karawane_kamel",
+            "layer": 1.6,
+            "at": {
+              "x": 200,
+              "y": 173,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "treiber",
+            "objekt": "kameltreiber",
+            "p": {
+              "schleier": true
+            },
+            "layer": 1.7,
+            "at": {
+              "x": 262,
+              "y": 174,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "tired"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 62,
+              "y": 204,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "tuch",
+            "objekt": "tuch_schleier",
+            "layer": 2.21,
+            "at": {
+              "x": 62,
+              "y": 204,
+              "s": 0.44
+            }
+          },
+          {
+            "id": "sturm",
+            "objekt": "sandsturm_schleier",
+            "layer": 1.95
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Huch, ein Sandsturm! Der Wind wirbelt gelben Sand auf. {kind.name} zieht ein Tuch vors Gesicht.",
+              "6-8": "Plötzlich pfeift der Wind und wirbelt so viel Sand auf, dass man kaum noch etwas sieht. {kind.name} bindet sich ein Tuch vor Mund und Nase. Die Karawane bleibt stehen und wartet, bis der Sturm vorbei ist."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Bei einem Sandsturm trägt der Wind winzige Sandkörner weit durch die Luft. Man schützt Gesicht und Augen mit einem Tuch und wartet ab."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Die Oase",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w6",
+        "hintergrund": "Oase (bg_oase)",
+        "animation": "Kameltreiber und Kamel kommen von rechts zur Quelle und gehen nach links; das Kind winkt am Wasser.",
+        "ton": "Plätschern, Vogelzwitschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_oase",
+            "layer": 0
+          },
+          {
+            "id": "zelt",
+            "objekt": "nomadenzelt",
+            "layer": 1,
+            "at": {
+              "x": 250,
+              "y": 148,
+              "s": 0.42
+            }
+          },
+          {
+            "id": "palme1",
+            "objekt": "dattelpalme",
+            "layer": 1.1,
+            "at": {
+              "x": 40,
+              "y": 154,
+              "s": 0.64
+            }
+          },
+          {
+            "id": "palme2",
+            "objekt": "dattelpalme",
+            "layer": 1.1,
+            "at": {
+              "x": 228,
+              "y": 150,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "palme3",
+            "objekt": "dattelpalme",
+            "layer": 1.15,
+            "at": {
+              "x": 200,
+              "y": 154,
+              "s": 0.72
+            }
+          },
+          {
+            "id": "schlauch",
+            "objekt": "wasserschlauch",
+            "layer": 1.8,
+            "at": {
+              "x": 72,
+              "y": 203,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kamel",
+            "objekt": "karawane_kamel",
+            "flip": true,
+            "layer": 1.6,
+            "start": {
+              "x": 350,
+              "y": 196,
+              "s": 0.82
+            },
+            "end": {
+              "x": 236,
+              "y": 196,
+              "s": 0.82
+            }
+          },
+          {
+            "id": "treiber",
+            "objekt": "kameltreiber",
+            "flip": true,
+            "layer": 1.7,
+            "start": {
+              "x": 300,
+              "y": 196,
+              "s": 0.46
+            },
+            "end": {
+              "x": 186,
+              "y": 196,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 108,
+              "y": 204,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Wasser! Mitten im Sand liegt eine Oase. Die Palmen spenden Schatten. Alle trinken und ruhen sich aus.",
+              "6-8": "Endlich eine Oase! Hier kommt Wasser aus der Tiefe nach oben, und rundherum wachsen Dattelpalmen mit süßen Datteln. Die Kamele trinken, der Kameltreiber füllt die Wasserschläuche, und {kind.name} ruht sich im Schatten aus."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Eine Oase ist ein grüner Fleck in der Wüste. Dort kommt Wasser aus der Erde, und Pflanzen wie die Dattelpalme können wachsen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Nacht in der Wüste",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w7",
+        "hintergrund": "Wüste bei Nacht (bg_wueste_nacht)",
+        "animation": "Eine Sternschnuppe fliegt von links oben nach rechts unten und verlischt; das Lagerfeuer wärmt.",
+        "ton": "Knistern, Grillen, ferner Wind",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_wueste_nacht",
+            "layer": 0
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.5,
+            "at": {
+              "x": 262,
+              "y": 72,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "schnuppe",
+            "objekt": "sternschnuppe",
+            "layer": 0.6,
+            "start": {
+              "x": 150,
+              "y": 60,
+              "s": 1.1,
+              "o": 1
+            },
+            "end": {
+              "x": 226,
+              "y": 86,
+              "s": 1.1,
+              "o": 0
+            }
+          },
+          {
+            "id": "kamel",
+            "objekt": "dromedar",
+            "layer": 1.2,
+            "at": {
+              "x": 192,
+              "y": 152,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "zelt",
+            "objekt": "nomadenzelt",
+            "layer": 1.4,
+            "at": {
+              "x": 258,
+              "y": 182,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "feuer",
+            "objekt": "lagerfeuer",
+            "layer": 1.6,
+            "at": {
+              "x": 112,
+              "y": 202,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "treiber",
+            "objekt": "kameltreiber",
+            "layer": 1.7,
+            "at": {
+              "x": 160,
+              "y": 196,
+              "s": 0.46
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 54,
+              "y": 204,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "umhang",
+            "objekt": "decke_umhang",
+            "layer": 2.21,
+            "at": {
+              "x": 54,
+              "y": 204,
+              "s": 0.44
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Sonne ist weg, und es wird kalt. {kind.name} kuschelt sich ans Feuer. Am Himmel funkeln tausend Sterne.",
+              "6-8": "Nach Sonnenuntergang kühlt die Luft schnell ab. {kind.name} sitzt in eine Decke gehüllt am Lagerfeuer. Über dem Zelt funkeln unzählige Sterne, denn der Himmel ist klar. Da fliegt eine Sternschnuppe!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "In der Wüste ist es tagsüber heiß und nachts kühl bis kalt. Es gibt kaum Wolken, und die Luft ist trocken. Darum geht die Wärme schnell verloren."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Kakteen gibt es woanders",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "w8",
+        "hintergrund": "Felswüste (bg_felswueste)",
+        "animation": "Das Kind winkt zum Abschied; die Szene zeigt die Wüste in Arizona (Traumbild).",
+        "ton": "leiser Wind, ferner Greifvogelruf",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_felswueste",
+            "layer": 0
+          },
+          {
+            "id": "canyon",
+            "objekt": "grandcanyon",
+            "layer": 0.8,
+            "at": {
+              "x": 176,
+              "y": 140,
+              "s": 0.62
+            }
+          },
+          {
+            "id": "kaktus1",
+            "objekt": "kaktus",
+            "layer": 1.4,
+            "at": {
+              "x": 48,
+              "y": 176,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "kaktus2",
+            "objekt": "kaktus",
+            "layer": 1.5,
+            "at": {
+              "x": 250,
+              "y": 190,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "kaktus3",
+            "objekt": "kaktus",
+            "layer": 1.3,
+            "at": {
+              "x": 206,
+              "y": 148,
+              "s": 0.5
+            }
+          },
+          {
+            "id": "globus",
+            "objekt": "globus",
+            "layer": 1.9,
+            "at": {
+              "x": 176,
+              "y": 205,
+              "s": 0.55
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 132,
+              "y": 204,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Wo sind die Kakteen? In der Sahara wachsen keine! Kakteen gibt es nur in Amerika.",
+              "6-8": "Am Morgen fragt {kind.name} den Kameltreiber nach den Kakteen. Er lacht: In der Sahara wachsen keine, Kakteen gibt es nur in Amerika. {kind.name} schaut auf den Globus und träumt von Arizona mit roten Felsen und stacheligen Kakteen. Auch in Asien und Südamerika gibt es Wüsten."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Wüsten gibt es auf vielen Kontinenten. Kakteen wachsen von Natur aus nur in Amerika. In der Sahara wachsen stattdessen Dattelpalmen."
+          }
+        ]
+      }
+    }
+  ]
+}

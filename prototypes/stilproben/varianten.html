@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klare Linien – Varianten & Figuren</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fff;--ink:#222;--muted:#5a5a5a;--acc:#2e6fd8}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header,section{max-width:1280px;margin:auto;padding:18px 24px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:22px;margin:8px 0 6px}h3{font-size:16px;margin:0}
+p{margin:4px 0;max-width:80ch}
+nav{margin-top:8px}nav a{margin-right:18px;color:var(--acc);font-weight:600}
+.preview{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.preview svg{width:100%;height:auto;border-radius:12px;box-shadow:0 2px 8px #0002;display:block;max-height:36vh}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(540px,100%),1fr));gap:16px;margin-top:10px}
+.group{background:var(--card);border-radius:14px;padding:14px;box-shadow:0 1px 5px #0001}
+.group>p{font-size:13px;color:var(--muted)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-top:8px}
+button.opt{all:unset;cursor:pointer;border:3px solid transparent;border-radius:12px;padding:6px;background:#faf8f3;display:flex;flex-direction:column;gap:3px;touch-action:manipulation;min-height:44px}
+button.opt svg{width:100%;height:auto;border-radius:8px;display:block}
+button.opt.on{border-color:var(--acc);background:#eaf1fd}
+.opt b{font-size:14px}.opt small{font-size:12px;color:var(--muted);line-height:1.3}
+.rec{font-size:11px;background:#ffe39a;border-radius:6px;padding:0 5px;margin-left:4px;font-weight:600;white-space:nowrap}
+.sum{background:var(--card);border-radius:14px;padding:14px;margin-top:16px;box-shadow:0 1px 5px #0001}
+.sum pre{background:#f6f6f6;padding:10px;border-radius:8px;white-space:pre-wrap;font-size:14px;margin:8px 0}
+.btn{all:unset;cursor:pointer;background:var(--acc);color:#fff;padding:8px 16px;border-radius:10px;font-weight:600;margin-right:8px}
+.btn.alt{background:#777}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(560px,100%),1fr));gap:16px;margin-top:10px}
+.fig{background:var(--card);border-radius:14px;padding:14px;box-shadow:0 1px 5px #0001}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row svg{width:150px;height:auto;border-radius:10px;background:#fff}
+.row .big{width:220px}
+.arrow{font-size:26px;color:#999}
+.chips{display:flex;flex-direction:column;gap:4px;font-size:12px}
+.chips span{background:#eef3ea;border-radius:8px;padding:2px 8px;white-space:nowrap}
+table{font-size:13px;border-collapse:collapse;margin-top:8px}td{padding:1px 12px 1px 0}
+.st{color:#e0a100;letter-spacing:2px}
+.flow{font-size:13px;color:var(--muted);margin-top:6px}
+.reco{background:#fff8df;border:2px solid #ffe39a;border-radius:14px;padding:14px;margin-top:16px}
+@media (max-width:700px){.preview{grid-template-columns:1fr}.preview svg{max-height:26vh}}
+</style>
+
+<header>
+  <h1>Stil „Klare Linien“: Varianten zum Auswählen</h1>
+  <p>Tippe in jeder Gruppe eine Option an. Die große Vorschau und alle kleinen Bilder zeigen sofort die Kombination. Die gelb markierten Optionen sind meine Empfehlung und schon vorausgewählt.</p>
+  <nav><a href="#stil">1 · Stil-Details</a><a href="#figuren">2 · Figuren: Avatar oder Porträt</a><a href="#auswahl">3 · Deine Auswahl</a></nav>
+</header>
+
+<section id="stil">
+  <div class="preview"><div id="pvScene"></div><div id="pvFig"></div></div>
+  <div class="groups" id="groups"></div>
+</section>
+
+<section id="figuren">
+  <h2>Figuren: stilisierter Avatar oder porträtähnlich?</h2>
+  <p>Vier Wege, aus einem Kind eine Buchfigur zu machen. A, B und D folgen deiner Stilauswahl oben. Ein echtes Foto ist hier nicht eingebunden, es wird durch einen Platzhalter ersetzt.</p>
+  <div class="figs" id="figs"></div>
+  <div class="reco"><h3>Empfehlung: „beides“, aber mit klaren Rollen</h3>
+    <p><b>B (Avatar mit Foto-Merkmalen)</b> ist die Figur in der ganzen Geschichte, mit allen Posen, Ansichten und Ausdrücken. Ohne Foto wird daraus automatisch A.<br>
+    <b>C (Vektor-Porträt)</b> kommt nur auf Sonderseiten vor: Widmung („Dieses Buch gehört …“), Reisepass-Foto, Poster-Medaillon, Rückseite.<br>
+    <b>D (Foto-Kopf auf Avatar-Körper)</b> ist höchstens ein optionaler Spaß-Modus. Der Stilbruch ist deutlich sichtbar, deshalb nicht als Standard.</p></div>
+</section>
+
+<section id="auswahl">
+  <div class="sum"><h2>Deine Auswahl</h2>
+    <p>Kopiere den Text und schick ihn mir im Chat. Ich übernehme ihn dann in den Stil-Guide.</p>
+    <pre id="summary"></pre>
+    <button class="btn" id="copy">Auswahl kopieren</button><button class="btn alt" id="reset">Empfehlung wiederherstellen</button>
+  </div>
+</section>
+
+<script>
+// ---------------------------------------------------------------- Paletten
+const TAG={sky:"#9ad8f2",sun:"#ffcc33",cloud:"#ffffff",sea:"#2e86de",wave:"#a5d8ff",boat:"#f1f2f6",sail:"#ffffff",hill:"#5cb85c",tower:"#ffffff",stripe:"#e63946",light:"#ffe066",sand:"#f6d38b",gull:"#ffffff",legs:"#34495e",shoes:"#2b2d42",coat:"#ffc300",skin:"#f1c27d",hair:"#d35400",cheek:"#f5a3a3",fox:"#f0802a",foxlight:"#fff4e6",ink:"#2b2d42"};
+const PAL={
+  kraeftig:TAG,
+  pastell:{...TAG,sky:"#c4e6f3",sun:"#ffd866",sea:"#6fa8dc",wave:"#d6ecff",hill:"#93c47d",stripe:"#e06666",coat:"#ffd966",hair:"#e06c2a",fox:"#f6a04d",sand:"#f9e3b0",legs:"#5d6d7e",ink:"#3a3a3a"},
+  erdig:{sky:"#f2e3c6",sun:"#e9a23b",cloud:"#fff7e8",sea:"#2a6f77",wave:"#8cc5c0",boat:"#f4ecd8",sail:"#fffaf0",hill:"#7a9a3a",tower:"#f6efe2",stripe:"#c8553d",light:"#f2cc60",sand:"#e8c48a",gull:"#fffaf0",legs:"#3b4a54",shoes:"#2d2a26",coat:"#e9a23b",skin:"#e0ac7e",hair:"#a8431f",cheek:"#e3907a",fox:"#d0702e",foxlight:"#fbf1e3",ink:"#2d2a26"},
+  kuehl:{sky:"#d8ecf2",sun:"#ffd56b",cloud:"#ffffff",sea:"#3b6e8f",wave:"#bcd7e6",boat:"#eef2f5",sail:"#ffffff",hill:"#6f9e85",tower:"#ffffff",stripe:"#d1495b",light:"#ffe28a",sand:"#e9dcc3",gull:"#ffffff",legs:"#2f3e4c",shoes:"#1f2a33",coat:"#edae49",skin:"#f0c8a0",hair:"#c4672f",cheek:"#eba3a3",fox:"#e07a3a",foxlight:"#ffffff",ink:"#1f2a33"},
+};
+
+// ---------------------------------------------------------------- Optionen
+const GROUPS=[
+ {k:'linienfarbe',t:'Linienfarbe',view:'scene',p:'Welche Farbe hat die Kontur? Die Malvorlage bekommt immer dunkle Linien, egal welche Option du hier wählst.',opts:[
+   ['schwarz','Fast schwarz','klassisch, maximaler Kontrast'],
+   ['farbig','Farbig','dunklere Variante der Flächenfarbe, weicher und moderner'],
+   ['sepia','Sepia','warmes Braun, Vintage-Bilderbuch']],rec:'farbig'},
+ {k:'linienstaerke',t:'Linienstärke',view:'scene',p:'Dicke Linien sind für kleine Kinder und Malvorlagen leichter zu lesen.',opts:[
+   ['fein','Fein','zart, mehr Detail'],['mittel','Mittel','ausgewogen'],['kraeftig','Kräftig','plakativ, gut für 2–4 Jahre']],rec:'mittel'},
+ {k:'tiefe',t:'Tiefenwirkung',view:'scene',p:'Wie unterscheiden sich vordere und hintere Ebenen? Das ist wichtig für die Parallaxe im Video.',opts:[
+   ['gleich','Überall gleich','alle Linien gleich dick'],['abgestuft','Abgestuft','hinten dünner, vorne dicker'],['atmo','Atmosphärisch','Ferne ohne Linie und blasser']],rec:'abgestuft'},
+ {k:'proportion',t:'Proportionen der Figur',view:'fig',p:'Kopfgröße im Verhältnis zur Körpergröße. Bestimmt, wie „niedlich“ oder wie „groß“ die Figur wirkt.',opts:[
+   ['0.5','Kopf ½','sehr niedlich, für 2–4 Jahre'],['0.33','Kopf ⅓','kindlich, vielseitig'],['0.25','Kopf ¼','natürlicher, für 6–8 Jahre']],rec:'0.33'},
+ {k:'augen',t:'Augen',view:'face',p:'Die Augen prägen den Charakter der Figur stärker als jedes andere Detail.',opts:[
+   ['punkt','Punkt','minimal, ruhig'],['glanz','Punkt + Glanz','lebendig, freundlich'],['gross','Große Augen','ausdrucksstark, Manga-nah'],['bogen','Lachbogen','immer fröhlich']],rec:'glanz'},
+ {k:'licht',t:'Licht & Schatten',view:'fig',p:'Ganz ohne Schatten oder mit flachen Schatten- und Glanzformen.',opts:[
+   ['keine','Keine','reinster Stil'],['schatten','Schlagschatten','Figuren stehen fest am Boden'],['glanz','Schatten + Glanz','plastischer, verspielter']],rec:'schatten'},
+ {k:'farbwelt',t:'Farbwelt',view:'scene',p:'Die Grundpalette. Tag, Nacht und Jahreszeiten werden später daraus abgeleitet.',opts:[
+   ['kraeftig','Kräftig','leuchtend, klassisch'],['pastell','Pastell','sanft, Gute-Nacht-tauglich'],['erdig','Erdig / Retro','warm, skandinavisch-retro'],['kuehl','Nordisch-kühl','frisch, klar']],rec:'kraeftig'},
+ {k:'textur',t:'Textur auf großen Flächen',view:'scene',p:'Eine leichte Struktur auf Meer, Wiese und Sand. Sie bleibt Vektor.',opts:[
+   ['keine','Keine','glatt'],['dots','Punktraster','Comic- und Retro-Druck'],['hatch','Schraffur','grafisch, wie Holzschnitt']],rec:'keine'},
+ {k:'druck',t:'Druck-Effekt',view:'scene',p:'Farbflächen leicht versetzt zur Kontur, wie beim Risografie-Druck.',opts:[
+   ['sauber','Sauber','Farbe exakt in der Linie'],['riso','Riso-Versatz','handgedruckt, verspielt']],rec:'sauber'},
+];
+const DEFAULT=Object.fromEntries(GROUPS.map(g=>[g.k,g.rec]));
+let sel={...DEFAULT};
+
+// ---------------------------------------------------------------- Helfer
+const n=v=>+(+v).toFixed(2);
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const toHex=a=>'#'+a.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('');
+const mix=(a,b,t)=>{const x=hex(a),y=hex(b);return toHex(x.map((v,i)=>v*(1-t)+y[i]*t))};
+const darken=(a,t)=>toHex(hex(a).map(v=>v*(1-t)));
+const tag=(t,a)=>'<'+t+' '+Object.entries(a).filter(([,v])=>v!==undefined&&v!==false).map(([k,v])=>`${k}="${typeof v==='number'?n(v):v}"`).join(' ')+'/>';
+const WIDTH={fein:1.3,mittel:2.2,kraeftig:3.4};
+
+function lineCol(ctx,fill){
+  const m=ctx.sel.linienfarbe;
+  if(m==='schwarz')return '#1d1d1d';
+  if(m==='sepia')return '#5b3a26';
+  return fill?darken(fill,.55):ctx.pal.ink;
+}
+function E(el,ctx,pass){
+  const {sel,pal,W}=ctx, res=c=>c.startsWith('#')?c:pal[c];
+  if(el.raw)return pass==='stroke'?'':el.raw;
+  if(el.g)return `<g transform="${el.g}">`+el.items.map(x=>E(x,{...ctx,scale:ctx.scale*(el.s||1)},pass)).join('')+'</g>';
+  if(el.line){
+    if(pass==='fill')return '';
+    const c=el.line==='ink'?lineCol(ctx,null):res(el.line);
+    return tag(el.t,{...el.a,fill:'none',stroke:c,'stroke-width':W*(el.w||1)/ctx.scale,'stroke-linecap':'round','stroke-linejoin':'round',opacity:el.o});
+  }
+  const layer=el.l||'fg';
+  let fill=res(el.f);
+  const atmo=sel.tiefe==='atmo'&&layer==='far';
+  if(atmo)fill=mix(fill,pal.sky,.4);
+  const strokeOn=!el.ns&&!atmo&&layer!=='bg';
+  const df=sel.tiefe==='gleich'?1:{bg:0,far:.5,mid:.8,fg:1.15}[layer];
+  const sw=W*df*(el.sw||1)/ctx.scale, sc=lineCol(ctx,fill);
+  let out='';
+  if(pass!=='stroke'){
+    out+=tag(el.t,{...el.a,fill,opacity:el.o,stroke:pass==='both'&&strokeOn?sc:'none','stroke-width':pass==='both'&&strokeOn?sw:undefined,'stroke-linejoin':'round'});
+    if(el.tex&&sel.textur!=='keine')out+=tag(el.t,{...el.a,fill:`url(#p-${sel.textur})`,stroke:'none'});
+  }else if(strokeOn){
+    out+=tag(el.t,{...el.a,fill:'none',stroke:sc,'stroke-width':sw,'stroke-linejoin':'round'});
+  }
+  return out;
+}
+const DEFS=`<defs><pattern id="p-dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" fill="#000" opacity=".16"/></pattern><pattern id="p-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#000" stroke-width="1.1" opacity=".16"/></pattern></defs>`;
+function svg(s,items,vb='0 0 400 300'){
+  const ctx={sel:s,pal:PAL[s.farbwelt],W:WIDTH[s.linienstaerke],scale:1};
+  const R=p=>items.map(x=>E(x,ctx,p)).join('');
+  const body=s.druck==='riso'?`<g transform="translate(2.2 1.6)">${R('fill')}</g>${R('stroke')}`:R('both');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}">${DEFS}${body}</svg>`;
+}
+
+// ---------------------------------------------------------------- Figur (parametrisch)
+const CHILD={expr:'happy',arms:'wave',hair:'locken',hairC:'hair',skin:'skin',coat:'coat',glasses:true,freckles:false};
+function eyes(style,x,y,R,expr){
+  if(expr==='tired')return [{t:'path',a:{d:`M${n(x-R*.14)} ${n(y)} q${n(R*.14)} ${n(R*.14)} ${n(R*.28)} 0`},line:'ink',w:.6}];
+  const k=expr==='wow'?1.25:1;
+  switch(style){
+    case 'punkt':return [{t:'circle',a:{cx:x,cy:y,r:R*.1*k},f:'ink',ns:1}];
+    case 'glanz':return [{t:'circle',a:{cx:x,cy:y,r:R*.13*k},f:'ink',ns:1},{t:'circle',a:{cx:x+R*.045,cy:y-R*.05,r:R*.045*k},f:'#ffffff',ns:1}];
+    case 'gross':return [{t:'ellipse',a:{cx:x,cy:y,rx:R*.17*k,ry:R*.21*k},f:'#ffffff',sw:.35},{t:'circle',a:{cx:x,cy:y+R*.03,r:R*.11*k},f:'ink',ns:1},{t:'circle',a:{cx:x+R*.04,cy:y-R*.02,r:R*.04*k},f:'#ffffff',ns:1}];
+    default:return [{t:'path',a:{d:`M${n(x-R*.14)} ${n(y+R*.04)} q${n(R*.14)} ${n(-R*.18)} ${n(R*.28)} 0`},line:'ink',w:.6}];
+  }
+}
+function childItems(s,c){
+  c={...CHILD,...c};
+  const H=170,d=H*parseFloat(s.proportion),R=d/2,body=H-d,legLen=body*.38,coatTop=-body+2,coatBot=-legLen+3,
+        wb=d*.9+10,wt=wb*.6,wl=wb*.2,aw=wb*.2,L=body*.42,hcy=-H+R;
+  const sh=s.licht!=='keine',gl=s.licht==='glanz',it=[];
+  if(sh)it.push({t:'ellipse',a:{cx:0,cy:0,rx:wb*.8,ry:wb*.12},f:'#000000',o:.18,ns:1});
+  for(const sx of[-1,1])it.push({t:'rect',a:{x:sx*wb*.2-wl/2,y:coatBot-2,width:wl,height:-coatBot+2},f:'legs'});
+  for(const sx of[-1,1])it.push({t:'ellipse',a:{cx:sx*(wb*.2+wl*.15),cy:-wl*.35,rx:wl*.95,ry:wl*.6},f:'shoes'});
+  const modes=c.arms==='wave'?{'-1':'down','1':'up'}:c.arms==='up'?{'-1':'up','1':'up'}:{'-1':'down','1':'down'};
+  for(const side of[-1,1]){
+    const m=modes[side],px=side*(wt/2+aw*.1),py=coatTop+aw*.6,th=m==='down'?-side*22:side*30,r=th*Math.PI/180;
+    const rect=m==='down'?{x:-aw/2,y:0,width:aw,height:L,rx:aw/2}:{x:-aw/2,y:-L,width:aw,height:L,rx:aw/2};
+    const ex=m==='down'?px-L*Math.sin(r):px+L*Math.sin(r), ey=m==='down'?py+L*Math.cos(r):py-L*Math.cos(r);
+    it.push({g:`translate(${n(px)} ${n(py)}) rotate(${th})`,s:1,items:[{t:'rect',a:rect,f:c.coat}]});
+    it.push({t:'circle',a:{cx:ex,cy:ey,r:aw*.6},f:c.skin});
+  }
+  it.push({t:'path',a:{d:`M${n(-wt/2)} ${n(coatTop)} Q0 ${n(coatTop-6)} ${n(wt/2)} ${n(coatTop)} L${n(wb/2)} ${n(coatBot)} L${n(-wb/2)} ${n(coatBot)}Z`},f:c.coat});
+  if(c.noHead){if(c.extra)it.push(...c.extra(R,hcy));return it;}
+  if(c.hair==='lang')it.push({t:'path',a:{d:`M${n(-R*1.1)} ${n(hcy)} Q${n(-R*1.2)} ${n(hcy-R*1.3)} 0 ${n(hcy-R*1.25)} Q${n(R*1.2)} ${n(hcy-R*1.3)} ${n(R*1.1)} ${n(hcy)} L${n(R*1.05)} ${n(hcy+R*.95)} L${n(-R*1.05)} ${n(hcy+R*.95)}Z`},f:c.hairC});
+  it.push({t:'circle',a:{cx:0,cy:hcy,r:R},f:c.skin});
+  if(c.hair==='locken'){
+    it.push({t:'path',a:{d:`M${n(-R)} ${n(hcy)} Q${n(-R*1.05)} ${n(hcy-R*1.25)} 0 ${n(hcy-R*1.2)} Q${n(R*1.05)} ${n(hcy-R*1.25)} ${n(R)} ${n(hcy)} Q${n(R*.8)} ${n(hcy-R*.6)} 0 ${n(hcy-R*.55)} Q${n(-R*.8)} ${n(hcy-R*.6)} ${n(-R)} ${n(hcy)}Z`},f:c.hairC});
+    for(const [x,y] of[[-R,hcy-R*.3],[R,hcy-R*.3],[0,hcy-R*1.2]])it.push({t:'circle',a:{cx:x,cy:y,r:R*.33},f:c.hairC});
+  }else{
+    it.push({t:'path',a:{d:`M${n(-R*1.02)} ${n(hcy+R*.05)} Q${n(-R*1.1)} ${n(hcy-R*1.2)} 0 ${n(hcy-R*1.12)} Q${n(R*1.1)} ${n(hcy-R*1.2)} ${n(R*1.02)} ${n(hcy+R*.05)} Q${n(R*.9)} ${n(hcy-R*.45)} ${n(R*.3)} ${n(hcy-R*.5)} Q0 ${n(hcy-R*.3)} ${n(-R*.3)} ${n(hcy-R*.55)} Q${n(-R*.9)} ${n(hcy-R*.45)} ${n(-R*1.02)} ${n(hcy+R*.05)}Z`},f:c.hairC});
+  }
+  if(gl)it.push({t:'ellipse',a:{cx:-R*.35,cy:hcy-R*.85,rx:R*.28,ry:R*.1},f:'#ffffff',o:.6,ns:1});
+  if(c.freckles)for(const sx of[-1,1])for(const [x,y] of[[.55,.25],[.72,.32],[.45,.36]])it.push({t:'circle',a:{cx:sx*R*x,cy:hcy+R*y,r:R*.035},f:'#b5651d',ns:1});
+  for(const sx of[-1,1])it.push({t:'circle',a:{cx:sx*R*.65,cy:hcy+R*.42,r:R*.16},f:'cheek',ns:1});
+  const ey=hcy+R*.08;
+  for(const sx of[-1,1])it.push(...eyes(s.augen,sx*R*.4,ey,R,c.expr));
+  if(c.glasses){
+    for(const sx of[-1,1])it.push({t:'circle',a:{cx:sx*R*.4,cy:ey,r:R*.3},line:'ink',w:.55});
+    it.push({t:'path',a:{d:`M${n(-R*.1)} ${n(ey)} h${n(R*.2)}`},line:'ink',w:.55});
+  }
+  if(c.expr==='wow')it.push({t:'ellipse',a:{cx:0,cy:hcy+R*.52,rx:R*.09,ry:R*.12},f:'#7a2e2e',ns:1});
+  else if(c.expr==='tired')it.push({t:'path',a:{d:`M${n(-R*.15)} ${n(hcy+R*.5)} h${n(R*.3)}`},line:'ink',w:.6});
+  else it.push({t:'path',a:{d:`M${n(-R*.28)} ${n(hcy+R*.45)} q${n(R*.28)} ${n(R*.25)} ${n(R*.56)} 0`},line:'ink',w:.6});
+  return it;
+}
+function foxItems(s){
+  const sh=s.licht!=='keine',gl=s.licht==='glanz';
+  return [
+    sh&&{t:'ellipse',a:{cx:166,cy:267,rx:22,ry:3.5},f:'#000000',o:.18,ns:1},
+    {t:'path',a:{d:'M175 262 Q205 255 198 232 Q192 250 172 252Z'},f:'fox'},
+    {t:'path',a:{d:'M190 248 Q200 242 198 232 Q191 238 188 247Z'},f:'foxlight',sw:.6},
+    {t:'path',a:{d:'M152 266 Q150 238 165 234 Q180 238 178 266Z'},f:'fox'},
+    {t:'path',a:{d:'M159 266 Q160 246 165 244 Q170 246 171 266Z'},f:'foxlight',sw:.6},
+    {t:'polygon',a:{points:'150,222 153,205 161,220'},f:'fox'},
+    {t:'polygon',a:{points:'180,222 177,205 169,220'},f:'fox'},
+    {t:'polygon',a:{points:'149,222 181,222 165,241'},f:'fox'},
+    gl&&{t:'ellipse',a:{cx:165,cy:225,rx:5,ry:1.6},f:'#ffffff',o:.6,ns:1},
+    {t:'circle',a:{cx:165,cy:239,r:2.2},f:'ink',ns:1},
+    {t:'circle',a:{cx:159,cy:229,r:1.8},f:'ink',ns:1},
+    {t:'circle',a:{cx:171,cy:229,r:1.8},f:'ink',ns:1},
+  ].filter(Boolean);
+}
+
+// ---------------------------------------------------------------- Szene & Ansichten
+function sceneItems(s){
+  const sh=s.licht!=='keine',gl=s.licht==='glanz';
+  return [
+    {t:'rect',a:{width:400,height:300},f:'sky',l:'bg',ns:1},
+    {t:'circle',a:{cx:330,cy:60,r:26},f:'sun',l:'far'},
+    gl&&{t:'circle',a:{cx:320,cy:50,r:7},f:'#ffffff',o:.55,ns:1},
+    {t:'path',a:{d:'M60 68 Q62 50 82 54 Q92 36 112 46 Q130 42 132 60 Q140 70 124 72 L70 72 Q56 72 60 68Z'},f:'cloud',l:'far'},
+    {t:'polygon',a:{points:'309,80 398,60 398,104'},f:'light',o:.55,ns:1},
+    {t:'polygon',a:{points:'291,80 228,68 228,94'},f:'light',o:.55,ns:1},
+    {t:'path',a:{d:'M0 190 H400 V300 H0Z'},f:'sea',l:'mid',tex:1},
+    {t:'path',a:{d:'M20 215 q10 -6 20 0 t20 0 M240 232 q10 -6 20 0 t20 0 M120 205 q8 -5 16 0'},line:'wave',w:.9},
+    {t:'path',a:{d:'M40 178 L90 178 L82 190 L48 190Z'},f:'boat',l:'far'},
+    {t:'path',a:{d:'M65 178 V140'},line:'ink',w:.6},
+    {t:'path',a:{d:'M67 142 L67 175 L88 175Z'},f:'sail',l:'far'},
+    {t:'polygon',a:{points:'284,210 316,210 309,100 291,100'},f:'tower',l:'mid'},
+    {t:'polygon',a:{points:'284,210 316,210 314.7,190 285.3,190'},f:'stripe',l:'mid'},
+    {t:'polygon',a:{points:'286.5,170 313.5,170 312.2,150 287.8,150'},f:'stripe',l:'mid'},
+    {t:'polygon',a:{points:'289.1,130 310.9,130 309.8,112 290.2,112'},f:'stripe',l:'mid'},
+    sh&&{t:'polygon',a:{points:'300,210 316,210 309,100 300,100'},f:'#000000',o:.12,ns:1},
+    {t:'rect',a:{x:291,y:74,width:18,height:18},f:'light',l:'mid'},
+    {t:'rect',a:{x:285,y:92,width:30,height:8},f:'stripe',l:'mid'},
+    {t:'polygon',a:{points:'287,74 313,74 300,58'},f:'stripe',l:'mid'},
+    {t:'path',a:{d:'M170 300 Q250 170 400 185 V300Z'},f:'hill',l:'mid',tex:1},
+    {t:'path',a:{d:'M0 300 V255 Q90 238 190 262 Q215 272 220 300Z'},f:'sand',l:'fg',tex:1},
+    {t:'path',a:{d:'M200 90 q8 -8 14 0 q6 -8 14 0 M240 112 q6 -6 11 0 q5 -6 11 0'},line:'gull',w:1.1},
+    ...foxItems(s),
+    {g:'translate(110 268) scale(.5)',s:.5,items:childItems(s,{})},
+  ].filter(Boolean);
+}
+function figItems(s){
+  const pal=PAL[s.farbwelt];
+  return [
+    {t:'rect',a:{width:400,height:300},f:mix(pal.sky,'#ffffff',.55),l:'bg',ns:1},
+    {t:'ellipse',a:{cx:200,cy:290,rx:195,ry:22},f:'sand',l:'fg',tex:1},
+    {g:'translate(150 282) scale(1.35)',s:1.35,items:childItems(s,{})},
+    {g:'translate(32.5 -118.5) scale(1.5)',s:1.5,items:foxItems(s)},
+  ];
+}
+function charSvg(s,c){
+  const pal=PAL[s.farbwelt];
+  return svg(s,[
+    {t:'rect',a:{width:200,height:250},f:mix(pal.sky,'#ffffff',.6),l:'bg',ns:1},
+    {t:'ellipse',a:{cx:100,cy:240,rx:92,ry:12},f:'sand',l:'fg'},
+    {g:'translate(100 236) scale(1.15)',s:1.15,items:childItems(s,c)},
+  ],'0 0 200 250');
+}
+const VIEW={scene:s=>svg(s,sceneItems(s)),fig:s=>svg(s,figItems(s)),face:s=>{const R=170*parseFloat(s.proportion)/2,cy=282+(-170+R)*1.35,r=R*1.35*1.5;return svg(s,figItems(s),`${n(150-r)} ${n(cy-r*.8)} ${n(r*2)} ${n(r*1.5)}`)}};
+
+// ---------------------------------------------------------------- Porträt (vektorisiertes Foto, simuliert)
+const PH=`<path d="M52 112 Q46 40 100 34 Q154 40 148 112 Q150 142 138 152 L62 152 Q50 142 52 112Z" fill="#6b3e26" stroke="#2b1d14" stroke-width="2"/>
+<ellipse cx="62" cy="110" rx="7" ry="11" fill="#e8b48a" stroke="#2b1d14" stroke-width="2"/><ellipse cx="138" cy="110" rx="7" ry="11" fill="#e8b48a" stroke="#2b1d14" stroke-width="2"/>
+<path d="M64 100 Q64 158 100 166 Q136 158 136 100 Q136 60 100 58 Q64 60 64 100Z" fill="#e8b48a" stroke="#2b1d14" stroke-width="2"/>
+<path d="M120 70 Q136 82 136 102 Q136 150 104 165 Q126 138 125 102 Q124 84 120 70Z" fill="#d49a72"/>
+<path d="M62 102 Q58 50 100 46 Q142 50 138 102 Q133 80 118 72 Q100 86 78 74 Q66 84 62 102Z" fill="#6b3e26" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round"/>
+<path d="M80 58 Q96 51 114 56 M72 70 Q78 62 88 60" fill="none" stroke="#9a6440" stroke-width="3" stroke-linecap="round"/>
+<path d="M75 94 Q84 88 94 92 M106 92 Q116 88 125 94" fill="none" stroke="#4a2a1a" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="85" cy="104" rx="7.5" ry="4.8" fill="#fff" stroke="#2b1d14" stroke-width="1.2"/><ellipse cx="115" cy="104" rx="7.5" ry="4.8" fill="#fff" stroke="#2b1d14" stroke-width="1.2"/>
+<circle cx="85" cy="104" r="3.8" fill="#5f8a3c"/><circle cx="115" cy="104" r="3.8" fill="#5f8a3c"/>
+<circle cx="85" cy="104" r="1.8" fill="#1d1d1d"/><circle cx="115" cy="104" r="1.8" fill="#1d1d1d"/>
+<circle cx="86.3" cy="102.7" r="1" fill="#fff"/><circle cx="116.3" cy="102.7" r="1" fill="#fff"/>
+<path d="M100 106 Q95 120 98 124 Q101 127 106 123" fill="none" stroke="#a86a45" stroke-width="2" stroke-linecap="round"/>
+<g fill="#b9774f"><circle cx="76" cy="118" r="1.3"/><circle cx="81" cy="121" r="1.2"/><circle cx="72" cy="122" r="1.1"/><circle cx="124" cy="118" r="1.3"/><circle cx="119" cy="121" r="1.2"/><circle cx="128" cy="122" r="1.1"/></g>
+<ellipse cx="76" cy="127" rx="8" ry="5" fill="#e88" opacity=".25"/><ellipse cx="124" cy="127" rx="8" ry="5" fill="#e88" opacity=".25"/>
+<path d="M87 137 Q100 147 113 137 Q100 141 87 137Z" fill="#c4605a" stroke="#7a3532" stroke-width="1.5" stroke-linejoin="round"/>`;
+const PORTRAIT=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220"><defs><clipPath id="pc"><circle cx="100" cy="110" r="94"/></clipPath></defs>
+<circle cx="100" cy="110" r="94" fill="#fdf1d8"/><g clip-path="url(#pc)">
+<path d="M28 232 Q34 186 76 178 L124 178 Q166 186 172 232Z" fill="#3f7cc4" stroke="#2b1d14" stroke-width="2"/>
+<path d="M124 178 Q166 186 172 232 L146 232 Q144 200 120 184Z" fill="#34679f"/>
+<path d="M86 148 L86 180 Q100 188 114 180 L114 148Z" fill="#e8b48a" stroke="#2b1d14" stroke-width="2"/>
+<path d="M86 156 Q100 170 114 156 L114 148 L86 148Z" fill="#cf9670"/>${PH}</g>
+<circle cx="100" cy="110" r="94" fill="none" stroke="#2b1d14" stroke-width="3"/>
+<g fill="#ffcc33" stroke="#2b1d14" stroke-width="1.5">${[[18,30],[182,30],[12,180],[188,180]].map(([x,y])=>`<polygon points="${[0,1,2,3,4,5,6,7,8,9].map(i=>{const r=i%2?4:10,a=Math.PI/5*i-Math.PI/2;return n(x+r*Math.cos(a))+','+n(y+r*Math.sin(a))}).join(' ')}"/>`).join('')}</g></svg>`;
+const PHOTO=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 180"><rect width="150" height="180" rx="10" fill="#d9d9d9"/><circle cx="75" cy="72" r="30" fill="#bdbdbd"/><path d="M25 180 Q30 120 75 118 Q120 120 125 180Z" fill="#bdbdbd"/><rect x="52" y="8" width="46" height="30" rx="6" fill="#999"/><circle cx="75" cy="23" r="9" fill="#d9d9d9"/><circle cx="75" cy="23" r="5" fill="#999"/></svg>`;
+const PHOTO_KID={hair:'lang',hairC:'#6b3e26',skin:'#e8b48a',coat:'#3f7cc4',glasses:false,freckles:true};
+
+// ---------------------------------------------------------------- Figuren-Karten
+const KRIT=['Ähnlichkeit zum Kind','Posen & Ansichten','Gleich auf allen Seiten','Passt zum Stil','Datenschutz','Technischer Aufwand (★★★ = gering)'];
+const stars=v=>`<span class="st">${'★'.repeat(v)}${'☆'.repeat(3-v)}</span>`;
+const table=vals=>'<table>'+KRIT.map((k,i)=>`<tr><td>${k}</td><td>${stars(vals[i])}</td></tr>`).join('')+'</table>';
+function figCards(){
+  const s=sel;
+  const A=`<div class="fig"><h3>A · Stilisierter Avatar (Baukasten)</h3>
+   <p>Eltern beschreiben das Kind oder klicken es zusammen („lockige rote Haare, Brille, gelbe Jacke“). Daraus entsteht eine Figur, die jede Pose und jeden Ausdruck kann.</p>
+   <div class="row">${charSvg(s,{})}${charSvg(s,{arms:'up',expr:'wow'})}${charSvg(s,{arms:'down',expr:'tired'})}</div>
+   <p class="flow">Beschreibung → kleines LLM (Qwen) → Parameter-JSON → Baukasten → SVG in allen Posen</p>${table([1,3,3,3,3,3])}</div>`;
+  const B=`<div class="fig"><h3>B · Avatar mit Foto-Merkmalen (Hybrid)</h3>
+   <p>Ein Bildmodell liest aus dem Foto nur Merkmale aus. Der Baukasten baut daraus die Figur. Das Foto selbst kommt nie ins Buch.</p>
+   <div class="row">${PHOTO.replace('<svg','<svg style="width:110px"')}<span class="arrow">→</span>
+   <div class="chips"><span>Haar: lang, glatt, braun</span><span>Hautton: 4 von 10</span><span>Sommersprossen: ja</span><span>Brille: nein</span><span>Augen: grün</span><span>Lieblingsfarbe: blau</span></div>
+   <span class="arrow">→</span>${charSvg(s,PHOTO_KID)}</div>
+   <p class="flow">Foto → Qwen-Vision lokal (Foto verlässt den Rechner nicht) → Parameter → Eltern korrigieren → Baukasten</p>${table([2,3,3,3,2,2])}</div>`;
+  const C=`<div class="fig"><h3>C · Vektor-Porträt aus dem Foto</h3>
+   <p>Das Foto wird freigestellt, auf wenige Farben reduziert, vektorisiert und mit Konturen versehen. Sehr ähnlich, aber nur <b>eine</b> Ansicht, ohne Posen.</p>
+   <div class="row">${PHOTO.replace('<svg','<svg style="width:110px"')}<span class="arrow">→</span>${PORTRAIT.replace('<svg','<svg class="big"')}</div>
+   <p class="flow">Foto → Freistellen (rembg) → Farbreduktion → Vektorisierung (vtracer) → Glätten + Kontur + Stil-Palette annähern</p>${table([3,1,2,1,1,2])}</div>`;
+  const D=`<div class="fig"><h3>D · Foto-Kopf auf Avatar-Körper (Collage)</h3>
+   <p>Das Porträt aus C wird auf den Baukasten-Körper gesetzt. Der Körper kann Posen, der Kopf schaut aber immer gleich.</p>
+   <div class="row">${charSvg(s,{...PHOTO_KID,noHead:true,extra:(R,hcy)=>{const k=R*1.3/38;return [{raw:`<g transform="translate(${n(-100*k)} ${n(hcy-108*k)}) scale(${n(k)})">${PH}</g>`}]}})}${charSvg(s,{...PHOTO_KID,arms:'up',noHead:true,extra:(R,hcy)=>{const k=R*1.3/38;return [{raw:`<g transform="translate(${n(-100*k)} ${n(hcy-108*k)}) scale(${n(k)})">${PH}</g>`}]}})}</div>
+   <p class="flow">Kopf aus C + Körper aus B. Seitenansicht, Rückansicht und Ausdrücke sind nicht möglich.</p>${table([3,2,2,1,1,2])}</div>`;
+  document.getElementById('figs').innerHTML=A+B+C+D;
+}
+
+// ---------------------------------------------------------------- UI
+function renderAll(){
+  document.getElementById('pvScene').innerHTML=VIEW.scene(sel);
+  document.getElementById('pvFig').innerHTML=VIEW.fig(sel);
+  document.getElementById('groups').innerHTML=GROUPS.map(g=>`<div class="group"><h3>${g.t}</h3><p>${g.p}</p><div class="opts">`+
+    g.opts.map(([v,l,d])=>`<button class="opt${sel[g.k]===v?' on':''}" data-g="${g.k}" data-v="${v}">${VIEW[g.view]({...sel,[g.k]:v})}<b>${l}${g.rec===v?'<span class="rec">Empfehlung</span>':''}</b><small>${d}</small></button>`).join('')+'</div></div>').join('');
+  figCards();
+  document.getElementById('summary').textContent='Stil „Klare Linien“, meine Auswahl:\n'+GROUPS.map(g=>{const o=g.opts.find(o=>o[0]===sel[g.k]);return `- ${g.t}: ${o[1]}${g.rec===o[0]?' (Empfehlung)':''}`}).join('\n')+'\n- Figuren: B als Standard, C für Sonderseiten (bitte anpassen)';
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button.opt');
+  if(b){sel[b.dataset.g]=b.dataset.v;renderAll();}
+});
+document.getElementById('copy').onclick=()=>navigator.clipboard?.writeText(document.getElementById('summary').textContent).then(()=>{document.getElementById('copy').textContent='Kopiert ✓'});
+document.getElementById('reset').onclick=()=>{sel={...DEFAULT};renderAll();};
+renderAll();
+</script>
+</html>

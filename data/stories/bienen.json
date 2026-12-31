@@ -1,0 +1,1347 @@
+{
+  "schema_version": 1,
+  "id": "bienen",
+  "titel": "Das Geheimnis der Bienen",
+  "genre": "abenteuer",
+  "steckbrief": {
+    "anlass": "Lernen: Bienenvolk, Bestäubung, Schwänzeltanz und Honig",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Kleidung nach Avatar"
+    ],
+    "refrain": "Summ, summ – gemeinsam schaffen wir’s!",
+    "erzaehlform": "Er/Sie-Form im Präsens; je Seite eine Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz).",
+    "musik": "Sommerliches Summen, leise Flöte und Zupfgeige; im Stock gedämpfter Brummton; im Winter sanfte Glockentöne"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Ein Sommermorgen am Bienenstock",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b1",
+        "hintergrund": "Sommerwiese (bg_sommerwiese), Bienenstock rechts",
+        "animation": "Eine große Biene schwebt vor dem Kind. Zwei Bienen fliegen aus dem Flugloch nach rechts oben, eine kommt von rechts oben zurück (nach links, Flügel schlagen).",
+        "ton": "Summen, Vogelzwitschern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sommerwiese",
+            "layer": 0
+          },
+          {
+            "id": "margerite",
+            "objekt": "bi_margerite",
+            "layer": 1,
+            "at": {
+              "x": 128,
+              "y": 205,
+              "s": 1
+            }
+          },
+          {
+            "id": "blume1",
+            "objekt": "blume",
+            "p": {
+              "f": "#ffd23f",
+              "h": 30
+            },
+            "layer": 1,
+            "at": {
+              "x": 20,
+              "y": 206,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "stock",
+            "objekt": "bienenstock",
+            "layer": 1.4,
+            "at": {
+              "x": 236,
+              "y": 172,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "bigbiene",
+            "objekt": "biene",
+            "layer": 1.8,
+            "start": {
+              "x": 172,
+              "y": 152,
+              "s": 2.05
+            },
+            "end": {
+              "x": 174,
+              "y": 146,
+              "s": 2.05
+            }
+          },
+          {
+            "id": "bieneA",
+            "objekt": "biene",
+            "p": {
+              "pollen": 0
+            },
+            "layer": 1.9,
+            "start": {
+              "x": 238,
+              "y": 154,
+              "s": 0.42,
+              "r": -28
+            },
+            "end": {
+              "x": 292,
+              "y": 96,
+              "s": 0.42,
+              "r": -28
+            }
+          },
+          {
+            "id": "bieneB",
+            "objekt": "biene",
+            "layer": 1.9,
+            "flip": true,
+            "start": {
+              "x": 296,
+              "y": 64,
+              "s": 0.42,
+              "r": -26
+            },
+            "end": {
+              "x": 244,
+              "y": 159,
+              "s": 0.42,
+              "r": -26
+            }
+          },
+          {
+            "id": "bieneC",
+            "objekt": "biene",
+            "layer": 1.9,
+            "start": {
+              "x": 226,
+              "y": 152,
+              "s": 0.34,
+              "r": -18
+            },
+            "end": {
+              "x": 288,
+              "y": 122,
+              "s": 0.34,
+              "r": -18
+            }
+          },
+          {
+            "id": "lupe",
+            "objekt": "lupe",
+            "flip": true,
+            "layer": 2.3,
+            "at": {
+              "x": 101.7,
+              "y": 142.4,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Summ, summ! Am Rand der Wiese steht ein Bienenstock. Die Bienen fliegen aus. {kind.name} schaut ganz genau hin: Die Biene hat sechs Beine und vier Flügel.",
+              "6-8": "Es ist Sommer, die Sonne scheint, und am Rand der Wiese steht ein Bienenstock. Es summt und brummt! Die ersten Bienen fliegen aus. {kind.name} nimmt die Lupe und schaut eine Biene genau an: Sie hat einen Kopf, eine Brust und einen Hinterleib, sechs Beine und vier durchsichtige Flügel."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Die Honigbiene ist ein Insekt: Ihr Körper hat drei Teile, sie hat sechs Beine, zwei Fühler und vier Flügel."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Im Stock: die Königin",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b2",
+        "hintergrund": "Stockinneres (bg_stock_innen, Brutwabe), Glasfenster",
+        "animation": "Die Königin läuft langsam nach rechts über die Wabe, vier Bienen aus dem Hofstaat sind ihr zugewandt.",
+        "ton": "dumpfes Brummen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stock_innen",
+            "p": {
+              "m": "brut"
+            },
+            "layer": 0
+          },
+          {
+            "id": "hof1",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 136,
+              "y": 86,
+              "s": 1.1,
+              "r": 44
+            }
+          },
+          {
+            "id": "hof2",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 196,
+              "y": 84,
+              "s": 1.1,
+              "r": 139
+            }
+          },
+          {
+            "id": "hof3",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 196,
+              "y": 142,
+              "s": 1.1,
+              "r": -131
+            }
+          },
+          {
+            "id": "hof4",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 130,
+              "y": 140,
+              "s": 1.1,
+              "r": -43
+            }
+          },
+          {
+            "id": "koenigin",
+            "objekt": "koenigin_biene",
+            "layer": 1.7,
+            "start": {
+              "x": 130,
+              "y": 112,
+              "s": 1.65,
+              "r": 0
+            },
+            "end": {
+              "x": 164,
+              "y": 112,
+              "s": 1.65,
+              "r": 0
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 201,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Im Stock ist es warm und dunkel. Hier wohnt ein ganzes Bienenvolk. In der Mitte läuft die Königin. Sie legt kleine Eier in die Waben.",
+              "6-8": "Durch ein Glasfenster schaut {kind.name} in den Stock. Hier leben Zehntausende Bienen wie eine riesige Familie. In der Mitte läuft die Königin; ihr Hinterleib ist länger als bei den anderen. Ihre Bienen putzen und füttern sie. In jede Zelle der Wabe legt sie ein winziges Ei, an einem Tag sogar mehr als tausend."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "In jedem Bienenvolk lebt nur eine Königin. Sie legt alle Eier: Aus dem Ei wird eine Larve, dann eine Puppe und dann eine neue Biene."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Die Arbeiterinnen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b3",
+        "hintergrund": "Stockinneres (bg_stock_innen, Brutwabe), geschäftiges Treiben",
+        "animation": "Zwei Arbeiterinnen laufen über die Wabe (eine nach rechts, eine nach links), die anderen putzen, füttern und bauen; die Drohne sitzt träge am Rand.",
+        "ton": "Summen, Knistern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stock_innen",
+            "p": {
+              "m": "brut"
+            },
+            "layer": 0
+          },
+          {
+            "id": "putzen",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 222,
+              "y": 100,
+              "s": 1.1,
+              "r": -30
+            }
+          },
+          {
+            "id": "fuettern",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 168,
+              "y": 140,
+              "s": 1.1,
+              "r": 160
+            }
+          },
+          {
+            "id": "bau1",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 238,
+              "y": 168,
+              "s": 1.1,
+              "r": 100
+            }
+          },
+          {
+            "id": "bau2",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 256,
+              "y": 172,
+              "s": 1.1,
+              "r": 84
+            }
+          },
+          {
+            "id": "lauf1",
+            "objekt": "biene_oben",
+            "layer": 1.6,
+            "start": {
+              "x": 64,
+              "y": 96,
+              "s": 1.1,
+              "r": 0
+            },
+            "end": {
+              "x": 116,
+              "y": 96,
+              "s": 1.1,
+              "r": 0
+            }
+          },
+          {
+            "id": "lauf2",
+            "objekt": "biene_oben",
+            "layer": 1.6,
+            "start": {
+              "x": 272,
+              "y": 118,
+              "s": 1.1,
+              "r": 180
+            },
+            "end": {
+              "x": 222,
+              "y": 122,
+              "s": 1.1,
+              "r": 180
+            }
+          },
+          {
+            "id": "drohne",
+            "objekt": "drohne",
+            "layer": 1.6,
+            "at": {
+              "x": 130,
+              "y": 172,
+              "s": 1.15,
+              "r": -12
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 44,
+              "y": 201,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Fast alle Bienen sind Arbeiterinnen. Sie putzen, füttern die Kleinen und bauen die Waben aus Wachs. Alle helfen mit!",
+              "6-8": "Fast alle Bienen im Stock sind Arbeiterinnen. Junge Bienen putzen die Zellen und füttern die Larven. Dann bauen sie neue Waben aus Wachs und bewachen den Eingang. Erst die älteren Bienen fliegen hinaus und sammeln. Die wenigen dicken Drohnen sind Männchen; im Sommer arbeiten sie nicht mit."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Arbeiterinnen sind Weibchen. Mit dem Alter bekommen sie neue Aufgaben: putzen, füttern, bauen, bewachen, sammeln."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Nektar sammeln",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b4",
+        "hintergrund": "Sommerwiese (bg_sommerwiese), große Margerite",
+        "animation": "Eine Biene fliegt von links nach rechts zur Blume und sinkt dabei etwas; eine zweite sitzt auf der Margerite und saugt Nektar; eine dritte fliegt beladen nach links, Richtung Stock.",
+        "ton": "Summen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sommerwiese",
+            "layer": 0
+          },
+          {
+            "id": "blume1",
+            "objekt": "blume",
+            "p": {
+              "f": "#f78fb3",
+              "h": 34
+            },
+            "layer": 1,
+            "at": {
+              "x": 132,
+              "y": 208,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "blume2",
+            "objekt": "blume",
+            "p": {
+              "f": "#ffd23f",
+              "h": 30
+            },
+            "layer": 1,
+            "at": {
+              "x": 282,
+              "y": 206,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "margerite2",
+            "objekt": "bi_margerite",
+            "layer": 1,
+            "at": {
+              "x": 244,
+              "y": 202,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "margerite",
+            "objekt": "bi_margerite",
+            "layer": 1.3,
+            "at": {
+              "x": 190,
+              "y": 206,
+              "s": 2.3
+            }
+          },
+          {
+            "id": "sitzt",
+            "objekt": "biene",
+            "p": {
+              "pose": "sitzt",
+              "pollen": 1
+            },
+            "layer": 1.8,
+            "at": {
+              "x": 190,
+              "y": 131,
+              "s": 1.25
+            }
+          },
+          {
+            "id": "anflug",
+            "objekt": "biene",
+            "layer": 1.9,
+            "start": {
+              "x": 24,
+              "y": 92,
+              "s": 0.62,
+              "r": 14
+            },
+            "end": {
+              "x": 122,
+              "y": 128,
+              "s": 0.62,
+              "r": 14
+            }
+          },
+          {
+            "id": "heimflug",
+            "objekt": "biene",
+            "p": {
+              "pollen": 1
+            },
+            "flip": true,
+            "layer": 1.9,
+            "start": {
+              "x": 300,
+              "y": 84,
+              "s": 0.6,
+              "r": 10
+            },
+            "end": {
+              "x": 232,
+              "y": 62,
+              "s": 0.6,
+              "r": 10
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 52,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Jetzt fliegt eine Sammelbiene los! Sie landet auf einer Blüte und saugt süßen Nektar. An ihren Beinen klebt gelber Blütenstaub.",
+              "6-8": "Eine Sammelbiene fliegt von Blume zu Blume. Mit ihrem langen Saugrüssel trinkt sie den süßen Nektar und trägt ihn in der Honigblase. Dabei bleibt gelber Blütenstaub, der Pollen, an ihrem Pelz hängen. Sie bürstet ihn ab und packt ihn in die Pollenhöschen an den Hinterbeinen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Nektar ist der süße Saft der Blüten, Pollen der gelbe Blütenstaub. Beides ist Nahrung für das Bienenvolk."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Bestäubung: aus Blüte wird Apfel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b5",
+        "hintergrund": "Sommerwiese (bg_sommerwiese), Apfelbaum",
+        "animation": "Zwei Bienen fliegen von links nach rechts zu den Blüten. Der Baum blendet von Blüten zu Äpfeln über, am Ende liegen zwei Äpfel bei dem Kind.",
+        "ton": "Summen, später Blätterrauschen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sommerwiese",
+            "layer": 0
+          },
+          {
+            "id": "baumbluete",
+            "objekt": "bluetenbaum",
+            "p": {
+              "frucht": 0
+            },
+            "layer": 1.2,
+            "start": {
+              "x": 236,
+              "y": 176,
+              "s": 1.02,
+              "o": 1
+            },
+            "end": {
+              "x": 236,
+              "y": 176,
+              "s": 1.02,
+              "o": 0
+            }
+          },
+          {
+            "id": "baumfrucht",
+            "objekt": "bluetenbaum",
+            "p": {
+              "frucht": 1
+            },
+            "layer": 1.25,
+            "start": {
+              "x": 236,
+              "y": 176,
+              "s": 1.02,
+              "o": 0
+            },
+            "end": {
+              "x": 236,
+              "y": 176,
+              "s": 1.02,
+              "o": 1
+            }
+          },
+          {
+            "id": "zweig",
+            "objekt": "apfelbluete",
+            "p": {
+              "pollen": 1
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 30,
+              "y": 204,
+              "s": 2.4
+            }
+          },
+          {
+            "id": "biene1",
+            "objekt": "biene",
+            "p": {
+              "pollen": 1
+            },
+            "layer": 1.9,
+            "start": {
+              "x": 14,
+              "y": 84,
+              "s": 0.6,
+              "r": 8
+            },
+            "end": {
+              "x": 100,
+              "y": 104,
+              "s": 0.6,
+              "r": 8
+            }
+          },
+          {
+            "id": "biene2",
+            "objekt": "biene",
+            "p": {
+              "pollen": 1
+            },
+            "layer": 1.9,
+            "start": {
+              "x": 120,
+              "y": 60,
+              "s": 0.6,
+              "r": 12
+            },
+            "end": {
+              "x": 196,
+              "y": 92,
+              "s": 0.6,
+              "r": 12
+            }
+          },
+          {
+            "id": "apfel1",
+            "objekt": "apfel",
+            "layer": 2,
+            "start": {
+              "x": 184,
+              "y": 206,
+              "s": 1.05,
+              "o": 0
+            },
+            "end": {
+              "x": 184,
+              "y": 206,
+              "s": 1.05,
+              "o": 1
+            }
+          },
+          {
+            "id": "apfel2",
+            "objekt": "apfel",
+            "p": {
+              "f": "#f2c94c"
+            },
+            "layer": 2,
+            "start": {
+              "x": 200,
+              "y": 208,
+              "s": 0.95,
+              "o": 0
+            },
+            "end": {
+              "x": 200,
+              "y": 208,
+              "s": 0.95,
+              "o": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 150,
+              "y": 204,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Die Biene fliegt von Blüte zu Blüte. Dabei trägt sie Blütenstaub weiter. So wird aus der Blüte später ein Apfel!",
+              "6-8": "Auf dem Apfelbaum blühen viele weiße Blüten. Die Biene krabbelt hinein, und Pollen bleibt an ihrem Pelz kleben. Bei der nächsten Blüte streift sie ihn wieder ab. Das nennt man Bestäuben. Erst aus einer bestäubten Blüte wächst ein Apfel. Im Herbst hängt der Baum voller Früchte."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Bienen bestäuben viele Blüten. Ohne sie gäbe es viel weniger Äpfel, Kirschen und Beeren."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Der Schwänzeltanz",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b6",
+        "hintergrund": "Stockinneres (bg_stock_innen, Tanzfläche), Flugkarte",
+        "animation": "Die Tänzerin läuft die Acht (Kopf immer in Laufrichtung) und wackelt auf dem geraden Stück; die Zuschauerinnen sind ihr zugewandt.",
+        "ton": "Summen, Zittern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stock_innen",
+            "p": {
+              "m": "tanz"
+            },
+            "layer": 0
+          },
+          {
+            "id": "tanz",
+            "objekt": "schwaenzeltanz",
+            "layer": 1.5,
+            "at": {
+              "x": 150,
+              "y": 126,
+              "s": 1.35
+            }
+          },
+          {
+            "id": "zu1",
+            "objekt": "biene_oben",
+            "layer": 1.6,
+            "at": {
+              "x": 106,
+              "y": 96,
+              "s": 0.95,
+              "r": 35
+            }
+          },
+          {
+            "id": "zu2",
+            "objekt": "biene_oben",
+            "layer": 1.6,
+            "at": {
+              "x": 196,
+              "y": 104,
+              "s": 0.95,
+              "r": 149
+            }
+          },
+          {
+            "id": "zu3",
+            "objekt": "biene_oben",
+            "layer": 1.6,
+            "at": {
+              "x": 104,
+              "y": 158,
+              "s": 0.95,
+              "r": -36
+            }
+          },
+          {
+            "id": "zu4",
+            "objekt": "biene_oben",
+            "layer": 1.6,
+            "at": {
+              "x": 196,
+              "y": 156,
+              "s": 0.95,
+              "r": -144
+            }
+          },
+          {
+            "id": "karte",
+            "objekt": "flugkarte",
+            "layer": 1.7,
+            "at": {
+              "x": 243,
+              "y": 116,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 40,
+              "y": 201,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "Die Sammlerin hat eine tolle Wiese gefunden! Im Stock tanzt sie. Ihr Tanz zeigt den anderen den Weg zu den Blumen.",
+              "6-8": "Zurück im Stock tanzt die Sammlerin auf der Wabe: einen Kreis, dann geradeaus, dabei wackelt sie mit dem Hinterleib. Das ist der Schwänzeltanz. Die anderen Bienen laufen hinterher und spüren, wohin sie tanzt. Der Winkel verrät die Richtung zur Sonne, die Länge des Wackellaufs die Entfernung."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Beim Schwänzeltanz zeigt der Winkel zur Senkrechten die Richtung zur Sonne. Je länger der Wackellauf, desto weiter die Blumen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Honig machen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b7",
+        "hintergrund": "Stockinneres (bg_stock_innen, Honigwabe)",
+        "animation": "Zwei Bienen geben sich Nektar von Mund zu Mund weiter, drei Bienen fächeln mit schwirrenden Flügeln.",
+        "ton": "Fächeln, Brummen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_stock_innen",
+            "p": {
+              "m": "honig"
+            },
+            "layer": 0
+          },
+          {
+            "id": "geber",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 96,
+              "y": 96,
+              "s": 1.15,
+              "r": 0
+            }
+          },
+          {
+            "id": "nehmer",
+            "objekt": "biene_oben",
+            "layer": 1.5,
+            "at": {
+              "x": 150,
+              "y": 96,
+              "s": 1.15,
+              "r": 180
+            }
+          },
+          {
+            "id": "faecher1",
+            "objekt": "biene_oben",
+            "p": {
+              "flatter": 1
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 104,
+              "y": 138,
+              "s": 1.1,
+              "r": 180
+            }
+          },
+          {
+            "id": "faecher2",
+            "objekt": "biene_oben",
+            "p": {
+              "flatter": 1
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 146,
+              "y": 154,
+              "s": 1.1,
+              "r": 180
+            }
+          },
+          {
+            "id": "faecher3",
+            "objekt": "biene_oben",
+            "p": {
+              "flatter": 1
+            },
+            "layer": 1.5,
+            "at": {
+              "x": 170,
+              "y": 122,
+              "s": 1.1,
+              "r": 180
+            }
+          },
+          {
+            "id": "wabe",
+            "objekt": "wabe",
+            "p": {
+              "fuell": "honig"
+            },
+            "layer": 1.8,
+            "at": {
+              "x": 238,
+              "y": 193,
+              "s": 1.55
+            }
+          },
+          {
+            "id": "glas",
+            "objekt": "honigglas",
+            "layer": 1.9,
+            "at": {
+              "x": 104,
+              "y": 200,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 40,
+              "y": 201,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Im Stock gibt jede Biene den Nektar weiter. Mit den Flügeln fächeln sie warme Luft darüber. So wird der Nektar zu dickem, süßem Honig.",
+              "6-8": "Die Sammlerin gibt den Nektar an Stockbienen weiter. Sie tragen ihn im Mund hin und her und verteilen ihn in die Zellen. Viele Bienen fächeln mit den Flügeln warme Luft darüber, bis das Wasser verdunstet. Der Nektar wird dick und süß. Zum Schluss verschließen die Bienen die Zelle mit einem Deckel aus Wachs."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Aus Nektar wird Honig: Das Wasser verdunstet, und die Zelle wird mit Wachs verschlossen. Honig ist der Wintervorrat der Bienen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Der Imker",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b8",
+        "hintergrund": "Sommerwiese (bg_sommerwiese), Bienenstock, Imker, Schleuder",
+        "animation": "Rauch steigt aus dem Smoker nach oben, ein paar Bienen umkreisen den Stock (eine fliegt nach rechts, eine nach links).",
+        "ton": "Summen, leises Knistern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sommerwiese",
+            "layer": 0
+          },
+          {
+            "id": "stock",
+            "objekt": "bienenstock",
+            "layer": 1.3,
+            "at": {
+              "x": 62,
+              "y": 170,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "smoker",
+            "objekt": "smoker",
+            "layer": 1.5,
+            "at": {
+              "x": 112,
+              "y": 190,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "rauch1",
+            "objekt": "rauch",
+            "layer": 1.6,
+            "start": {
+              "x": 122,
+              "y": 164,
+              "s": 0.8,
+              "o": 0.95
+            },
+            "end": {
+              "x": 128,
+              "y": 118,
+              "s": 1.3,
+              "o": 0
+            }
+          },
+          {
+            "id": "rauch2",
+            "objekt": "rauch",
+            "layer": 1.6,
+            "start": {
+              "x": 122,
+              "y": 150,
+              "s": 0.7,
+              "o": 0.7
+            },
+            "end": {
+              "x": 132,
+              "y": 104,
+              "s": 1.2,
+              "o": 0
+            }
+          },
+          {
+            "id": "imker",
+            "objekt": "imker",
+            "p": {
+              "haelt": "wabe",
+              "arms": "down"
+            },
+            "flip": true,
+            "layer": 1.7,
+            "at": {
+              "x": 174,
+              "y": 202,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "schleuder",
+            "objekt": "honigschleuder",
+            "p": {
+              "kurbel": 1
+            },
+            "layer": 1.4,
+            "at": {
+              "x": 268,
+              "y": 182,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "glas",
+            "objekt": "honigglas",
+            "layer": 1.9,
+            "at": {
+              "x": 236,
+              "y": 204,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "happy"
+            },
+            "flip": true,
+            "layer": 2.2,
+            "at": {
+              "x": 212,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "hut",
+            "objekt": "imkerhut",
+            "layer": 2.4,
+            "at": {
+              "x": 212,
+              "y": 149.3,
+              "s": 0.4
+            }
+          },
+          {
+            "id": "bieneA",
+            "objekt": "biene",
+            "layer": 1.9,
+            "start": {
+              "x": 82,
+              "y": 160,
+              "s": 0.4,
+              "r": -40
+            },
+            "end": {
+              "x": 118,
+              "y": 122,
+              "s": 0.4,
+              "r": -40
+            }
+          },
+          {
+            "id": "bieneB",
+            "objekt": "biene",
+            "flip": true,
+            "layer": 1.9,
+            "start": {
+              "x": 122,
+              "y": 112,
+              "s": 0.4,
+              "r": -30
+            },
+            "end": {
+              "x": 90,
+              "y": 156,
+              "s": 0.4,
+              "r": -30
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 128,
+            "text": {
+              "4-5": "Der Imker kümmert sich um die Bienen. Er trägt einen Hut mit Schleier. Der Rauch macht die Bienen ruhig. {kind.name} darf mit Schleier zuschauen!",
+              "6-8": "Zu Besuch kommt der Imker. Er trägt einen Hut mit Schleier und bläst ein bisschen Rauch aus dem Smoker in den Stock. Der Rauch macht die Bienen ruhig. Dann nimmt er eine volle Honigwabe heraus. In der Schleuder dreht sich die Wabe so schnell, dass der Honig herausspritzt und in Gläser läuft. Die Waben bleiben ganz, die Bienen können sie wieder füllen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Imker pflegen die Bienenvölker. Sie ernten nur einen Teil des Honigs und lassen den Bienen genug für den Winter."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Der Winter im Stock",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "b9",
+        "hintergrund": "Winterwiese (bg_sommerwiese winter), Stock mit Schnee, Blick in den Stock",
+        "animation": "Es schneit (Flocken fallen nach unten); in der Wintertraube zittern die Bienen leicht.",
+        "ton": "sanfte Glocken, Wind",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_sommerwiese",
+            "p": {
+              "winter": 1
+            },
+            "layer": 0
+          },
+          {
+            "id": "stock",
+            "objekt": "bienenstock",
+            "p": {
+              "schnee": 1
+            },
+            "layer": 1.3,
+            "at": {
+              "x": 74,
+              "y": 176,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "traube",
+            "objekt": "wintertraube",
+            "layer": 1.6,
+            "at": {
+              "x": 226,
+              "y": 122,
+              "s": 1.22
+            }
+          },
+          {
+            "id": "schnee",
+            "objekt": "schnee",
+            "layer": 3,
+            "start": {
+              "x": 0,
+              "y": -12,
+              "s": 1
+            },
+            "end": {
+              "x": 0,
+              "y": 8,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "wow"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 140,
+              "y": 206,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Es schneit! Draußen gibt es keine Blumen. Die Bienen bleiben im Stock und sitzen ganz eng. In der Mitte ist die Königin. Im Frühling fliegen alle wieder aus.",
+              "6-8": "Im Winter ist die Wiese weiß, und es gibt keinen Nektar. Die Bienen bleiben im Stock und sitzen in einer dichten Kugel, der Wintertraube, um ihre Königin. Sie zittern mit den Flugmuskeln und machen sich so warm. Die Bienen außen und innen wechseln sich ab. Vom Honig bekommen sie Kraft. Drohnen gibt es im Winter nicht mehr. Wenn die ersten Blumen blühen, fliegen die Bienen wieder aus."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Bienen halten keinen Winterschlaf. Sie wärmen sich in der Wintertraube gegenseitig und leben vom Honig."
+          }
+        ]
+      }
+    }
+  ]
+}

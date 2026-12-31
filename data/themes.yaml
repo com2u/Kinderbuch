@@ -1,0 +1,45 @@
+# Themenkatalog (maschinenlesbar). Ausführlich: docs/02_Themenkatalog.md
+- id: weltreise
+  titel: Weltreise
+  icon: "🌍"
+  unterthemen:
+    - { id: weltreise.deutschland, titel: Deutschland }
+    - { id: weltreise.europa, titel: Europa }
+    - { id: weltreise.asien, titel: Asien }
+    - { id: weltreise.afrika, titel: Afrika }
+    - { id: weltreise.nordamerika, titel: Nordamerika }
+    - { id: weltreise.suedamerika, titel: Südamerika }
+    - { id: weltreise.ozeanien, titel: Ozeanien }
+    - { id: weltreise.polar, titel: Arktis & Antarktis }
+- id: freunde
+  titel: Freunde & Freundschaft
+  icon: "🤝"
+- id: abenteuer
+  titel: Abenteuer
+  icon: "🏴‍☠️"
+  unterthemen:
+    - { id: abenteuer.piraten, titel: Piraten-Schatzsuche }
+    - { id: abenteuer.weltraum, titel: Reise zum Mond }
+    - { id: abenteuer.unterwasser, titel: Unterwasserwelt }
+    - { id: abenteuer.dschungel, titel: Dschungel-Expedition }
+    - { id: abenteuer.dinos, titel: Zeitreise zu den Dinos }
+    - { id: abenteuer.ritter, titel: Ritterburg }
+    - { id: abenteuer.zauberwald, titel: Zauberwald }
+- id: alltag
+  titel: Alltag & Meilensteine
+  icon: "🎒"
+- id: natur
+  titel: Natur, Tiere & Jahreszeiten
+  icon: "🌳"
+- id: berufe
+  titel: Fahrzeuge & Berufe
+  icon: "🚒"
+- id: feste
+  titel: Feste & Jahreskreis
+  icon: "🎂"
+- id: gefuehle
+  titel: Gefühle & Mut
+  icon: "💛"
+- id: gutenacht
+  titel: Gute Nacht & Fantasie
+  icon: "🌙"

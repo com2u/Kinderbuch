@@ -1,0 +1,1436 @@
+{
+  "schema_version": 1,
+  "id": "urlaub",
+  "titel": "Wir fahren in den Urlaub!",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Vor der Reise (Vorfreude), als Andenken danach",
+    "alter": "3–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "eltern: Mama, Papa oder beide (Avatar)",
+      "geschwister: optional, 0–1 (Avatar)",
+      "haustier: optional, Standard Hund",
+      "kuscheltier: kommt in den Koffer"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen",
+      "{urlaub.ziel} (ans Meer / in die Berge / in die große Stadt), {urlaub.ort} (Name ohne Artikel, z. B. „Italien“)",
+      "{urlaub.fahrzeug}, {urlaub.laut}, {urlaub.sache}, {urlaub.draussen}",
+      "{urlaub.ankunft}, {urlaub.tag}, {urlaub.wissen} (je Reiseziel ein ganzer Satz)",
+      "{eltern.wer}, {kuscheltier.name}, {postkarte.an}"
+    ],
+    "platzhalterBild": [
+      "**reiseziel**: meer | berge | stadt → Hintergrund, Aktivität, Postkartenmotiv, Wissensbox",
+      "**verkehrsmittel**: auto | zug | flugzeug → Fahrzeug, Position (Straße/Gleis/Himmel), Landschaft unterwegs",
+      "zielsache: Eimer & Schaufel | Fernglas | Fotoapparat",
+      "Lieblingsfarbe: Auto, Hutband, Fähnchen auf der Sandburg, Briefmarke"
+    ],
+    "refrain": "Sind wir bald da?",
+    "erzaehlform": "Er/Sie-Form im Präsens; Refrain als Sprechblase des Kindes unterwegs; Schluss mit Umkehrung „Wann fahren wir wieder in den Urlaub?“",
+    "musik": "Fröhliches Reiselied (vorproduziert), Fahrgeräusch je Verkehrsmittel; Seite 8 ruhige Version"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Titel",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u1",
+        "hintergrund": "Landschaft am Tag (bg_land)",
+        "animation": "Das Fahrzeug fährt (bzw. fliegt) ins Bild, die Familie wartet schon.",
+        "ton": "Musik-Intro, Hupe / Zugpfeife / Triebwerk",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "p": {
+              "weg": "$verkehr"
+            },
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 0.5,
+            "at": {
+              "x": 262,
+              "y": 36
+            }
+          },
+          {
+            "id": "auto",
+            "objekt": "auto",
+            "cond": "verkehrsmittel:auto",
+            "layer": 1,
+            "start": {
+              "x": -60,
+              "y": 186,
+              "s": 1.3
+            },
+            "end": {
+              "x": 212,
+              "y": 186,
+              "s": 1.3
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          },
+          {
+            "id": "zug",
+            "objekt": "zug",
+            "cond": "verkehrsmittel:zug",
+            "layer": 1,
+            "start": {
+              "x": -90,
+              "y": 179,
+              "s": 1.4
+            },
+            "end": {
+              "x": 200,
+              "y": 179,
+              "s": 1.4
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          },
+          {
+            "id": "flugzeug",
+            "objekt": "flugzeug",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 1,
+            "start": {
+              "x": -60,
+              "y": 100,
+              "s": 1.1
+            },
+            "end": {
+              "x": 214,
+              "y": 104,
+              "s": 1.3,
+              "r": -6
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "wave"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "at": {
+              "x": 52,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "down"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "at": {
+              "x": 84,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 118,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "geschwister",
+            "objekt": "geschwister",
+            "p": {
+              "arms": "wave"
+            },
+            "cond": "geschwister",
+            "layer": 2.1,
+            "at": {
+              "x": 146,
+              "y": 204,
+              "s": 0.38
+            },
+            "slot": "Avatar · geschwister"
+          },
+          {
+            "id": "koffer",
+            "objekt": "koffer",
+            "layer": 2.2,
+            "at": {
+              "x": 20,
+              "y": 204,
+              "s": 0.6
+            }
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2.2,
+            "at": {
+              "x": 166,
+              "y": 205,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "titel",
+            "x": 22,
+            "y": 18,
+            "w": 253,
+            "text": "Wir fahren in den Urlaub!"
+          },
+          {
+            "typ": "untertitel",
+            "x": 58,
+            "y": 48,
+            "w": 181,
+            "text": "{kind.name_gen} großes Ferienabenteuer"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Koffer packen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u2",
+        "hintergrund": "Kinderzimmer (bg_zimmer)",
+        "animation": "Sonnenhut, Ziel-Sache und Kuscheltier fliegen nacheinander in den offenen Koffer.",
+        "ton": "„Plopp“ pro Gegenstand",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_zimmer",
+            "layer": 0
+          },
+          {
+            "id": "fenster",
+            "objekt": "fenster",
+            "layer": 1,
+            "at": {
+              "x": 250,
+              "y": 118,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "fensterkreuz",
+            "objekt": "fensterkreuz",
+            "layer": 1.2,
+            "at": {
+              "x": 250,
+              "y": 118,
+              "s": 0.95
+            }
+          },
+          {
+            "id": "koffer",
+            "objekt": "koffer",
+            "layer": 2,
+            "at": {
+              "x": 160,
+              "y": 202,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "sonnenhut",
+            "objekt": "sonnenhut",
+            "layer": 2.1,
+            "start": {
+              "x": 108,
+              "y": 112,
+              "s": 1.3,
+              "r": -20
+            },
+            "end": {
+              "x": 146,
+              "y": 166,
+              "s": 1.1,
+              "r": -8
+            },
+            "slot": "Farbe · Hutband ({farbe})"
+          },
+          {
+            "id": "zielsache",
+            "objekt": "zielsache",
+            "layer": 2.1,
+            "start": {
+              "x": 70,
+              "y": 150,
+              "s": 1.4
+            },
+            "end": {
+              "x": 166,
+              "y": 168,
+              "s": 1.1
+            },
+            "slot": "Bild · zielsache.{reiseziel}"
+          },
+          {
+            "id": "kuscheltier",
+            "objekt": "kuscheltier",
+            "layer": 2.2,
+            "start": {
+              "x": 210,
+              "y": 134,
+              "s": 1,
+              "r": 15
+            },
+            "end": {
+              "x": 182,
+              "y": 168,
+              "s": 0.8,
+              "r": -10
+            },
+            "slot": "Bild · kuscheltier.{kuscheltier}"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2.5,
+            "at": {
+              "x": 84,
+              "y": 203,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2.5,
+            "at": {
+              "x": 238,
+              "y": 205,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Morgen geht es in den Urlaub! {kind.name} packt {kind.seinen_ihren} Koffer: einen Sonnenhut, {urlaub.sache} und natürlich {kuscheltier.name}.",
+              "6-8": "Morgen geht es {urlaub.ziel}! {kind.name} packt {kind.seinen_ihren} Koffer ganz allein: einen Sonnenhut, {urlaub.sache} und natürlich {kuscheltier.name}. Ohne {kuscheltier.name} fährt {kind.er_sie} nirgendwohin."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 10,
+            "y": 76,
+            "w": 78,
+            "h": 20,
+            "tail": [
+              84,
+              124
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "{kuscheltier.name} kommt auch mit!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Es geht los!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u3",
+        "hintergrund": "Landschaft am Tag (bg_land)",
+        "animation": "Auto oder Zug fahren nach rechts, das Flugzeug hebt ab und steigt in den Himmel.",
+        "ton": "Fahrgeräusch je Verkehrsmittel",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "p": {
+              "weg": "$verkehr"
+            },
+            "layer": 0
+          },
+          {
+            "id": "sonne",
+            "objekt": "sonne",
+            "layer": 0.5,
+            "at": {
+              "x": 262,
+              "y": 36
+            }
+          },
+          {
+            "id": "wolke",
+            "objekt": "wolke",
+            "layer": 0.5,
+            "start": {
+              "x": 120,
+              "y": 70,
+              "s": 0.8
+            },
+            "end": {
+              "x": 100,
+              "y": 70,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "auto",
+            "objekt": "auto",
+            "cond": "verkehrsmittel:auto",
+            "layer": 1,
+            "start": {
+              "x": 40,
+              "y": 186,
+              "s": 1.3
+            },
+            "end": {
+              "x": 240,
+              "y": 186,
+              "s": 1.3
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          },
+          {
+            "id": "zug",
+            "objekt": "zug",
+            "cond": "verkehrsmittel:zug",
+            "layer": 1,
+            "start": {
+              "x": 30,
+              "y": 179,
+              "s": 1.3
+            },
+            "end": {
+              "x": 250,
+              "y": 179,
+              "s": 1.3
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          },
+          {
+            "id": "flugzeug",
+            "objekt": "flugzeug",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 1,
+            "start": {
+              "x": 60,
+              "y": 170,
+              "s": 0.9,
+              "r": 0
+            },
+            "end": {
+              "x": 236,
+              "y": 66,
+              "s": 1.3,
+              "r": -12
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Endlich geht es los! Die ganze Familie fährt {urlaub.fahrzeug} {urlaub.ziel}. {urlaub.laut}",
+              "6-8": "Ganz früh am Morgen geht es endlich los. {eltern.wer}, {kind.name} und {haustier.name} reisen {urlaub.fahrzeug} {urlaub.ziel}. {urlaub.laut} Nach fünf Minuten fragt {kind.name} zum ersten Mal …"
+            }
+          },
+          {
+            "typ": "blase",
+            "cond": "verkehrsmittel!flugzeug",
+            "x": 166,
+            "y": 112,
+            "w": 72,
+            "h": 16,
+            "tail": [
+              232,
+              150
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind (Refrain)",
+            "text": "Sind wir bald da?"
+          },
+          {
+            "typ": "blase",
+            "cond": "verkehrsmittel:flugzeug",
+            "x": 150,
+            "y": 96,
+            "w": 72,
+            "h": 16,
+            "tail": [
+              226,
+              72
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind (Refrain)",
+            "text": "Sind wir bald da?"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Unterwegs",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u4",
+        "hintergrund": "Auto/Zug: Landschaft (bg_land); Flugzeug: über den Wolken (bg_himmel)",
+        "animation": "Parallaxe: Das Fahrzeug bleibt in der Mitte. Ferne Dinge (Windräder) ziehen langsam vorbei, mittlere (Kuh) schneller, nahe (Baum) sehr schnell. Beim Flugzeug ziehen Wolken und Vögel vorbei.",
+        "ton": "gleichmäßiges Fahrgeräusch, Kinderlachen",
+        "interaktion": "Suchen & Antippen: „Ich sehe was, was du nicht siehst“ – finde 3 Windräder (Auto/Zug) bzw. 3 Vögel (Flugzeug)",
+        "objekte": [
+          {
+            "id": "hintergrund_land",
+            "objekt": "bg_land",
+            "p": {
+              "weg": "$verkehr"
+            },
+            "cond": "verkehrsmittel!flugzeug",
+            "layer": 0
+          },
+          {
+            "id": "windrad1",
+            "objekt": "windrad",
+            "cond": "verkehrsmittel!flugzeug",
+            "layer": 0.8,
+            "start": {
+              "x": 250,
+              "y": 142,
+              "s": 1
+            },
+            "end": {
+              "x": 214,
+              "y": 142,
+              "s": 1
+            }
+          },
+          {
+            "id": "windrad2",
+            "objekt": "windrad",
+            "cond": "verkehrsmittel!flugzeug",
+            "layer": 0.8,
+            "start": {
+              "x": 290,
+              "y": 136,
+              "s": 0.8
+            },
+            "end": {
+              "x": 254,
+              "y": 136,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "windrad3",
+            "objekt": "windrad",
+            "cond": "verkehrsmittel!flugzeug",
+            "layer": 0.8,
+            "start": {
+              "x": 330,
+              "y": 140,
+              "s": 0.9
+            },
+            "end": {
+              "x": 294,
+              "y": 140,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kuh",
+            "objekt": "kuh",
+            "cond": "verkehrsmittel!flugzeug",
+            "layer": 1,
+            "start": {
+              "x": 270,
+              "y": 166,
+              "s": 1.2
+            },
+            "end": {
+              "x": 80,
+              "y": 166,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "auto",
+            "objekt": "auto",
+            "cond": "verkehrsmittel:auto",
+            "layer": 2,
+            "at": {
+              "x": 150,
+              "y": 188,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "zug",
+            "objekt": "zug",
+            "cond": "verkehrsmittel:zug",
+            "layer": 2,
+            "at": {
+              "x": 160,
+              "y": 179,
+              "s": 1.4
+            }
+          },
+          {
+            "id": "baum",
+            "objekt": "baum",
+            "cond": "verkehrsmittel!flugzeug",
+            "layer": 3,
+            "start": {
+              "x": 340,
+              "y": 206,
+              "s": 1.6
+            },
+            "end": {
+              "x": -50,
+              "y": 206,
+              "s": 1.6
+            }
+          },
+          {
+            "id": "hintergrund_himmel",
+            "objekt": "bg_himmel",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 0
+          },
+          {
+            "id": "wolke1",
+            "objekt": "wolke",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 0.6,
+            "start": {
+              "x": 250,
+              "y": 70,
+              "s": 0.7
+            },
+            "end": {
+              "x": 200,
+              "y": 70,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "wolke2",
+            "objekt": "wolke",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 2.5,
+            "start": {
+              "x": 340,
+              "y": 150,
+              "s": 1.3
+            },
+            "end": {
+              "x": -40,
+              "y": 150,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "vogel1",
+            "objekt": "moewen",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 0.7,
+            "start": {
+              "x": 230,
+              "y": 60,
+              "s": 0.8
+            },
+            "end": {
+              "x": 140,
+              "y": 60,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "vogel2",
+            "objekt": "moewen",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 0.7,
+            "start": {
+              "x": 262,
+              "y": 80,
+              "s": 0.8
+            },
+            "end": {
+              "x": 172,
+              "y": 80,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "vogel3",
+            "objekt": "moewen",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 0.7,
+            "start": {
+              "x": 300,
+              "y": 56,
+              "s": 0.8
+            },
+            "end": {
+              "x": 210,
+              "y": 56,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "flugzeug",
+            "objekt": "flugzeug",
+            "cond": "verkehrsmittel:flugzeug",
+            "layer": 2,
+            "at": {
+              "x": 150,
+              "y": 110,
+              "s": 1.5
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Unterwegs spielen sie: Ich sehe was, was du nicht siehst! Draußen sausen {urlaub.draussen} vorbei.",
+              "6-8": "Die Fahrt ist lang. Darum spielen sie: Ich sehe was, was du nicht siehst! Draußen sausen {urlaub.draussen} vorbei. Wer zuerst drei findet, hat gewonnen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "cond": "verkehrsmittel!flugzeug",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Ein Windrad macht aus Wind elektrischen Strom."
+          },
+          {
+            "typ": "wissen",
+            "cond": "verkehrsmittel:flugzeug",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "Flugzeuge fliegen so hoch, dass sie oft über den Wolken sind. Dort scheint fast immer die Sonne."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Wir sind da!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u5",
+        "hintergrund": "je Reiseziel: Meer (bg_kueste + Boot), Berge (bg_alpen), Stadt (bg_platz)",
+        "animation": "Die Familie läuft von links ins Bild.",
+        "ton": "je Ziel: Meeresrauschen / Kuhglocken / Stadtgeräusche",
+        "objekte": [
+          {
+            "id": "bg_meer",
+            "objekt": "bg_kueste",
+            "cond": "reiseziel:meer",
+            "layer": 0
+          },
+          {
+            "id": "boot",
+            "objekt": "boot",
+            "cond": "reiseziel:meer",
+            "layer": 1,
+            "start": {
+              "x": 70,
+              "y": 124,
+              "s": 0.8
+            },
+            "end": {
+              "x": 96,
+              "y": 124,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "moewen",
+            "objekt": "moewen",
+            "cond": "reiseziel:meer",
+            "layer": 1,
+            "at": {
+              "x": 180,
+              "y": 56
+            }
+          },
+          {
+            "id": "bg_berge",
+            "objekt": "bg_alpen",
+            "cond": "reiseziel:berge",
+            "layer": 0
+          },
+          {
+            "id": "bg_stadt",
+            "objekt": "bg_platz",
+            "cond": "reiseziel:stadt",
+            "layer": 0
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "wave"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "start": {
+              "x": -60,
+              "y": 200,
+              "s": 0.62
+            },
+            "end": {
+              "x": 62,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "down"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "start": {
+              "x": -90,
+              "y": 200,
+              "s": 0.62
+            },
+            "end": {
+              "x": 30,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2.1,
+            "start": {
+              "x": -20,
+              "y": 202,
+              "s": 0.44
+            },
+            "end": {
+              "x": 118,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "geschwister",
+            "objekt": "geschwister",
+            "p": {
+              "arms": "up"
+            },
+            "cond": "geschwister",
+            "layer": 2.1,
+            "start": {
+              "x": -40,
+              "y": 204,
+              "s": 0.38
+            },
+            "end": {
+              "x": 150,
+              "y": 204,
+              "s": 0.38
+            },
+            "slot": "Avatar · geschwister"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2.2,
+            "start": {
+              "x": -70,
+              "y": 205,
+              "s": 0.9
+            },
+            "end": {
+              "x": 184,
+              "y": 205,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Endlich sind sie da! {urlaub.ankunft}",
+              "6-8": "Nach einer langen Reise sind sie endlich da. {urlaub.ankunft} {kind.name} vergisst sofort, wie lange die Fahrt gedauert hat."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 86,
+            "y": 76,
+            "w": 58,
+            "h": 15,
+            "tail": [
+              118,
+              118
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Wir sind da!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Der erste Urlaubstag",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u6",
+        "hintergrund": "je Reiseziel wie Seite 5",
+        "animation": "Meer: Die Sandburg wächst. Berge: Aus dem Schornstein der Hütte steigt Rauch. Stadt: Das Eis erscheint in der Hand des Kindes.",
+        "ton": "je Ziel",
+        "objekte": [
+          {
+            "id": "bg_meer",
+            "objekt": "bg_kueste",
+            "cond": "reiseziel:meer",
+            "layer": 0
+          },
+          {
+            "id": "boot",
+            "objekt": "boot",
+            "cond": "reiseziel:meer",
+            "layer": 1,
+            "start": {
+              "x": 70,
+              "y": 124,
+              "s": 0.8
+            },
+            "end": {
+              "x": 96,
+              "y": 124,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "moewen",
+            "objekt": "moewen",
+            "cond": "reiseziel:meer",
+            "layer": 1,
+            "at": {
+              "x": 180,
+              "y": 56
+            }
+          },
+          {
+            "id": "bg_berge",
+            "objekt": "bg_alpen",
+            "cond": "reiseziel:berge",
+            "layer": 0
+          },
+          {
+            "id": "bg_stadt",
+            "objekt": "bg_platz",
+            "cond": "reiseziel:stadt",
+            "layer": 0
+          },
+          {
+            "id": "sandburg",
+            "objekt": "sandburg",
+            "cond": "reiseziel:meer",
+            "layer": 2.3,
+            "start": {
+              "x": 206,
+              "y": 198,
+              "s": 0.3,
+              "o": 0
+            },
+            "end": {
+              "x": 206,
+              "y": 198,
+              "s": 1.7,
+              "o": 1
+            },
+            "slot": "Bild · aktivität.meer"
+          },
+          {
+            "id": "huette",
+            "objekt": "huette",
+            "cond": "reiseziel:berge",
+            "layer": 1,
+            "at": {
+              "x": 228,
+              "y": 150,
+              "s": 1.3
+            },
+            "slot": "Bild · aktivität.berge"
+          },
+          {
+            "id": "rauch",
+            "objekt": "rauch",
+            "cond": "reiseziel:berge",
+            "layer": 1.1,
+            "at": {
+              "x": 247,
+              "y": 89,
+              "s": 1
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "mama",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "mama",
+              "arms": "down",
+              "expr": "happy"
+            },
+            "cond": "mama",
+            "layer": 2,
+            "at": {
+              "x": 62,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · mama"
+          },
+          {
+            "id": "papa",
+            "objekt": "elternteil",
+            "p": {
+              "rolle": "papa",
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "cond": "papa",
+            "layer": 2,
+            "at": {
+              "x": 30,
+              "y": 200,
+              "s": 0.62
+            },
+            "slot": "Avatar · papa"
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 130,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "eis",
+            "objekt": "eis",
+            "cond": "reiseziel:stadt",
+            "layer": 2.2,
+            "start": {
+              "x": 149,
+              "y": 146,
+              "s": 0.2,
+              "o": 0
+            },
+            "end": {
+              "x": 149,
+              "y": 146,
+              "s": 1.2,
+              "o": 1
+            },
+            "slot": "Bild · aktivität.stadt"
+          },
+          {
+            "id": "geschwister",
+            "objekt": "geschwister",
+            "p": {
+              "arms": "up"
+            },
+            "cond": "geschwister",
+            "layer": 2.1,
+            "at": {
+              "x": 160,
+              "y": 204,
+              "s": 0.38
+            },
+            "slot": "Avatar · geschwister"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2.2,
+            "at": {
+              "x": 94,
+              "y": 205,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "{urlaub.tag}",
+              "6-8": "{urlaub.tag} Abends sind alle müde, aber {kind.name} grinst von einem Ohr zum anderen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 12,
+            "w": 92,
+            "text": "{urlaub.wissen}"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Die Postkarte",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u7",
+        "hintergrund": "je Reiseziel wie Seite 5",
+        "animation": "Die Postkarte wächst ins Bild und richtet sich gerade (später: fliegt in einen Briefkasten).",
+        "ton": "Stift kratzt, „Klack“ beim Briefkasten",
+        "objekte": [
+          {
+            "id": "bg_meer",
+            "objekt": "bg_kueste",
+            "cond": "reiseziel:meer",
+            "layer": 0
+          },
+          {
+            "id": "boot",
+            "objekt": "boot",
+            "cond": "reiseziel:meer",
+            "layer": 1,
+            "start": {
+              "x": 70,
+              "y": 124,
+              "s": 0.8
+            },
+            "end": {
+              "x": 96,
+              "y": 124,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "moewen",
+            "objekt": "moewen",
+            "cond": "reiseziel:meer",
+            "layer": 1,
+            "at": {
+              "x": 180,
+              "y": 56
+            }
+          },
+          {
+            "id": "bg_berge",
+            "objekt": "bg_alpen",
+            "cond": "reiseziel:berge",
+            "layer": 0
+          },
+          {
+            "id": "bg_stadt",
+            "objekt": "bg_platz",
+            "cond": "reiseziel:stadt",
+            "layer": 0
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 66,
+              "y": 202,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "haustier",
+            "objekt": "haustier",
+            "layer": 2,
+            "at": {
+              "x": 100,
+              "y": 205,
+              "s": 0.9
+            },
+            "slot": "Bild · haustier.{tier}"
+          },
+          {
+            "id": "postkarte",
+            "objekt": "postkarte",
+            "layer": 4,
+            "start": {
+              "x": 190,
+              "y": 124,
+              "s": 0.2,
+              "r": -20,
+              "o": 0
+            },
+            "end": {
+              "x": 190,
+              "y": 112,
+              "s": 1.3,
+              "r": -4,
+              "o": 1
+            },
+            "slot": "Bild · postkarte.{reiseziel}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 124,
+            "text": {
+              "4-5": "{kind.name} malt eine Postkarte für {postkarte.an}. Darauf ist alles, was {kind.er_sie} hier erlebt.",
+              "6-8": "Am letzten Tag malt {kind.name} eine Postkarte für {postkarte.an}. Darauf malt {kind.er_sie} alles, was {kind.er_sie} im Urlaub erlebt hat. Den Text darf {eltern.wer} schreiben."
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 10,
+            "y": 80,
+            "w": 84,
+            "h": 20,
+            "tail": [
+              70,
+              120
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Viele Grüße aus {urlaub.ort}!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Heimfahrt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "u8",
+        "hintergrund": "Landschaft bei Nacht (bg_land, Nachtfarben), Sterne, Mond",
+        "animation": "Das Fahrzeug fährt (fliegt) von rechts nach links nach Hause (gespiegelt).",
+        "ton": "ruhige Version des Reiselieds",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_land",
+            "p": {
+              "nacht": true,
+              "weg": "$verkehr"
+            },
+            "layer": 0
+          },
+          {
+            "id": "sterne",
+            "objekt": "sterne",
+            "layer": 0.5
+          },
+          {
+            "id": "mond",
+            "objekt": "mond",
+            "layer": 0.6,
+            "at": {
+              "x": 250,
+              "y": 40,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "auto",
+            "objekt": "auto",
+            "cond": "verkehrsmittel:auto",
+            "flip": true,
+            "layer": 1,
+            "start": {
+              "x": 330,
+              "y": 186,
+              "s": 1.3
+            },
+            "end": {
+              "x": 110,
+              "y": 186,
+              "s": 1.3
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          },
+          {
+            "id": "zug",
+            "objekt": "zug",
+            "cond": "verkehrsmittel:zug",
+            "flip": true,
+            "layer": 1,
+            "start": {
+              "x": 360,
+              "y": 179,
+              "s": 1.3
+            },
+            "end": {
+              "x": 120,
+              "y": 179,
+              "s": 1.3
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          },
+          {
+            "id": "flugzeug",
+            "objekt": "flugzeug",
+            "cond": "verkehrsmittel:flugzeug",
+            "flip": true,
+            "layer": 1,
+            "start": {
+              "x": 330,
+              "y": 80,
+              "s": 1.2
+            },
+            "end": {
+              "x": 110,
+              "y": 70,
+              "s": 1.2
+            },
+            "slot": "Bild · fahrzeug.{verkehrsmittel}"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 160,
+            "text": {
+              "4-5": "Auf der Heimfahrt schläft {kind.name} ein und träumt vom Urlaub. Zu Hause reibt {kind.er_sie} sich die Augen und fragt …",
+              "6-8": "Auf der Heimfahrt ist es ganz still. {kind.name} schläft ein, {kuscheltier.name} im Arm, und träumt von {urlaub.ort}. Als {kind.er_sie} zu Hause aufwacht, reibt {kind.er_sie} sich die Augen und fragt …"
+            }
+          },
+          {
+            "typ": "blase",
+            "cond": "verkehrsmittel!flugzeug",
+            "x": 150,
+            "y": 104,
+            "w": 100,
+            "h": 20,
+            "tail": [
+              124,
+              150
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Wann fahren wir wieder in den Urlaub?"
+          },
+          {
+            "typ": "blase",
+            "cond": "verkehrsmittel:flugzeug",
+            "x": 150,
+            "y": 112,
+            "w": 100,
+            "h": 20,
+            "tail": [
+              120,
+              78
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Wann fahren wir wieder in den Urlaub?"
+          }
+        ]
+      }
+    }
+  ]
+}

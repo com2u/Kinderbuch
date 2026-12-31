@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "id": "regen",
+  "titel": "Regen, Pfützen und ein Regenbogen",
+  "genre": "alltag",
+  "steckbrief": {
+    "anlass": "Schlechtes Wetter, Freude an der Natur",
+    "alter": "3–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "kein weiteres Personal; Tiere des Parks (Schnecke, Frosch, Schmetterling)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen"
+    ],
+    "platzhalterBild": [
+      "Lieblingsfarbe: Regenschirm und Gummistiefel"
+    ],
+    "refrain": "Plitsch, platsch!",
+    "erzaehlform": "Er/Sie-Form im Präsens; Lautmalerei; Schluss mit Regenbogen",
+    "musik": "Tröpfelnde Klaviertöne, am Ende heller Glockenklang"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Graue Wolken",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "r1",
+        "hintergrund": "Park (bg_park), Himmel wird grau",
+        "animation": "Eine dunkle Wolke zieht von rechts herein, das Bild wird grauer.",
+        "ton": "Leiser Donner in der Ferne",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "regenwolke",
+            "objekt": "regenwolke",
+            "layer": 3,
+            "start": {
+              "x": 330,
+              "y": 48,
+              "s": 1
+            },
+            "end": {
+              "x": 210,
+              "y": 48,
+              "s": 1
+            }
+          },
+          {
+            "id": "schleier",
+            "objekt": "grauschleier",
+            "layer": 4,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 90,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Oh! Eine dicke graue Wolke zieht heran. Der erste Tropfen fällt auf {kind.name_gen} Nase.",
+              "6-8": "Eben noch hat die Sonne geschienen. Jetzt schiebt sich eine dicke graue Wolke über den Park. Der erste Tropfen landet genau auf {kind.name_gen} Nase."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Es regnet!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "r2",
+        "hintergrund": "Park (bg_park) im Regen",
+        "animation": "Der Regen setzt ein, das Kind spannt den Schirm auf.",
+        "ton": "Prasselnder Regen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "schleier",
+            "objekt": "grauschleier",
+            "layer": 1
+          },
+          {
+            "id": "regenwolke",
+            "objekt": "regenwolke",
+            "layer": 3,
+            "at": {
+              "x": 210,
+              "y": 48,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 110,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "schirm",
+            "objekt": "schirm",
+            "layer": 2.2,
+            "start": {
+              "x": 110,
+              "y": 140,
+              "s": 0.9,
+              "o": 0
+            },
+            "end": {
+              "x": 110,
+              "y": 140,
+              "s": 0.9,
+              "o": 1
+            },
+            "slot": "Farbe · Regenschirm ({farbe})"
+          },
+          {
+            "id": "regen",
+            "objekt": "regen",
+            "layer": 4,
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "Plitsch, platsch! Jetzt regnet es richtig. Zum Glück hat {kind.name} einen Schirm dabei.",
+              "6-8": "Plitsch, platsch! Der Regen prasselt auf die Wiese. Zum Glück hat {kind.name} den Schirm mitgenommen – und die Gummistiefel stehen auch schon bereit."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "Die große Pfütze",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "r3",
+        "hintergrund": "Park (bg_park), Regen lässt nach, große Pfütze",
+        "animation": "Das Kind hüpft in die Pfütze, das Wasser spritzt.",
+        "ton": "Platsch!",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "schleier",
+            "objekt": "grauschleier",
+            "layer": 1
+          },
+          {
+            "id": "pfuetze",
+            "objekt": "pfuetze",
+            "layer": 1.5,
+            "at": {
+              "x": 80,
+              "y": 205,
+              "s": 2.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 170,
+              "y": 203,
+              "s": 0.46
+            },
+            "end": {
+              "x": 84,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "stiefel",
+            "objekt": "gummistiefel",
+            "layer": 2.2,
+            "at": {
+              "x": 240,
+              "y": 204,
+              "s": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Eine riesige Pfütze! {kind.name} nimmt Anlauf und hüpft hinein. Platsch!",
+              "6-8": "Mitten auf dem Weg glitzert eine riesige Pfütze. {kind.name} nimmt Anlauf, springt mit beiden Beinen hinein – und das Wasser spritzt nach allen Seiten!"
+            }
+          },
+          {
+            "typ": "blase",
+            "x": 150,
+            "y": 70,
+            "w": 60,
+            "h": 16,
+            "tail": [
+              92,
+              130
+            ],
+            "zeigen": "ende",
+            "sprecher": "kind",
+            "text": "Platsch!"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Die Schnecke",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "r4",
+        "hintergrund": "Park (bg_park), Schnecke am Wegrand",
+        "animation": "Die Schnecke kriecht langsam durchs Bild.",
+        "ton": "Sanftes Quietschen, Regenrauschen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "schleier",
+            "objekt": "grauschleier",
+            "layer": 1
+          },
+          {
+            "id": "schnecke",
+            "objekt": "schnecke",
+            "layer": 2,
+            "start": {
+              "x": 40,
+              "y": 200,
+              "s": 1.3
+            },
+            "end": {
+              "x": 130,
+              "y": 200,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "wow"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 210,
+              "y": 203,
+              "s": 0.46
+            },
+            "flip": true,
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Eine Schnecke kriecht ganz langsam über den Weg. Sie mag den Regen sehr.",
+              "6-8": "Am Wegrand kriecht eine Schnecke vorbei. Sie hat es gar nicht eilig. Bei Regen kommt sie hervor, denn dann ist es schön feucht."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 192,
+            "y": 62,
+            "w": 96,
+            "text": "Schnecken tragen ihr Haus auf dem Rücken. Es wächst mit und ist so etwas wie ihr Panzer."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Der Frosch",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "r5",
+        "hintergrund": "Park (bg_park), Frosch hüpft zur Pfütze",
+        "animation": "Der Frosch hüpft von rechts in die Pfütze.",
+        "ton": "Quak, plopp",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "pfuetze",
+            "objekt": "pfuetze",
+            "layer": 1.5,
+            "at": {
+              "x": 100,
+              "y": 206,
+              "s": 1.8
+            }
+          },
+          {
+            "id": "frosch",
+            "objekt": "frosch",
+            "layer": 2,
+            "start": {
+              "x": 240,
+              "y": 200,
+              "s": 1.3
+            },
+            "end": {
+              "x": 150,
+              "y": 200,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.1,
+            "at": {
+              "x": 40,
+              "y": 203,
+              "s": 0.44
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Quak! Ein Frosch hüpft heran. Er liebt Pfützen genauso wie {kind.name}.",
+              "6-8": "Quak! Von rechts hüpft ein kleiner grüner Frosch heran und springt mit einem Plopp in die Pfütze. Er liebt Regen genauso sehr wie {kind.name}."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 192,
+            "y": 62,
+            "w": 96,
+            "text": "Frösche atmen auch über ihre Haut. Darum muss sie immer ein bisschen feucht bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Die Sonne kommt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "r6",
+        "hintergrund": "Park (bg_park), Wolken ziehen ab",
+        "animation": "Die Wolke zieht ab, die Sonne kommt hervor.",
+        "ton": "Letzte Tropfen, Vogelgezwitscher",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "schleier",
+            "objekt": "grauschleier",
+            "layer": 1,
+            "start": {
+              "o": 1
+            },
+            "end": {
+              "o": 0
+            }
+          },
+          {
+            "id": "regenwolke",
+            "objekt": "regenwolke",
+            "layer": 3,
+            "start": {
+              "x": 130,
+              "y": 48,
+              "s": 1
+            },
+            "end": {
+              "x": -120,
+              "y": 48,
+              "s": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 120,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Der Regen hört auf. Die Wolke zieht weiter, und die Sonne kommt hervor.",
+              "6-8": "Allmählich werden die Tropfen weniger. Die Wolke zieht weiter, und die Sonne schaut wieder hervor. Alles glitzert und funkelt."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Ein Regenbogen!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "r7",
+        "hintergrund": "Park (bg_park) mit Regenbogen",
+        "animation": "Der Regenbogen erscheint langsam, ein Schmetterling flattert vorbei.",
+        "ton": "Glockenklang",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_park",
+            "layer": 0
+          },
+          {
+            "id": "regenbogen",
+            "objekt": "regenbogen",
+            "layer": 1,
+            "start": {
+              "x": 148,
+              "y": 190,
+              "s": 1.1,
+              "o": 0
+            },
+            "end": {
+              "x": 148,
+              "y": 190,
+              "s": 1.1,
+              "o": 1
+            }
+          },
+          {
+            "id": "schmetterling",
+            "objekt": "schmetterling",
+            "layer": 3,
+            "start": {
+              "x": 240,
+              "y": 120,
+              "s": 0.8
+            },
+            "end": {
+              "x": 170,
+              "y": 100,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 110,
+              "y": 203,
+              "s": 0.46
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "Und da! Ein Regenbogen in allen Farben. Was für ein schöner Tag!",
+              "6-8": "Und plötzlich leuchtet über dem Park ein Regenbogen in allen Farben. {kind.name} staunt. Ohne Regen hätte es ihn nie gegeben – das war also ein richtig guter Regentag."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 62,
+            "w": 92,
+            "text": "Ein Regenbogen entsteht, wenn Sonnenlicht in Regentropfen in seine Farben zerlegt wird."
+          }
+        ]
+      }
+    }
+  ]
+}

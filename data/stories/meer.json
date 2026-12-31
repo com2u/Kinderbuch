@@ -1,0 +1,1293 @@
+{
+  "schema_version": 1,
+  "id": "meer",
+  "titel": "Eine Reise ins Meer",
+  "genre": "reisen",
+  "steckbrief": {
+    "anlass": "Lernen: Meer, Wind, Tiere, Umwelt",
+    "alter": "4–8 Jahre (Textstufen 4–5 und 6–8)",
+    "format": "A4 quer (297 × 210 mm)",
+    "stufen": [
+      "4-5",
+      "6-8"
+    ],
+    "modi": [
+      "wizard",
+      "live"
+    ],
+    "besetzung": [
+      "kind: Pflicht (Avatar B/A)",
+      "eltern: optional, an Bord (Avatar)"
+    ],
+    "platzhalterText": [
+      "{kind.name}, {kind.spitzname} + Pronomenformen",
+      "{eltern.wer}"
+    ],
+    "platzhalterBild": [
+      "Lieblingsfarbe: Schirm bleibt unbenutzt; Kleidung nach Avatar"
+    ],
+    "refrain": "Das Meer gehört allen.",
+    "erzaehlform": "Er/Sie-Form im Präsens; jede Seite endet mit einer Kernaussage (Wissenskasten, Stufe 6–8; in Stufe 4–5 steckt sie im Satz)",
+    "musik": "Wellenrauschen, Möwen, Segelmusik; unter Wasser sanfte, tiefe Klänge"
+  },
+  "seiten": [
+    {
+      "nr": 1,
+      "name": "Am Hafen",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e1",
+        "hintergrund": "Hafen (bg_hafen), Segelschiff am Kai",
+        "animation": "Das Segelschiff gleitet an den Kai, das Kind läuft zum Steg.",
+        "ton": "Möwen, Wellen, Schiffsglocke",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_hafen",
+            "layer": 0
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.5,
+            "start": {
+              "x": 150,
+              "y": 160,
+              "s": 0.85
+            },
+            "end": {
+              "x": 214,
+              "y": 160,
+              "s": 0.85
+            }
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 154,
+              "h": 19
+            },
+            "layer": 2.5
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 3,
+            "start": {
+              "x": 40,
+              "y": 194,
+              "s": 0.4
+            },
+            "end": {
+              "x": 76,
+              "y": 194,
+              "s": 0.4
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "{kind.name} steht am Hafen. Ein großes Segelschiff liegt am Steg. Heute geht es aufs Meer!",
+              "6-8": "{kind.name} steht am Hafen. Dort liegt ein großes Segelschiff mit weißen Segeln. Es hat keinen Motor, aber heute fährt es trotzdem los. Wie geht das nur?"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 64,
+            "w": 92,
+            "text": "Früher fuhren alle Schiffe mit Segeln. Der Wind war ihr Motor."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "name": "Der Wind schiebt",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e2",
+        "hintergrund": "Offenes Meer (bg_meer), Segelschiff mit Wind",
+        "animation": "Der Wind weht von links, die Segel blähen sich, das Schiff nimmt Fahrt auf.",
+        "ton": "Pfeifender Wind, Segel knattern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_meer",
+            "layer": 0
+          },
+          {
+            "id": "wind",
+            "objekt": "wind",
+            "layer": 3,
+            "start": {
+              "x": 50,
+              "y": 64,
+              "s": 1,
+              "o": 0
+            },
+            "end": {
+              "x": 96,
+              "y": 64,
+              "s": 1,
+              "o": 1
+            }
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.5,
+            "start": {
+              "x": 130,
+              "y": 156,
+              "s": 1.15
+            },
+            "end": {
+              "x": 176,
+              "y": 154,
+              "s": 1.15
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "start": {
+              "x": 130,
+              "y": 132,
+              "s": 0.26
+            },
+            "end": {
+              "x": 176,
+              "y": 130,
+              "s": 0.26
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 150
+            },
+            "layer": 2.5
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 130,
+            "text": {
+              "4-5": "Husch! Der Wind bläst in die Segel. Sie werden ganz rund. Das Schiff fährt los – ohne Motor!",
+              "6-8": "Husch! Der Wind pustet in die Segel, und sie werden ganz rund und prall. Der Wind schiebt das Schiff vorwärts, ganz leise und ohne Motor. {kind.name} spürt ihn im Gesicht."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Wind kostet nichts und ist sauber. Das Segelschiff nutzt die Kraft der Natur."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "name": "So viel Wasser",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e3",
+        "hintergrund": "Offenes Meer (bg_meer), kleines Schiff, Kuchen-Bild der Erde",
+        "animation": "Das Schiff wird kleiner, der Kuchen der Erde erscheint.",
+        "ton": "Wellen, Weite",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_meer",
+            "layer": 0
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.5,
+            "start": {
+              "x": 100,
+              "y": 150,
+              "s": 0.9
+            },
+            "end": {
+              "x": 70,
+              "y": 134,
+              "s": 0.4
+            }
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 146
+            },
+            "layer": 2.5
+          },
+          {
+            "id": "anteil",
+            "objekt": "meeranteil",
+            "layer": 3,
+            "start": {
+              "x": 236,
+              "y": 50,
+              "s": 0.2,
+              "o": 0
+            },
+            "end": {
+              "x": 236,
+              "y": 56,
+              "s": 1.05,
+              "o": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "So weit {kind.name} schauen kann: nur Wasser! Das Meer ist riesig. Land gibt es viel weniger.",
+              "6-8": "So weit {kind.name} auch schaut, überall ist nur Wasser. Das Meer ist riesig. Fast drei von vier Teilen der Erde sind Meer. Das Land ist nur der kleine grüne Teil – und dort wohnen alle Menschen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 104,
+            "w": 92,
+            "text": "Etwa 7 von 10 Teilen der Erde sind Meer. Darum nennt man sie auch den blauen Planeten."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "name": "Delphine!",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e4",
+        "hintergrund": "Offenes Meer (bg_meer), zwei Delphine springen",
+        "animation": "Zwei Delphine springen im Bogen aus dem Wasser.",
+        "ton": "Platschen, Delphin-Klicken",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_meer",
+            "layer": 0
+          },
+          {
+            "id": "delphin1",
+            "objekt": "delphin",
+            "layer": 1.5,
+            "start": {
+              "x": 40,
+              "y": 150,
+              "s": 1,
+              "r": -40
+            },
+            "end": {
+              "x": 100,
+              "y": 150,
+              "s": 1,
+              "r": 35
+            }
+          },
+          {
+            "id": "delphin2",
+            "objekt": "delphin",
+            "layer": 1.6,
+            "start": {
+              "x": 110,
+              "y": 160,
+              "s": 0.8,
+              "r": -35
+            },
+            "end": {
+              "x": 160,
+              "y": 150,
+              "s": 0.8,
+              "r": 30
+            }
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.4,
+            "at": {
+              "x": 238,
+              "y": 156,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "wow"
+            },
+            "layer": 2,
+            "at": {
+              "x": 228,
+              "y": 136,
+              "s": 0.22
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 150
+            },
+            "layer": 2.5
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 140,
+            "text": {
+              "4-5": "Da! Delphine springen aus dem Wasser! {kind.name} jubelt. Sie atmen Luft, wie wir.",
+              "6-8": "Da, neben dem Schiff! Zwei Delphine springen im hohen Bogen aus dem Wasser. {kind.name} jubelt. Sie spielen im Wind und folgen dem Schiff. Delphine sind schlau und lieben es, miteinander zu spielen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Delphine sind keine Fische. Sie atmen Luft und müssen zum Atmen auftauchen."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "name": "Müll im Meer",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e5",
+        "hintergrund": "Offenes Meer (bg_meer), Müll treibt, Schildkröte",
+        "animation": "Flasche, Tüte und Dose treiben vorbei, die Schildkröte schwimmt auf eine Tüte zu.",
+        "ton": "Leises Plätschern, trauriger Klang",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_meer",
+            "layer": 0
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 140
+            },
+            "layer": 1.2
+          },
+          {
+            "id": "flasche",
+            "objekt": "muell",
+            "p": {
+              "art": "flasche"
+            },
+            "layer": 2,
+            "start": {
+              "x": 100,
+              "y": 160,
+              "s": 1.3
+            },
+            "end": {
+              "x": 112,
+              "y": 162,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "dose",
+            "objekt": "muell",
+            "p": {
+              "art": "dose"
+            },
+            "layer": 2,
+            "start": {
+              "x": 200,
+              "y": 182,
+              "s": 1.2
+            },
+            "end": {
+              "x": 186,
+              "y": 184,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "tuete",
+            "objekt": "muell",
+            "p": {
+              "art": "tuete"
+            },
+            "layer": 2,
+            "start": {
+              "x": 132,
+              "y": 170,
+              "s": 1.3
+            },
+            "end": {
+              "x": 146,
+              "y": 172,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "schildkroete",
+            "objekt": "schildkroete",
+            "layer": 2.1,
+            "start": {
+              "x": 230,
+              "y": 176,
+              "s": 1,
+              "o": 1
+            },
+            "end": {
+              "x": 176,
+              "y": 172,
+              "s": 1,
+              "o": 1
+            },
+            "flip": true
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.5,
+            "at": {
+              "x": 44,
+              "y": 150,
+              "s": 0.7
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "down",
+              "expr": "tired"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 46,
+              "y": 134,
+              "s": 0.2
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Oh nein! Im Wasser schwimmt Müll: eine Flasche, eine Tüte, eine Dose. Die Schildkröte hält die Tüte für eine Qualle.",
+              "6-8": "Oh nein! Im Wasser treiben eine Flasche, eine Dose und eine Plastiktüte. Die Schildkröte schwimmt auf die Tüte zu, denn sie hält sie für eine Qualle, ihr Lieblingsessen. {kind.name} ist ganz traurig."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Müll gehört nicht ins Meer. Plastik verrottet fast nie, und Tiere können daran krank werden."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "name": "Wir räumen auf",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e6",
+        "hintergrund": "Offenes Meer (bg_meer), Kind mit Müllsack an Deck",
+        "animation": "Der Müll fliegt in den Sack, die Schildkröte schwimmt weg.",
+        "ton": "Platsch, Raschelsack, fröhliche Musik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_meer",
+            "layer": 0
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.5,
+            "at": {
+              "x": 170,
+              "y": 158,
+              "s": 1.2
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "up",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "at": {
+              "x": 178,
+              "y": 130,
+              "s": 0.28
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "sack",
+            "objekt": "muellsack",
+            "layer": 2.1,
+            "at": {
+              "x": 206,
+              "y": 132,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "flasche",
+            "objekt": "muell",
+            "p": {
+              "art": "flasche"
+            },
+            "layer": 2.3,
+            "start": {
+              "x": 70,
+              "y": 176,
+              "s": 1.2
+            },
+            "end": {
+              "x": 204,
+              "y": 118,
+              "s": 0.5,
+              "o": 0
+            }
+          },
+          {
+            "id": "dose",
+            "objekt": "muell",
+            "p": {
+              "art": "dose"
+            },
+            "layer": 2.3,
+            "start": {
+              "x": 50,
+              "y": 186,
+              "s": 1.1
+            },
+            "end": {
+              "x": 206,
+              "y": 118,
+              "s": 0.5,
+              "o": 0
+            }
+          },
+          {
+            "id": "schildkroete",
+            "objekt": "schildkroete",
+            "layer": 2.4,
+            "start": {
+              "x": 100,
+              "y": 170,
+              "s": 0.9
+            },
+            "end": {
+              "x": 30,
+              "y": 176,
+              "s": 0.9
+            },
+            "flip": true
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 150
+            },
+            "layer": 2.5
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "{kind.name} fischt den Müll aus dem Wasser und steckt ihn in den Sack. Die Schildkröte ist gerettet!",
+              "6-8": "{kind.name} lässt nicht locker. Mit einem Kescher holt {kind.er_sie} Flasche und Dose aus dem Wasser und steckt sie in den Sack. Die Schildkröte schwimmt erleichtert davon. Wieder ein Stück Meer gerettet!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Jeder kann helfen: Müll in die Tonne, nicht in die Natur. So bleibt das Meer sauber."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "name": "Das U-Boot",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e7",
+        "hintergrund": "Offenes Meer (bg_meer), U-Boot taucht neben dem Schiff",
+        "animation": "Das U-Boot sinkt langsam unter die Wasseroberfläche, Blasen steigen auf.",
+        "ton": "Blubbern, Motorbrummen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_meer",
+            "layer": 0
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.4,
+            "at": {
+              "x": 80,
+              "y": 152,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "uboot",
+            "objekt": "uboot",
+            "layer": 1.6,
+            "start": {
+              "x": 210,
+              "y": 150,
+              "s": 1
+            },
+            "end": {
+              "x": 210,
+              "y": 178,
+              "s": 1
+            }
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 154
+            },
+            "layer": 1.8
+          },
+          {
+            "id": "blasen",
+            "objekt": "blasen",
+            "p": {
+              "n": 6
+            },
+            "layer": 2,
+            "at": {
+              "x": 176,
+              "y": 176,
+              "s": 1
+            },
+            "start": {
+              "o": 0
+            },
+            "end": {
+              "o": 1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2.2,
+            "at": {
+              "x": 92,
+              "y": 132,
+              "s": 0.22
+            },
+            "slot": "Avatar · kind"
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Jetzt geht es unter Wasser! {kind.name} winkt und steigt ins gelbe U-Boot. Blubb, blubb, es sinkt in die Tiefe.",
+              "6-8": "Jetzt wird es spannend: Das gelbe U-Boot wartet schon. {kind.name} winkt noch einmal und steigt ein. Es lässt Wasser in seine Tanks, wird schwerer und sinkt langsam in die Tiefe. Blubb, blubb, Auf Wiedersehen, Schiff!"
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Ein U-Boot taucht, indem es Wasser einlässt. Pumpt es das Wasser wieder aus, steigt es auf."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 8,
+      "name": "Bunte Welt unter Wasser",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e8",
+        "hintergrund": "Flaches Wasser (bg_tiefsee, hell): Fische, Korallen, Seestern, Schildkröte",
+        "animation": "Ein Fischschwarm zieht vorbei, das U-Boot gleitet durch die Korallen.",
+        "ton": "Gedämpfte Unterwasserklänge, Blubbern",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_tiefsee",
+            "p": {
+              "t": 0.1
+            },
+            "layer": 0
+          },
+          {
+            "id": "koralle1",
+            "objekt": "koralle",
+            "layer": 1,
+            "at": {
+              "x": 50,
+              "y": 194,
+              "s": 1.5
+            }
+          },
+          {
+            "id": "koralle2",
+            "objekt": "koralle",
+            "p": {
+              "f": "#f78fb3"
+            },
+            "layer": 1,
+            "at": {
+              "x": 236,
+              "y": 196,
+              "s": 1.7
+            }
+          },
+          {
+            "id": "stern",
+            "objekt": "seestern",
+            "layer": 1.1,
+            "at": {
+              "x": 140,
+              "y": 196,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "schwarm",
+            "objekt": "schwarm",
+            "layer": 1.5,
+            "start": {
+              "x": 60,
+              "y": 90,
+              "s": 1
+            },
+            "end": {
+              "x": 130,
+              "y": 84,
+              "s": 1
+            }
+          },
+          {
+            "id": "schildkroete",
+            "objekt": "schildkroete",
+            "layer": 1.6,
+            "start": {
+              "x": 250,
+              "y": 120,
+              "s": 1
+            },
+            "end": {
+              "x": 200,
+              "y": 128,
+              "s": 1
+            },
+            "flip": true
+          },
+          {
+            "id": "uboot",
+            "objekt": "uboot",
+            "layer": 1.7,
+            "start": {
+              "x": 70,
+              "y": 150,
+              "s": 0.9
+            },
+            "end": {
+              "x": 100,
+              "y": 150,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "blasen",
+            "objekt": "blasen",
+            "p": {
+              "n": 5
+            },
+            "layer": 2,
+            "at": {
+              "x": 44,
+              "y": 150,
+              "s": 1
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Wie bunt es hier ist! Fische, Korallen und ein Seestern. Hier oben ist das Wasser noch hell.",
+              "6-8": "Wie bunt es hier ist! Ein Schwarm kleiner Fische zieht am Fenster vorbei, am Boden wachsen Korallen und ein Seestern liegt im Sand. Hier oben dringt noch viel Sonnenlicht durch das Wasser."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Nahe an der Oberfläche ist das Wasser hell und warm. Dort leben die meisten Meerestiere."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 9,
+      "name": "Die Krake",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e9",
+        "hintergrund": "Meerestiefe (bg_tiefsee, mittel): Krake spritzt Tinte, U-Boot leuchtet",
+        "animation": "Die Krake erschrickt, spritzt Tinte und flitzt davon.",
+        "ton": "Zisch! Klicken, leise Musik",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_tiefsee",
+            "p": {
+              "t": 0.5
+            },
+            "layer": 0
+          },
+          {
+            "id": "uboot",
+            "objekt": "uboot",
+            "p": {
+              "licht": true
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 60,
+              "y": 110,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "krake",
+            "objekt": "krake",
+            "p": {
+              "tinte": true
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 190,
+              "y": 140,
+              "s": 1.3,
+              "o": 1
+            },
+            "end": {
+              "x": 230,
+              "y": 120,
+              "s": 1.3,
+              "o": 1
+            }
+          },
+          {
+            "id": "koralle",
+            "objekt": "koralle",
+            "p": {
+              "f": "#e9c46a"
+            },
+            "layer": 1,
+            "at": {
+              "x": 262,
+              "y": 196,
+              "s": 1.6
+            }
+          },
+          {
+            "id": "stern",
+            "objekt": "seestern",
+            "p": {
+              "f": "#9b5de5"
+            },
+            "layer": 1.1,
+            "at": {
+              "x": 170,
+              "y": 197,
+              "s": 0.8
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Eine Krake! Sie erschrickt vor dem Licht und spritzt Tinte ins Wasser. Dann flitzt sie davon.",
+              "6-8": "Im Licht des U-Boots taucht plötzlich eine rote Krake auf. Sie erschrickt, spritzt eine dunkle Tintenwolke ins Wasser und flitzt davon. Mit der Wolke verwirrt sie ihre Feinde."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Kraken haben acht Arme und drei Herzen. Sie gehören zu den schlausten Tieren im Meer."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 10,
+      "name": "Der Riese",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e10",
+        "hintergrund": "Meerestiefe (bg_tiefsee, mittel, ohne Boden): Blauwal zieht vorbei",
+        "animation": "Der große Wal gleitet ruhig durch das Bild, das U-Boot ist winzig daneben.",
+        "ton": "Tiefer, ruhiger Walgesang",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_tiefsee",
+            "p": {
+              "t": 0.4,
+              "boden": false
+            },
+            "layer": 0
+          },
+          {
+            "id": "wal",
+            "objekt": "wal",
+            "layer": 1.4,
+            "start": {
+              "x": 90,
+              "y": 100,
+              "s": 1.3
+            },
+            "end": {
+              "x": 180,
+              "y": 98,
+              "s": 1.3
+            }
+          },
+          {
+            "id": "uboot",
+            "objekt": "uboot",
+            "p": {
+              "licht": true
+            },
+            "layer": 1.6,
+            "at": {
+              "x": 50,
+              "y": 170,
+              "s": 0.5
+            }
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Ein riesiger Wal! Neben ihm ist das U-Boot winzig. Der Wal singt ein tiefes Lied.",
+              "6-8": "Ein riesiger Blauwal gleitet vorbei! Neben ihm sieht das U-Boot winzig aus. Er singt tief und leise, und {kind.name} kann es durch die Wände hören. Walgesang reicht oft viele Kilometer weit."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 150,
+            "w": 92,
+            "text": "Der Blauwal ist das größte Tier, das je gelebt hat. Er ist so lang wie drei Busse."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 11,
+      "name": "Ganz tief unten",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e11",
+        "hintergrund": "Tiefsee (bg_tiefsee, tief): Anglerfisch und Quallen leuchten",
+        "animation": "Der Anglerfisch bewegt sein Licht, Quallen schweben vorbei.",
+        "ton": "Dumpfes Rauschen, leises Knacken",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_tiefsee",
+            "p": {
+              "t": 0.95
+            },
+            "layer": 0
+          },
+          {
+            "id": "uboot",
+            "objekt": "uboot",
+            "p": {
+              "licht": true
+            },
+            "layer": 1.2,
+            "at": {
+              "x": 58,
+              "y": 96,
+              "s": 0.8
+            }
+          },
+          {
+            "id": "qualle1",
+            "objekt": "qualle",
+            "p": {
+              "f": "#9fb8ff"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 200,
+              "y": 60,
+              "s": 1.1
+            },
+            "end": {
+              "x": 196,
+              "y": 50,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "qualle2",
+            "objekt": "qualle",
+            "p": {
+              "f": "#b8f2e6"
+            },
+            "layer": 1.5,
+            "start": {
+              "x": 262,
+              "y": 110,
+              "s": 0.9
+            },
+            "end": {
+              "x": 268,
+              "y": 98,
+              "s": 0.9
+            }
+          },
+          {
+            "id": "angler",
+            "objekt": "anglerfisch",
+            "layer": 1.6,
+            "start": {
+              "x": 210,
+              "y": 160,
+              "s": 1.6
+            },
+            "end": {
+              "x": 190,
+              "y": 154,
+              "s": 1.6
+            },
+            "flip": true
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Hier unten ist es ganz dunkel und kalt. Ein Fisch hat eine Laterne an der Stirn. Er leuchtet selbst!",
+              "6-8": "Ganz tief unten ist es stockdunkel und eiskalt. Nur der Strahl des U-Boots erhellt das Wasser. Da! Ein Fisch mit einer Laterne an der Stirn. Er lockt damit kleine Fische an. Auch Quallen leuchten hier unten."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "In der Tiefsee ist es dunkel und kalt. Viele Tiere machen sich ihr Licht selbst."
+          }
+        ]
+      }
+    },
+    {
+      "nr": 12,
+      "name": "Zurück an die Sonne",
+      "status": "layout",
+      "daten": {
+        "schema_version": 1,
+        "id": "e12",
+        "hintergrund": "Meer bei Sonnenuntergang (bg_meer + Abendlicht), Schiff, Delphin",
+        "animation": "Das Schiff segelt in den Abend, der Delphin begleitet es.",
+        "ton": "ruhige Musik, Wellen",
+        "objekte": [
+          {
+            "id": "hintergrund",
+            "objekt": "bg_meer",
+            "layer": 0
+          },
+          {
+            "id": "abend",
+            "objekt": "abendlicht",
+            "layer": 0.5
+          },
+          {
+            "id": "schiff",
+            "objekt": "segelschiff",
+            "layer": 1.5,
+            "start": {
+              "x": 90,
+              "y": 156,
+              "s": 1.1
+            },
+            "end": {
+              "x": 150,
+              "y": 156,
+              "s": 1.1
+            }
+          },
+          {
+            "id": "kind",
+            "objekt": "kind",
+            "p": {
+              "arms": "wave",
+              "expr": "happy"
+            },
+            "layer": 2,
+            "start": {
+              "x": 90,
+              "y": 130,
+              "s": 0.26
+            },
+            "end": {
+              "x": 150,
+              "y": 130,
+              "s": 0.26
+            },
+            "slot": "Avatar · kind"
+          },
+          {
+            "id": "delphin",
+            "objekt": "delphin",
+            "layer": 1.6,
+            "start": {
+              "x": 200,
+              "y": 168,
+              "s": 0.8,
+              "r": -35
+            },
+            "end": {
+              "x": 238,
+              "y": 146,
+              "s": 0.8,
+              "r": 20
+            }
+          },
+          {
+            "id": "wellen",
+            "objekt": "wellen",
+            "p": {
+              "y": 150
+            },
+            "layer": 2.5
+          }
+        ],
+        "texte": [
+          {
+            "typ": "erzaehl",
+            "x": 12,
+            "y": 12,
+            "w": 150,
+            "text": {
+              "4-5": "Die Sonne geht unter. {kind.name} hat viel gesehen. Das Meer ist schön, und wir müssen gut auf es aufpassen.",
+              "6-8": "Die Sonne sinkt, und das Meer glüht orange. {kind.name} hat heute riesige Wale, schlaue Kraken und leuchtende Fische gesehen. Das Meer ist das Zuhause von unzähligen Tieren, und wir alle müssen gut darauf aufpassen."
+            }
+          },
+          {
+            "typ": "wissen",
+            "x": 196,
+            "y": 20,
+            "w": 92,
+            "text": "Das Meer gehört allen Lebewesen. Wenn wir es sauber halten, schützen wir seine Tiere."
+          }
+        ]
+      }
+    }
+  ]
+}
