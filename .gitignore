@@ -45,6 +45,9 @@ frontend/playwright-report/
 # ---------------------------------------------------------------- Auslieferung (upload_*.sh)
 /web/
 
+# ---------------------------------------------------------------- Shell-Skripte (Start, Auslieferung, Prüfungen): nur lokal, nicht im Repository
+*.sh
+
 # ---------------------------------------------------------------- Werkzeuge, Editor, Betriebssystem, Arbeitsreste
 .claude/
 .idea/
